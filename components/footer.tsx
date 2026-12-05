@@ -97,7 +97,7 @@ export function Footer() {
             </div>
 
             <div className="block mt-2 text-[11px] tracking-widest uppercase" style={{ color: 'rgba(255,255,255,0.2)', fontFamily: 'IBM Plex Sans, sans-serif', letterSpacing: '0.06em' }}>
-              CUI // FOUO Compliant
+              Designed for CUI and FOUO Handling
             </div>
             <div className="block mt-1.5 text-[11px] tracking-widest uppercase" style={{ color: 'rgba(255,255,255,0.2)', fontFamily: 'IBM Plex Sans, sans-serif', letterSpacing: '0.06em' }}>
               Small Business · HUBZone-Eligible
@@ -151,7 +151,7 @@ export function Footer() {
           style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}
         >
           <div className="text-[12px]" style={{ color: 'rgba(255,255,255,0.25)', fontFamily: 'IBM Plex Sans, sans-serif' }}>
-            © 2026 Casimir Systems, Inc. All rights reserved.
+            © 2026 Casimir Systems, LLC. All rights reserved.
           </div>
           <div className="flex gap-6">
             {LEGAL_LINKS.map((l) => (

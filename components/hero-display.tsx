@@ -73,8 +73,8 @@ export function HeroDisplay() {
         style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: 10, lineHeight: 1.7 }}
       >
         <div style={{ color: '#10B981', letterSpacing: '0.09em' }}>● SYNTHESIS ACTIVE</div>
-        <div style={{ color: 'rgba(255,255,255,0.28)', letterSpacing: '0.06em' }}>CASIMIR DECISION LAYER v4.2</div>
-        <div style={{ color: 'rgba(255,255,255,0.18)', letterSpacing: '0.06em' }}>UNCLASSIFIED // FOUO</div>
+        <div style={{ color: 'rgba(255,255,255,0.28)', letterSpacing: '0.06em' }}>CASIMIR DECISION LAYER · DEMO</div>
+        <div style={{ color: 'rgba(255,255,255,0.18)', letterSpacing: '0.06em' }}>SAMPLE DATA // NOT A CLASSIFICATION MARKING</div>
       </div>
 
       {/* HUD — top right */}

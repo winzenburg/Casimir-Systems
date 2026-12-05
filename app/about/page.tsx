@@ -7,21 +7,21 @@ import { StatusBadge } from '@/components/risk-badge';
 
 export const metadata: Metadata = {
   title: 'About Casimir Systems: Agile Defense Technology Firm',
-  description: 'Casimir Systems is an agile defense technology firm building AI-powered intelligence infrastructure for the U.S. Department of Defense and Space Force. Founded in Denver, CO, near Peterson and Schriever Space Force Bases.',
+  description: 'Casimir Systems is an agile defense technology firm building AI-powered intelligence infrastructure for the U.S. Department of Defense and Space Force. Principal office: 191 S Mission Ridge Dr, Rossville, GA.',
   alternates: { canonical: 'https://www.casimirsystems.com/about' },
 };
 
 const VALUES = [
   { title: 'Authoritative & Trusted', desc: 'We understand the stakes of national security and the rigorous compliance it demands. NIST 800-171, CMMC, CUI: we speak the language of institutional trust from day one, not as an afterthought.' },
-  { title: 'Agile & Builder-Focused', desc: 'We are builders, not consultants. We ship working software in 4–6 week cycles using AI-augmented development. Our applications are designed for immediate operational impact, not multi-year deployments.' },
+  { title: 'Agile & Builder-Focused', desc: 'We are builders, not consultants. Prior products have moved from concept to working software in 4 to 6 weeks using AI-augmented development. Casimir applications are designed for operational use, not multi-year deployments.' },
   { title: 'Strategic & Precise', desc: 'We scope before we build. Every product we ship begins with a specific, validated DoD mission requirement, not a market hypothesis or a solution in search of a problem.' },
   { title: 'Modular by Design', desc: 'Our applications are zero-code, open-architecture, and built to integrate with existing DoD data environments. Modules deploy independently or as a complete platform stack.' },
 ];
 
-type DomainStatus = 'active' | 'targeted' | 'future';
+type DomainStatus = 'submitted' | 'targeted' | 'future';
 
 const DOMAINS: { label: string; sub: string; status: DomainStatus }[] = [
-  { label: 'Space Force / SpaceWERX', sub: 'S&T ecosystem intelligence, co-investment decision support', status: 'active' },
+  { label: 'Space Force / SpaceWERX', sub: 'S&T ecosystem intelligence, co-investment decision support', status: 'submitted' },
   { label: 'SOCOM / SOFWERX', sub: 'Near-real-time intelligence synthesis, unified operating picture across unmanned platforms, decision-support visualization for special operations', status: 'targeted' },
   { label: 'AFWERX / Air Force S&T', sub: 'Technology scouting, dual-use identification, program analysis', status: 'future' },
   { label: 'NRO / National Reconnaissance', sub: 'Commercial small-business integration, S&T ecosystem intelligence, data synthesis at scale', status: 'future' },
@@ -51,7 +51,7 @@ export default function AboutPage() {
               Building the software<br />that secures the future.
             </h1>
             <p className="text-lg mb-10 max-w-2xl mx-auto" style={{ color: 'rgba(255,255,255,0.55)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
-              Casimir Systems is an agile defense technology firm building AI-driven decision support applications for the U.S. Department of Defense. We ship working software fast, designed for immediate operational impact, not multi-year deployments.
+              Casimir Systems is an agile defense technology firm building AI-driven decision support applications for the U.S. Department of Defense. Applications are designed for operational use, not multi-year deployments.
             </p>
             <Link href="/platform" className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-[12px] font-semibold text-white transition-colors duration-200 hover:bg-white/10" style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', fontFamily: 'Inter, sans-serif' }}>
               <span className="w-1.5 h-1.5 rounded-full bg-[#2563EB]" />
@@ -100,19 +100,19 @@ export default function AboutPage() {
           </ScrollReveal>
           <StaggerReveal className="grid md:grid-cols-2 lg:grid-cols-3 gap-4" staggerMs={80}>
             {DOMAINS.map((d) => {
-              const isActive = d.status === 'active';
+              const isSubmitted = d.status === 'submitted';
               const isTargeted = d.status === 'targeted';
               return (
-                <div key={d.label} className="rounded-xl p-6 flex gap-4" style={{ background: isActive ? '#0B132B' : '#F8FAFC', border: isActive ? '1px solid rgba(37,99,235,0.35)' : isTargeted ? '1px solid rgba(37,99,235,0.4)' : '1px solid #E2E8F0' }}>
+                <div key={d.label} className="rounded-xl p-6 flex gap-4" style={{ background: isSubmitted ? '#0B132B' : '#F8FAFC', border: isSubmitted ? '1px solid rgba(245,158,11,0.35)' : isTargeted ? '1px solid rgba(37,99,235,0.4)' : '1px solid #E2E8F0' }}>
                   <div className="shrink-0 mt-1">
-                    <div className="w-2 h-2 rounded-full mt-1.5" style={{ background: isActive ? '#10B981' : isTargeted ? '#2563EB' : '#CBD5E1' }} />
+                    <div className="w-2 h-2 rounded-full mt-1.5" style={{ background: isSubmitted ? '#F59E0B' : isTargeted ? '#2563EB' : '#CBD5E1' }} />
                   </div>
                   <div>
-                    <div className="font-semibold mb-1 text-[14px]" style={{ fontFamily: 'Inter, sans-serif', color: isActive ? '#fff' : '#0B132B' }}>{d.label}</div>
-                    <div className="text-[12px] leading-relaxed" style={{ fontFamily: 'IBM Plex Sans, sans-serif', color: isActive ? 'rgba(255,255,255,0.5)' : '#64748B' }}>{d.sub}</div>
-                    {(isActive || isTargeted) && (
+                    <div className="font-semibold mb-1 text-[14px]" style={{ fontFamily: 'Inter, sans-serif', color: isSubmitted ? '#fff' : '#0B132B' }}>{d.label}</div>
+                    <div className="text-[12px] leading-relaxed" style={{ fontFamily: 'IBM Plex Sans, sans-serif', color: isSubmitted ? 'rgba(255,255,255,0.5)' : '#64748B' }}>{d.sub}</div>
+                    {(isSubmitted || isTargeted) && (
                       <div className="mt-2.5">
-                        <StatusBadge status={d.status} label={isActive ? 'D2P2 Proposal Submitted' : 'Targeted · Next Domain'} />
+                        <StatusBadge status={d.status} label={isSubmitted ? 'D2P2 Proposal Submitted' : 'Targeted · Next Domain'} />
                       </div>
                     )}
                   </div>
@@ -145,10 +145,7 @@ export default function AboutPage() {
                 </div>
                 <div className="text-[20px] font-bold text-[#0B132B] mb-1" style={{ fontFamily: 'Inter, sans-serif' }}>Ryan Winzenburg</div>
                 <div className="text-[13px] font-medium text-[#2563EB] mb-1" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>Founder &amp; Principal Investigator</div>
-                <div className="text-[12px] text-[#64748B] mb-5" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>Denver, CO</div>
-                <div className="text-[11px] text-[#64748B] leading-relaxed px-2" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>
-                  Near Peterson Space Force Base<br />&amp; Schriever Space Force Base
-                </div>
+                <div className="text-[12px] text-[#64748B] mb-5" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>191 S Mission Ridge Dr, Rossville, GA</div>
                 <div className="mt-3 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1" style={{ background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.25)' }}>
                   <span className="w-1.5 h-1.5 rounded-full bg-[#10B981]" />
                   <span className="text-[10px] font-semibold" style={{ color: '#059669', fontFamily: 'Inter, sans-serif' }}>HUBZone-Eligible Principal Office</span>
@@ -169,7 +166,7 @@ export default function AboutPage() {
                   Ryan Winzenburg has spent 25+ years solving one problem: making complex systems navigable for the people who depend on them most. As a UX leader and information architect, he has built decision-support interfaces across federal government, healthcare, telecommunications, and enterprise technology, at organizations where the cost of a bad decision is measured in lives, dollars, or national infrastructure.
                 </p>
                 <p className="text-[16px] text-[#334155] mb-8" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
-                  Casimir Systems is the synthesis of that career. The architecture behind Casimir Intelligence (multi-layer risk gates, zero-code interfaces, real-time data synthesis) draws directly from systems Ryan has built and validated in the field. He has compressed product development cycles from 18 months to 4–6 weeks using AI-augmented workflows, and brings that same operational velocity to the DoD co-investment problem.
+                  Casimir Systems is the synthesis of that career. The architecture behind Casimir Intelligence (multi-layer risk gates, zero-code interfaces, real-time data synthesis) draws directly from systems Ryan has built and validated in the field. He has compressed product development cycles from 18 months to 4 to 6 weeks on prior products, using AI-augmented workflows.
                 </p>
                 <div className="grid md:grid-cols-2 gap-3">
                   {EXPERIENCE.map((e, i) => (
@@ -214,7 +211,7 @@ export default function AboutPage() {
                     </div>
                   </div>
                   <p className="text-[13px] m-0" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
-                    Behavioral design frameworks applied to a zero-code caregiver platform, demonstrating the ability to build complex, compliance-sensitive SaaS products with compressed timelines, from concept to production in 4–6 weeks.
+                    Behavioral design frameworks applied to a zero-code caregiver platform, demonstrating the ability to build complex, compliance-sensitive SaaS products with compressed timelines, from concept to production in 4 to 6 weeks.
                   </p>
                 </div>
               </div>

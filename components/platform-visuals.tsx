@@ -20,7 +20,7 @@ function ModuleTopBar({ title, subtitle }: { title: string; subtitle: string }) 
       </div>
       <div className="flex items-center gap-1.5 shrink-0">
         <span className="w-1.5 h-1.5 rounded-full" style={{ background: '#10B981', boxShadow: '0 0 6px #10B981' }} />
-        <span className="text-[10px]" style={{ color: 'rgba(255,255,255,0.65)', fontFamily: 'IBM Plex Mono, monospace' }}>LIVE</span>
+        <span className="text-[10px]" style={{ color: 'rgba(255,255,255,0.65)', fontFamily: 'IBM Plex Mono, monospace' }}>DEMO</span>
       </div>
     </div>
   );
@@ -38,11 +38,11 @@ function ModuleFrame({ title, subtitle, children }: { title: string; subtitle: s
 // ── 1. Ecosystem — graph + entity detail slide ───────────────────────────────
 
 const DETAIL_FIELDS = [
-  { label: 'TYPE',           value: 'Company' },
-  { label: 'TRL',            value: '6: System demonstrated in relevant environment' },
-  { label: 'CLASSIFICATION', value: 'U' },
-  { label: 'CMMC',           value: 'Level 2' },
-  { label: 'CAGE CODE',      value: '8QX41' },
+  { label: 'TYPE',        value: 'Company' },
+  { label: 'TRL',         value: '6: System demonstrated in relevant environment' },
+  { label: 'ACCESS TIER', value: 'OPEN' },
+  { label: 'CMMC',        value: 'Targeting Level 2' },
+  { label: 'CAGE CODE',   value: 'DEM01' },
 ];
 
 export function EcosystemPanel() {
@@ -69,10 +69,10 @@ export function EcosystemPanel() {
           <div className="px-4 py-3" style={{ borderBottom: '1px solid #E2E8F0', background: '#F8FAFC' }}>
             <div className="flex items-center gap-2">
               <Building2 size={13} style={{ color: '#2563EB' }} />
-              <span className="text-[13px] font-bold" style={{ color: '#0F172A', fontFamily: 'Inter, sans-serif' }}>Shield AI</span>
+              <span className="text-[13px] font-bold" style={{ color: '#0F172A', fontFamily: 'Inter, sans-serif' }}>Meridian Flight</span>
             </div>
             <div className="text-[10.5px] mt-1.5" style={{ color: '#64748B', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.5 }}>
-              Autonomy stack for aircraft: Hivemind pilot AI
+              Autonomy stack for aircraft: Skyhelm pilot AI
             </div>
           </div>
           <div className="flex-1 px-4 py-2">
@@ -97,11 +97,11 @@ export function EcosystemPanel() {
 // ── 2. Capital Flows — funding by entity + RDT&E/VC alignment ────────────────
 
 const FUNDING_ROWS = [
-  { name: 'Anduril Industries', type: 'company', amount: '$1.50B', pct: 100, note: 'Series F · Lattice OS JADC2 pilot' },
-  { name: 'Shield AI',          type: 'company', amount: '$860M',  pct: 57,  note: 'Series G + DARPA ACE Phase III' },
-  { name: 'Epirus',             type: 'company', amount: '$310M',  pct: 21,  note: 'Series D · Leonidas HPM production' },
-  { name: 'Joby Aviation',      type: 'company', amount: '$180M',  pct: 12,  note: 'Army DEVCOM eVTOL logistics' },
-  { name: 'Q-PNT Program',      type: 'program', amount: '$95M',   pct: 6,   note: 'RDT&E · quantum PNT airborne demo' },
+  { name: 'Northspan Dynamics', type: 'company', amount: '$1.50B', pct: 100, note: 'Series F · Horizon Grid OS joint C2 pilot' },
+  { name: 'Meridian Flight',    type: 'company', amount: '$860M',  pct: 57,  note: 'Series G + Program AIRCON Phase III' },
+  { name: 'Pulsar Defense',     type: 'company', amount: '$310M',  pct: 21,  note: 'Series D · Aegir HPM production' },
+  { name: 'Helix Airworks',     type: 'company', amount: '$180M',  pct: 12,  note: 'Interior Range eVTOL logistics demo' },
+  { name: 'NAV-Q Program',      type: 'program', amount: '$95M',   pct: 6,   note: 'RDT&E · quantum navigation airborne demo' },
 ];
 
 const TYPE_COLOR: Record<string, string> = {
@@ -171,12 +171,10 @@ export function SynthesisPanel() {
           </div>
 
           <div className="text-[15px] font-bold mb-2" style={{ color: '#0F172A', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.01em' }}>
-            Shield AI: Hivemind Autonomy Platform Assessment
+            Meridian Flight: Skyhelm Autonomy Platform Assessment
           </div>
           <p className="text-[12.5px] m-0" style={{ color: '#475569', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
-            Shield AI Hivemind at TRL 6 following F-16 flight test. Strong VC backing with clear
-            path to production contract. DARPA ACE 5–0 dogfight result positions Hivemind for
-            T-38C adversary-air integration; monitor Red Flag procurement decision Q4 FY26.
+            Meridian Flight Skyhelm at TRL 6 following a trainer-aircraft flight test. Strong VC backing with a clear path to a production contract. A Program AIRCON 5-0 closed-range trial result positions Skyhelm for adversary-air trainer integration; monitor the annual flag-exercise procurement decision in Q4 FY26.
           </p>
 
           <div className="flex items-center gap-4 mt-3.5 flex-wrap">
@@ -184,7 +182,7 @@ export function SynthesisPanel() {
               <User size={10} /> AI-drafted · Claude Sonnet
             </span>
             <span className="flex items-center gap-1.5 text-[10.5px]" style={{ color: '#64748B', fontFamily: 'IBM Plex Sans, sans-serif' }}>
-              <Tag size={10} /> autonomy, DARPA ACE, adversary air
+              <Tag size={10} /> autonomy, Program AIRCON, adversary air
             </span>
           </div>
         </div>
@@ -228,11 +226,11 @@ export function SynthesisPanel() {
 
 const AUDIT_ROWS: { action: 'CREATE' | 'UPDATE' | 'FLAG' | 'VIEW'; target: string; table: string; actor: string; time: string }[] = [
   { action: 'FLAG',   target: 'Entity 0417',       table: 'Entity',     actor: 'system/foci-screen', time: '2m ago' },
-  { action: 'UPDATE', target: 'Shield AI',          table: 'Entity',     actor: 'maj.chen',           time: '18m ago' },
-  { action: 'CREATE', target: 'Series D · Epirus',  table: 'Investment', actor: 'ingest/sec-edgar',   time: '1h ago' },
-  { action: 'VIEW',   target: 'Q-PNT Program',      table: 'Entity',     actor: 'lt.col.ray',         time: '2h ago' },
-  { action: 'UPDATE', target: 'Hivemind TRL 5→6',   table: 'Signal',     actor: 'maj.chen',           time: '4h ago' },
-  { action: 'CREATE', target: 'DARPA ACE debrief',  table: 'Engagement', actor: 'capt.morris',        time: '6h ago' },
+  { action: 'UPDATE', target: 'Meridian Flight',           table: 'Entity',     actor: 'maj.chen',           time: '18m ago' },
+  { action: 'CREATE', target: 'Series D · Pulsar Defense', table: 'Investment', actor: 'ingest/sec-edgar',   time: '1h ago' },
+  { action: 'VIEW',   target: 'NAV-Q Program',             table: 'Entity',     actor: 'lt.col.ray',         time: '2h ago' },
+  { action: 'UPDATE', target: 'Skyhelm TRL 5→6',           table: 'Signal',     actor: 'maj.chen',           time: '4h ago' },
+  { action: 'CREATE', target: 'Program AIRCON debrief',    table: 'Engagement', actor: 'capt.morris',        time: '6h ago' },
 ];
 
 const ACTION_STYLE: Record<string, { bg: string; color: string }> = {

@@ -40,19 +40,19 @@ const TYPE_META: Record<EntityType, { icon: typeof Building2; color: string }> =
 };
 
 const CLASS_STYLE: Record<string, { bg: string; color: string }> = {
-  U:    { bg: 'rgba(16,185,129,0.1)',  color: '#047857' },
-  CUI:  { bg: 'rgba(245,158,11,0.12)', color: '#B45309' },
-  FOUO: { bg: 'rgba(251,191,36,0.12)', color: '#92400E' },
+  OPEN:     { bg: 'rgba(16,185,129,0.1)',  color: '#047857' },
+  LIMITED:  { bg: 'rgba(245,158,11,0.12)', color: '#B45309' },
+  INTERNAL: { bg: 'rgba(251,191,36,0.12)', color: '#92400E' },
 };
 
 const ENTITIES: { name: string; type: EntityType; trl: number | null; cls: string; foci: boolean; selected?: boolean }[] = [
-  { name: 'Shield AI',        type: 'company',     trl: 6, cls: 'U',    foci: false, selected: true },
-  { name: 'Anduril Industries', type: 'company',   trl: 7, cls: 'U',    foci: false },
-  { name: 'DARPA ACE',        type: 'program',     trl: null, cls: 'CUI', foci: false },
-  { name: 'Epirus',           type: 'company',     trl: 5, cls: 'U',    foci: false },
-  { name: 'Entity 0417',      type: 'company',     trl: 4, cls: 'FOUO', foci: true },
-  { name: 'MIT Lincoln Laboratory', type: 'institution', trl: null, cls: 'U', foci: false },
-  { name: 'Hivemind',         type: 'technology',  trl: 6, cls: 'U',    foci: false },
+  { name: 'Meridian Flight', type: 'company',     trl: 6, cls: 'OPEN',     foci: false, selected: true },
+  { name: 'Northspan Dynamics', type: 'company',  trl: 7, cls: 'OPEN',     foci: false },
+  { name: 'Program AIRCON',  type: 'program',     trl: null, cls: 'LIMITED', foci: false },
+  { name: 'Pulsar Defense',  type: 'company',     trl: 5, cls: 'OPEN',     foci: false },
+  { name: 'Entity 0417',     type: 'company',     trl: 4, cls: 'INTERNAL', foci: true },
+  { name: 'Westfield Applied Research Lab', type: 'institution', trl: null, cls: 'OPEN', foci: false },
+  { name: 'Skyhelm',         type: 'technology',  trl: 6, cls: 'OPEN',     foci: false },
 ];
 
 export function PlatformMockup() {
@@ -147,7 +147,7 @@ export function PlatformMockup() {
             <div className="flex items-center gap-3.5">
               <div className="flex items-center gap-1.5">
                 <span className="w-2 h-2 rounded-full" style={{ background: '#10B981', boxShadow: '0 0 6px #10B981' }} />
-                <span className="text-[10.5px]" style={{ color: 'rgba(255,255,255,0.65)', fontFamily: 'IBM Plex Mono, monospace' }}>LIVE</span>
+                <span className="text-[10.5px]" style={{ color: 'rgba(255,255,255,0.65)', fontFamily: 'IBM Plex Mono, monospace' }}>DEMO</span>
               </div>
               <span className="hidden md:block text-[10.5px]" style={{ color: 'rgba(255,255,255,0.65)', fontFamily: 'IBM Plex Mono, monospace' }}>
                 Jul 02, 2026, 01:42 PM MDT
@@ -165,7 +165,7 @@ export function PlatformMockup() {
               <Search size={12} style={{ color: '#94A3B8' }} />
               <span className="text-[11.5px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Sans, sans-serif' }}>Search entities…</span>
             </div>
-            {['All Types', 'All Classifications'].map((t) => (
+            {['All Types', 'All Access Tiers'].map((t) => (
               <div key={t} className="hidden md:block text-[11px] rounded border px-2.5 py-1.5" style={{ borderColor: '#E2E8F0', color: '#64748B', fontFamily: 'IBM Plex Sans, sans-serif', background: '#fff' }}>
                 {t}
               </div>
@@ -182,7 +182,7 @@ export function PlatformMockup() {
               <div
                 className="grid px-3.5 py-2"
                 style={{
-                  gridTemplateColumns: '1.7fr 44px 60px 42px',
+                  gridTemplateColumns: '1.6fr 40px 76px 42px',
                   borderBottom: '1px solid #E2E8F0',
                   background: '#F1F5F9',
                   fontFamily: 'Inter, sans-serif',
@@ -194,7 +194,7 @@ export function PlatformMockup() {
               >
                 <span>ENTITY</span>
                 <span>TRL</span>
-                <span>CLASS</span>
+                <span>TIER</span>
                 <span>FOCI</span>
               </div>
               <div className="flex-1 overflow-hidden">
@@ -206,7 +206,7 @@ export function PlatformMockup() {
                       key={i}
                       className="grid items-center px-3.5 py-2.5"
                       style={{
-                        gridTemplateColumns: '1.7fr 44px 60px 42px',
+                        gridTemplateColumns: '1.6fr 40px 76px 42px',
                         borderBottom: '1px solid #F1F5F9',
                         background: e.selected ? '#DBEAFE' : 'transparent',
                         boxShadow: e.selected ? 'inset 3px 0 0 #2563EB' : undefined,

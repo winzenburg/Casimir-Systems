@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   title: {
     template: '%s | Casimir Systems',
-    default: 'Casimir Systems: AI Defense Intelligence for U.S. Space Force',
+    default: 'Casimir Systems: AI Decision Support for U.S. Defense',
   },
   description:
     'Casimir Systems builds AI-powered S&T intelligence and co-investment decision support for U.S. Space Force and DoD. Zero-code, fully auditable, compliance-first architecture.',
@@ -44,13 +44,13 @@ export const metadata: Metadata = {
     'TRL scoring',
     'defense technology scouting',
     'AI knowledge synthesis defense',
-    'CUI compliant defense software',
+    'CUI handling defense software',
     'venture capital defense ecosystem',
     'SpaceWERX SBIR',
     'Peterson Space Force Base',
   ],
   openGraph: {
-    title: 'Casimir Systems: AI Defense Intelligence for U.S. Space Force',
+    title: 'Casimir Systems: AI Decision Support for U.S. Defense',
     description:
       'AI-powered S&T ecosystem mapping, co-investment decision support, and knowledge synthesis for U.S. Space Force and DoD. Purpose-built for Task Force Futures.',
     url: 'https://www.casimirsystems.com',
@@ -73,14 +73,15 @@ export const metadata: Metadata = {
 const organizationJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'Casimir Systems',
+  name: 'Casimir Systems, LLC',
   url: 'https://www.casimirsystems.com',
   description:
     'Agile defense technology firm building AI-powered S&T intelligence and co-investment decision support for U.S. Space Force and DoD.',
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Denver',
-    addressRegion: 'CO',
+    streetAddress: '191 S Mission Ridge Dr',
+    addressLocality: 'Rossville',
+    addressRegion: 'GA',
     addressCountry: 'US',
   },
   contactPoint: {
