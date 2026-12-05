@@ -17,7 +17,7 @@ const SECTIONS = [
   },
   {
     title: 'Government and Controlled Data',
-    body: `Casimir Systems operates in the U.S. defense and national security space. Any data processed through the Casimir Intelligence platform is handled in accordance with applicable federal regulations, including DFARS 252.204-7012, NIST SP 800-171, and CUI/FOUO handling requirements. Platform data is never commingled with marketing or web analytics systems.`,
+    body: `Casimir Systems, LLC operates in the U.S. defense and national security space. The Casimir Intelligence platform is designed to handle data in accordance with applicable federal requirements, including DFARS 252.204-7012, NIST SP 800-171, and CUI/FOUO handling rules. Do not submit CUI or FOUO through the public website. Platform data is never commingled with marketing or web analytics systems.`,
   },
   {
     title: 'Cookies and Analytics',

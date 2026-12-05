@@ -14,13 +14,14 @@ export const metadata: Metadata = {
 const homepageJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'Casimir Systems',
+  name: 'Casimir Systems, LLC',
   url: 'https://www.casimirsystems.com',
   description: 'Agile defense technology firm building AI-powered decision support applications for the U.S. Department of Defense.',
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Denver',
-    addressRegion: 'CO',
+    streetAddress: '191 S Mission Ridge Dr',
+    addressLocality: 'Rossville',
+    addressRegion: 'GA',
     addressCountry: 'US',
   },
   hasOfferCatalog: {
@@ -71,7 +72,7 @@ const APPROACH = [
   {
     Icon: Shield,
     title: 'Compliance-First Architecture',
-    desc: 'NIST 800-171, CMMC Level 2, and CUI/FOUO handling are not afterthoughts. They are baked into the architectural foundation of every application we build, from the first sprint.',
+    desc: 'NIST 800-171, CMMC Level 2, and CUI/FOUO handling are not afterthoughts. Every application is designed to those requirements from the first sprint.',
     accent: '#F59E0B',
   },
   {
@@ -104,7 +105,7 @@ const FOCUS_AREAS = [
   {
     Icon: TrendingUp,
     title: 'Co-Investment & Ecosystem Intelligence',
-    desc: 'Mapping commercial innovation (companies, capital, technologies) against national security priorities. The active mission of Casimir Intelligence for U.S. Space Force.',
+    desc: 'Mapping commercial innovation (companies, capital, technologies) against national security priorities. The current proposal focus of Casimir Intelligence, submitted for U.S. Space Force.',
     accent: '#F59E0B',
   },
 ];
@@ -122,8 +123,8 @@ const COMPETITORS = [
 ];
 
 const STATS = [
-  { value: '4–6 wks', label: 'Concept to First Delivery' },
-  { value: 'CMMC L2', label: 'Compliance Architecture' },
+  { value: '4 to 6 wks', label: 'Target Delivery Cycle' },
+  { value: 'CMMC L2', label: 'Design Target' },
   { value: 'D2P2', label: 'SBIR Proposal Submitted' },
   { value: 'Zero Code', label: 'Operator Interface' },
 ];
@@ -156,7 +157,7 @@ export default function HomePage() {
                 className="text-[10px] uppercase tracking-widest"
                 style={{ color: '#10B981', fontFamily: 'IBM Plex Mono, monospace' }}
               >
-                Multi-Domain Decision Support · Active
+                Multi-Domain Decision Support · In Development
               </span>
             </div>
 
@@ -361,7 +362,7 @@ export default function HomePage() {
             <div className="rounded-2xl p-10 flex flex-col md:flex-row md:items-center gap-8" style={{ background: '#0B132B', border: '1px solid rgba(37,99,235,0.35)' }}>
               <div className="flex-1">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="text-[10px] font-bold tracking-widest uppercase text-[#2563EB]" style={{ fontFamily: 'Inter, sans-serif' }}>Flagship Product · Operational</div>
+                  <div className="text-[10px] font-bold tracking-widest uppercase text-[#2563EB]" style={{ fontFamily: 'Inter, sans-serif' }}>Flagship Product · Proposal Submitted</div>
                   <div className="rounded-full px-2.5 py-1 text-[10px] font-bold" style={{ background: 'rgba(37,99,235,0.15)', border: '1px solid rgba(37,99,235,0.3)', color: '#93C5FD', fontFamily: 'Inter, sans-serif' }}>D2P2 Submitted</div>
                 </div>
                 <div className="text-[26px] font-bold text-white mb-4" style={{ fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>Casimir Intelligence</div>
@@ -369,7 +370,7 @@ export default function HomePage() {
                   AI-powered S&T ecosystem mapping and co-investment decision support for U.S. Space Force. Maps the full commercial innovation landscape (companies, capital, technologies) and synthesizes actionable intelligence briefs for Task Force Futures analysts and contracting officers.
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  {['S&T Ecosystem Mapping', 'AI Knowledge Synthesis', 'Co-Investment Analysis', 'FOCI Screening', 'Working Platform · Not a Prototype'].map((tag) => (
+                  {['S&T Ecosystem Mapping', 'AI Knowledge Synthesis', 'Co-Investment Analysis', 'FOCI Screening', 'Working Demonstration · Award Pending'].map((tag) => (
                     <span key={tag} className="text-[10px] font-medium rounded-full px-2.5 py-1" style={{ background: 'rgba(37,99,235,0.12)', color: '#93C5FD', border: '1px solid rgba(37,99,235,0.2)', fontFamily: 'IBM Plex Sans, sans-serif' }}>{tag}</span>
                   ))}
                 </div>

@@ -50,7 +50,7 @@ export function TrlBadge({ trl, label }: TrlBadgeProps) {
   );
 }
 
-export type EngagementStatus = 'active' | 'targeted' | 'monitoring' | 'future';
+export type EngagementStatus = 'active' | 'targeted' | 'monitoring' | 'future' | 'submitted';
 
 interface StatusBadgeProps {
   status: EngagementStatus;
@@ -59,6 +59,7 @@ interface StatusBadgeProps {
 
 const STATUS_CONFIG: Record<EngagementStatus, { color: string; bg: string; border: string; defaultLabel: string }> = {
   active:     { color: '#10B981', bg: 'rgba(16,185,129,0.12)',  border: 'rgba(16,185,129,0.3)',  defaultLabel: 'Active' },
+  submitted:  { color: '#FBBF24', bg: 'rgba(245,158,11,0.16)',  border: 'rgba(251,191,36,0.45)', defaultLabel: 'Submitted' },
   targeted:   { color: '#2563EB', bg: 'rgba(37,99,235,0.08)',   border: 'rgba(37,99,235,0.25)',  defaultLabel: 'Targeted' },
   monitoring: { color: '#64748B', bg: 'rgba(100,116,139,0.08)', border: 'rgba(100,116,139,0.2)', defaultLabel: 'Monitoring' },
   future:     { color: '#94A3B8', bg: 'rgba(148,163,184,0.08)', border: 'rgba(148,163,184,0.2)', defaultLabel: 'Future' },
@@ -86,14 +87,15 @@ export function StatusBadge({ status, label }: StatusBadgeProps) {
 
 interface ComplianceBadgeProps {
   standard: string;
-  status?: 'aligned' | 'pending' | 'na';
+  status?: 'aligned' | 'pending' | 'na' | 'targeting';
 }
 
 export function ComplianceBadge({ standard, status = 'aligned' }: ComplianceBadgeProps) {
   const map = {
-    aligned: { bg: '#F0FDF4', text: '#065F46', dot: '#10B981', icon: '✓' },
-    pending: { bg: '#FFFBEB', text: '#92400E', dot: '#F59E0B', icon: '◎' },
-    na:      { bg: '#F8FAFC', text: '#64748B', dot: '#94A3B8', icon: '–' },
+    aligned:   { bg: '#F0FDF4', text: '#065F46', dot: '#10B981', icon: '✓', caption: null as string | null },
+    pending:   { bg: '#FFFBEB', text: '#92400E', dot: '#F59E0B', icon: '◎', caption: null },
+    na:        { bg: '#F8FAFC', text: '#64748B', dot: '#94A3B8', icon: '–', caption: null },
+    targeting: { bg: '#F8FAFC', text: '#334155', dot: '#64748B', icon: '○', caption: 'Design target' },
   };
   const c = map[status];
   return (
@@ -101,8 +103,8 @@ export function ComplianceBadge({ standard, status = 'aligned' }: ComplianceBadg
       className="inline-flex items-center gap-1.5 rounded-md text-[11px] font-medium"
       style={{ background: c.bg, color: c.text, padding: '4px 10px', fontFamily: 'IBM Plex Sans, sans-serif' }}
     >
-      <span style={{ color: c.dot, fontWeight: 700 }}>{c.icon}</span>
-      {standard}
+      <span style={{ color: c.dot, fontWeight: 700 }} aria-hidden="true">{c.icon}</span>
+      {c.caption ?? standard}
     </span>
   );
 }

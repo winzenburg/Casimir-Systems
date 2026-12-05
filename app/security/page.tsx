@@ -22,7 +22,7 @@ const CONTROLS = [
     title: 'Access Control',
     items: [
       'Role-based access control (RBAC) with least-privilege enforcement',
-      'Multi-factor authentication required for all platform access',
+      'Designed for role-based access and multi-factor authentication on platform access',
       'Session management with configurable timeout policies',
       'Full audit trail on every data access and mutation event',
     ],
@@ -31,8 +31,8 @@ const CONTROLS = [
     icon: Eye,
     title: 'Data Handling',
     items: [
-      'CUI and FOUO data handled in accordance with NIST 800-171 §3.1–3.14',
-      'Data encrypted at rest (AES-256) and in transit (TLS 1.3)',
+      'Designed so CUI and FOUO data can be handled in accordance with NIST 800-171',
+      'Designed for encryption at rest and in transit',
       'No commingling of government data with commercial analytics systems',
       'Structured retention and deletion policies per contract requirements',
     ],
@@ -41,10 +41,10 @@ const CONTROLS = [
     icon: Shield,
     title: 'AI / LLM Governance',
     items: [
-      'All LLM inputs and outputs logged in a tamper-evident audit log',
+      'Designed to log LLM inputs and outputs in an auditable record',
       'Model outputs are advisory only, human-in-the-loop for all decisions',
       'No training on government-provided data without explicit authorization',
-      'OMB M-26-04 compliant AI use documentation maintained per contract',
+      'Designed to support OMB M-26-04 AI-use documentation when a contract requires it',
     ],
   },
   {
@@ -53,8 +53,8 @@ const CONTROLS = [
     items: [
       'Authorized software bill of materials (SBOM) maintained for all components',
       'Third-party dependencies reviewed for FOCI exposure and known vulnerabilities',
-      'Infrastructure hosted on FedRAMP-authorized cloud providers',
-      'Incident response plan tested and maintained per DFARS 252.204-7012',
+      'Targeting hosting on FedRAMP-authorized cloud providers',
+      'Targeting an incident response plan consistent with DFARS 252.204-7012',
     ],
   },
 ];
@@ -70,7 +70,7 @@ export default function SecurityPage() {
             Security Posture
           </h1>
           <p className="max-w-2xl" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 16, lineHeight: 1.75 }}>
-            Casimir Systems is built compliance-first. Security and data handling requirements are not afterthoughts. They are baked into the architectural foundation of every system we ship.
+            Casimir Systems is designed compliance-first. Security and data handling requirements are not afterthoughts. They are treated as design constraints from the first sprint.
           </p>
         </div>
       </section>
@@ -101,7 +101,7 @@ export default function SecurityPage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Platform Controls</div>
           <h2 className="font-bold text-[#0B132B] mb-10" style={{ fontSize: 'clamp(24px,2.5vw,34px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>
-            How we protect your data
+            How the architecture is designed to protect data
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             {CONTROLS.map(({ icon: Icon, title, items }) => (
