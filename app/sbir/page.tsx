@@ -6,18 +6,18 @@ import { TrlBadge, ComplianceBadge, StatusBadge } from '@/components/risk-badge'
 
 export const metadata: Metadata = {
   title: 'SBIR: Direct-to-Phase II Pursuit · U.S. Space Force',
-  description: 'Casimir Intelligence is a functioning platform, not a concept, built for U.S. Space Force Task Force Futures in response to a Direct-to-Phase II SBIR solicitation. Proposal submitted; award decision pending.',
+  description: 'Casimir Intelligence is a working demonstration built for a U.S. Space Force Task Force Futures Direct-to-Phase II SBIR solicitation. Proposal submitted; award decision pending.',
   alternates: { canonical: 'https://www.casimirsystems.com/sbir' },
 };
 
 const SOLICITATION_REQS = [
   {
     req: 'ASOT Data Synthesis',
-    detail: 'Real-time fusion from 40+ authoritative sources: government contracts, VC filings, patent databases, and academic research, unified into a single queryable intelligence layer.',
+    detail: 'Designed to synthesize data from public and licensed sources: government contracts, VC filings, patent databases, and academic research, unified into a single queryable intelligence layer.',
   },
   {
     req: 'VC Flow Tracking',
-    detail: 'Live investment monitoring across 200+ defense-relevant funds, mapped against RDT&E priorities and Objective Force Design capability themes.',
+    detail: 'Designed to track VC flows across defense-relevant funds, mapped against RDT&E priorities and Objective Force Design capability themes.',
   },
   {
     req: 'Multi-Layer Risk Gating',
@@ -33,32 +33,32 @@ const SOLICITATION_REQS = [
   },
   {
     req: 'Phase I-Equivalent Feasibility',
-    detail: 'Casimir Intelligence is a functioning platform, not a prototype or concept, satisfying the D2P2 feasibility requirement at time of proposal submission.',
+    detail: 'Casimir Intelligence is offered as a working demonstration of the proposed capability, not a concept for a future build.',
   },
 ];
 
-const COMPLIANCE_ITEMS: { standard: string; status: 'aligned' | 'pending' | 'na' }[] = [
-  { standard: 'NIST 800-171', status: 'aligned' },
-  { standard: 'CMMC Level 2', status: 'aligned' },
-  { standard: 'FedRAMP', status: 'pending' },
-  { standard: 'CUI/FOUO', status: 'aligned' },
-  { standard: 'DISA STIG', status: 'aligned' },
-  { standard: 'IL4', status: 'pending' },
+const COMPLIANCE_ITEMS: { standard: string; status: 'aligned' | 'pending' | 'na' | 'targeting' }[] = [
+  { standard: 'NIST 800-171', status: 'targeting' },
+  { standard: 'CMMC Level 2', status: 'targeting' },
+  { standard: 'FedRAMP', status: 'targeting' },
+  { standard: 'CUI/FOUO', status: 'targeting' },
+  { standard: 'DISA STIG', status: 'targeting' },
+  { standard: 'IL4', status: 'targeting' },
 ];
 
 const TIMELINE = [
-  { phase: 'Phase I-Equiv.', desc: 'Feasibility demonstrated via working platform (complete at proposal)', trl: 4, color: '#10B981' },
+  { phase: 'Phase I-Equiv.', desc: 'Working demonstration offered with the proposal; award decision pending', trl: 4, color: '#2563EB' },
   { phase: 'D2P2 Decision', desc: 'Proposal submitted, award decision pending (target Q3 2026)', trl: 5, color: '#2563EB' },
   { phase: 'Phase II', desc: 'Full platform development with SpaceWERX / TF-F integration', trl: 7, color: '#8B5CF6' },
   { phase: 'Transition', desc: 'Phase III transition and operational deployment', trl: 9, color: '#F59E0B' },
 ];
 
-const PATHWAYS: { org: string; status: 'active' | 'targeted' | 'monitoring'; statusLabel: string; desc: string }[] = [
+const PATHWAYS: { org: string; status: 'submitted' | 'targeted' | 'monitoring'; statusLabel: string; desc: string }[] = [
   {
     org: 'SpaceWERX · U.S. Space Force',
-    status: 'active',
+    status: 'submitted',
     statusLabel: 'D2P2 Submitted',
-    desc: 'Casimir Intelligence, purpose-built for Task Force Futures in response to a Direct-to-Phase II SBIR solicitation. Proposal submitted with a working platform: our anchor pursuit and the proving ground for our compliance-first delivery model.',
+    desc: 'Casimir Intelligence, purpose-built for Task Force Futures in response to a Direct-to-Phase II SBIR solicitation. Proposal submitted; award decision pending.',
   },
   {
     org: 'SOFWERX · U.S. Special Operations Command',
@@ -83,7 +83,7 @@ const PATHWAYS: { org: string; status: 'active' | 'targeted' | 'monitoring'; sta
 const TAGS = [
   'S&T Ecosystem Synthesis', 'Co-Investment Decision Support', 'Zero-Code Interface',
   'ASOT Data Fusion', 'Dual-Use Technology ID', 'FOCI Risk Screening',
-  'CMMC Readiness Scoring', 'CUI/FOUO Compliant', 'Open Architecture', 'Modular Design',
+  'CMMC Readiness Scoring', 'Designed for CUI/FOUO Handling', 'Open Architecture', 'Modular Design',
   'HUBZone-Eligible',
 ];
 
@@ -104,7 +104,7 @@ export default function SbirPage() {
               Purpose-built for<br /><span style={{ color: '#2563EB' }}>Task Force Futures.</span>
             </h1>
             <p className="text-lg mb-8 max-w-lg" style={{ color: 'rgba(255,255,255,0.55)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
-              Casimir Intelligence was purpose-built for U.S. Space Force Task Force Futures in response to a Direct-to-Phase II SBIR solicitation. Our proposal is submitted and the award decision is pending, but the platform is not a promise. We have already built it.
+              The proposal is submitted and the award decision is pending. What we are showing is a working demonstration, not a concept sketch.
             </p>
             <div className="flex gap-3 flex-wrap mb-10">
               <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px" style={{ background: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 14 }}>
@@ -163,7 +163,7 @@ export default function SbirPage() {
                   The Direct-to-Phase II mechanism bypasses the traditional SBIR Phase I entirely, allowing companies with demonstrated Phase I-equivalent feasibility to compete directly for Phase II contracts. This is the DoD&apos;s signal that it needs this capability <em>now</em>, not in three years.
                 </p>
                 <p className="text-[16px] text-[#64748B]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
-                  Casimir Intelligence satisfies this requirement. It is a functioning platform, not a proposal to build one.
+                  Casimir Intelligence is offered as a working demonstration of the proposed capability, not a concept for a future build.
                 </p>
               </div>
               <StaggerReveal className="grid grid-cols-2 gap-4" staggerMs={80}>
@@ -236,12 +236,12 @@ export default function SbirPage() {
           </ScrollReveal>
           <StaggerReveal className="grid md:grid-cols-2 gap-4" staggerMs={80}>
             {PATHWAYS.map((p) => (
-              <div key={p.org} className="rounded-xl p-7" style={{ background: p.status === 'active' ? '#0B132B' : '#F8FAFC', border: p.status === 'active' ? '1px solid rgba(37,99,235,0.35)' : p.status === 'targeted' ? '1px solid rgba(37,99,235,0.4)' : '1px solid #E2E8F0' }}>
+              <div key={p.org} className="rounded-xl p-7" style={{ background: p.status === 'submitted' ? '#0B132B' : '#F8FAFC', border: p.status === 'submitted' ? '1px solid rgba(245,158,11,0.35)' : p.status === 'targeted' ? '1px solid rgba(37,99,235,0.4)' : '1px solid #E2E8F0' }}>
                 <div className="flex items-center justify-between gap-4 mb-3 flex-wrap">
-                  <div className="text-[15px] font-bold" style={{ fontFamily: 'Inter, sans-serif', color: p.status === 'active' ? '#fff' : '#0B132B' }}>{p.org}</div>
+                  <div className="text-[15px] font-bold" style={{ fontFamily: 'Inter, sans-serif', color: p.status === 'submitted' ? '#fff' : '#0B132B' }}>{p.org}</div>
                   <StatusBadge status={p.status} label={p.statusLabel} />
                 </div>
-                <p className="text-[13px] m-0" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7, color: p.status === 'active' ? 'rgba(255,255,255,0.6)' : '#64748B' }}>{p.desc}</p>
+                <p className="text-[13px] m-0" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7, color: p.status === 'submitted' ? 'rgba(255,255,255,0.6)' : '#64748B' }}>{p.desc}</p>
               </div>
             ))}
           </StaggerReveal>

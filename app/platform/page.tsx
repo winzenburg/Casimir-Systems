@@ -17,7 +17,7 @@ const FEATURES = [
     title: 'S&T Ecosystem Mapping',
     desc: 'Query the full commercial innovation landscape. Casimir Intelligence synthesizes patent filings, funding rounds, government contracts, and academic research into a dynamic, queryable network graph.',
     points: [
-      'Real-time data synthesis from 40+ authoritative sources',
+      'Designed to synthesize data from public and licensed sources',
       'Company-investor-technology relationship mapping',
       'TRL scoring with DoD-standard methodology (TRL 1–9)',
       'Exportable ecosystem snapshots for briefings',
@@ -29,7 +29,7 @@ const FEATURES = [
     title: 'Co-Investment Decision Support',
     desc: 'Align RDT&E budget priorities with private venture capital flows. Casimir Intelligence surfaces co-investment opportunities mapped directly against Objective Force Design capability themes.',
     points: [
-      'VC flow tracking across 200+ defense-relevant funds',
+      'Designed to track VC flows across defense-relevant funds',
       'SBIR/STTR pipeline integration and signal scoring',
       'Dual-use technology identification and prioritization',
       'Defensible, evidence-backed investment recommendations',
@@ -55,31 +55,31 @@ const FEATURES = [
     points: [
       'FOCI exposure screening and classification tracking',
       'CMMC Level 2 readiness scoring per entity',
-      'CUI/FOUO-compliant data handling architecture',
+      'Data handling architecture designed for CUI and FOUO requirements',
       'Full audit trail for contracting officers',
     ],
   },
 ];
 
 const SECURITY_BADGES = [
-  { label: 'NIST 800-171', sub: 'Compliant' },
-  { label: 'FedRAMP', sub: 'In Process' },
-  { label: 'CUI/FOUO', sub: 'Handling Certified' },
-  { label: 'CMMC Level 2', sub: 'Ready' },
-  { label: 'IL4', sub: 'Compatible' },
-  { label: 'DISA STIG', sub: 'Hardened' },
+  { label: 'NIST 800-171', sub: 'Design target' },
+  { label: 'FedRAMP', sub: 'Design target' },
+  { label: 'CUI/FOUO', sub: 'Designed for handling' },
+  { label: 'CMMC Level 2', sub: 'Built for' },
+  { label: 'IL4', sub: 'Design target' },
+  { label: 'DISA STIG', sub: 'Design target' },
 ];
 
 const SBIR_REQS = [
-  { req: 'ASOT Data Synthesis', cap: 'Fuses data from 40+ verified sources (government contracts, VC filings, patent databases, and academic research) into a single, queryable intelligence layer.' },
-  { req: 'Real-Time VC Flow Tracking', cap: 'Investment monitoring across 200+ defense-relevant funds, mapped against RDT&E priorities and Objective Force Design themes.' },
+  { req: 'ASOT Data Synthesis', cap: 'Designed to synthesize data from public and licensed sources (government contracts, VC filings, patent databases, and academic research) into a single, queryable intelligence layer.' },
+  { req: 'Real-Time VC Flow Tracking', cap: 'Designed to track VC flows across defense-relevant funds, mapped against RDT&E priorities and Objective Force Design themes.' },
   { req: 'AI Knowledge Synthesis', cap: 'Anthropic Claude Sonnet generates structured intelligence briefs per entity, theme-tagged across 15 capability domains, with human-in-the-loop review workflow.' },
-  { req: 'Multi-Layer Risk & Governance', cap: 'FOCI screening, CMMC Level 2 readiness, TRL scoring (DoD 1–9 scale), and CUI/FOUO-compliant data handling, each with a full, auditable evidence chain.' },
+  { req: 'Multi-Layer Risk & Governance', cap: 'FOCI screening, CMMC Level 2 readiness, TRL scoring (DoD 1–9 scale), and data handling designed for CUI and FOUO requirements, each with a full, auditable evidence chain.' },
   { req: 'Zero-Code Operational Interface', cap: 'No engineering support required. S&T analysts and contracting officers query, filter, and export briefing packages in minutes, not weeks.' },
   { req: 'Modular, Open Architecture', cap: 'REST API-first design enables integration with existing DoD data environments. Modules deploy independently or as a complete platform stack.' },
 ];
 
-const TAGS = ['S&T Ecosystem Synthesis', 'Co-Investment Decision Support', 'AI Knowledge Synthesis', 'Claude Sonnet AI Engine', 'ASOT Data Fusion', 'Dual-Use Technology ID', 'FOCI Risk Screening', 'CMMC Readiness Scoring', 'CUI/FOUO Compliant', 'Open Architecture', 'Modular Design'];
+const TAGS = ['S&T Ecosystem Synthesis', 'Co-Investment Decision Support', 'AI Knowledge Synthesis', 'Claude Sonnet AI Engine', 'ASOT Data Fusion', 'Dual-Use Technology ID', 'FOCI Risk Screening', 'CMMC Readiness Scoring', 'Designed for CUI/FOUO Handling', 'Open Architecture', 'Modular Design'];
 const TAG_STYLES = [
   { bg: 'rgba(37,99,235,0.07)', color: '#1D4ED8', border: 'rgba(37,99,235,0.15)' },
   { bg: 'rgba(16,185,129,0.07)', color: '#065F46', border: 'rgba(16,185,129,0.15)' },
@@ -125,7 +125,7 @@ export default function PlatformPage() {
             <div className="mt-20 max-w-5xl mx-auto">
               <PlatformMockup />
               <p className="mt-5 text-[12px]" style={{ color: 'rgba(255,255,255,0.35)', fontFamily: 'IBM Plex Mono, monospace', letterSpacing: '0.05em' }}>
-                LIVE PLATFORM · ECOSYSTEM MODULE · DEMONSTRATION DATA
+                SAMPLE INTERFACE · ECOSYSTEM MODULE · DEMONSTRATION DATA
               </p>
             </div>
           </ScrollReveal>
@@ -216,7 +216,7 @@ export default function PlatformPage() {
                   Casimir Intelligence was purpose-built for U.S. Space Force Task Force Futures in response to a Direct-to-Phase II SBIR solicitation, the DoD's fast-track mechanism for companies demonstrating working capability at the time of proposal. Our proposal is submitted; the award decision is pending.
                 </p>
                 <p className="text-[15px] text-[#64748B] mb-8" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
-                  We are not proposing to build this. The platform is functioning. TF-F needs this capability now, not in three years.
+                  This is a working demonstration of the proposed capability, not a concept sketch. The award decision is pending.
                 </p>
                 <div className="flex gap-2 flex-wrap">
                   {TAGS.map((tag, i) => {
@@ -246,7 +246,7 @@ export default function PlatformPage() {
                 <div className="mt-6 rounded-xl p-5" style={{ background: '#0B132B' }}>
                   <div className="text-[11px] font-semibold tracking-widest uppercase mb-2" style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'Inter, sans-serif' }}>Phase II Feasibility Standard</div>
                   <p className="text-[13px] m-0" style={{ color: 'rgba(255,255,255,0.65)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
-                    Direct-to-Phase II requires a functioning platform, not a prototype, at time of proposal. Casimir Intelligence satisfies this standard.
+                    Direct-to-Phase II requires a functioning capability, not a concept, at the time of proposal. Casimir Intelligence is offered as that working demonstration.
                   </p>
                 </div>
               </div>
@@ -262,7 +262,7 @@ export default function PlatformPage() {
             <div className="text-[11px] font-semibold tracking-widest uppercase mb-4" style={{ color: '#60A5FA', fontFamily: 'Inter, sans-serif' }}>Security &amp; Compliance</div>
             <h2 className="font-bold text-white mb-5" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>Built to operate in the DoD environment.</h2>
             <p className="text-[17px] max-w-xl mx-auto mb-14" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
-              Casimir Intelligence meets or exceeds all compliance requirements for handling Controlled Unclassified Information in defense acquisition contexts.
+              Casimir Intelligence is designed to meet the requirements for handling Controlled Unclassified Information in defense acquisition contexts.
             </p>
           </ScrollReveal>
           <StaggerReveal className="flex gap-4 justify-center flex-wrap" staggerMs={80}>

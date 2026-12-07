@@ -8,7 +8,7 @@ const ROLES = ['S&T Analyst', 'Contracting Officer', 'Innovation Leader / Progra
 const STEPS = [
   { step: '01', title: 'Intake Review', desc: 'Your access request is reviewed within 1 business day.' },
   { step: '02', title: 'Scoped Demo', desc: 'A 45-minute Casimir Intelligence demonstration tailored to your S&T domain.' },
-  { step: '03', title: 'Pilot Access', desc: 'Qualifying organizations receive 30-day pilot access to the full platform.' },
+  { step: '03', title: 'Pilot Access', desc: 'Qualifying organizations may be offered a scoped pilot, subject to review.' },
 ];
 
 interface FormState {
@@ -99,7 +99,7 @@ export default function ContactPage() {
               </div>
             ))}
             <div className="rounded-xl p-4 text-[12px] text-[#334155]" style={{ background: 'rgba(37,99,235,0.06)', border: '1px solid rgba(37,99,235,0.15)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>
-              All information provided is handled under CUI/FOUO protocols by Casimir Systems. This form does not transmit classified information.
+              Do not submit CUI, FOUO, or classified information through this form. Use only unclassified, publicly releasable details.
             </div>
           </div>
 

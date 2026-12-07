@@ -47,9 +47,9 @@ used directly as hex throughout `app/` and `components/`:
 - **Middle dot (`·`)** for compact status/label pairs, e.g. `"D2P2 Submitted · Space Force"`, `"Flagship Product · Operational"`. This is the house convention; don't reach for an em dash here (see `.cursor/rules/copy-style.mdc`).
 - **Colon (`:`)** for a label followed by its explanation, e.g. `"Casimir Systems: AI Decision Support..."`.
 - Use the shared badge components (`components/risk-badge.tsx`) for status pills rather than a new inline colored `<span>`:
-  - `StatusBadge` (`active` | `targeted` | `monitoring` | `future`): defense domains, innovation pathways, engagement status
+  - `StatusBadge` (`active` | `submitted` | `targeted` | `monitoring` | `future`): defense domains, innovation pathways, engagement status. Use `submitted` for a proposal that is in, not `active`.
   - `TrlBadge`: DoD Technology Readiness Level (1–9) display
-  - `ComplianceBadge` (`aligned` | `pending` | `na`): compliance framework status
+  - `ComplianceBadge` (`aligned` | `pending` | `na` | `targeting`): compliance framework status. Use `targeting` ("Design target") unless a certification is confirmed.
   - `RiskBadge` (`high` | `medium` | `low`): risk/verification level
 
 ## Motion
