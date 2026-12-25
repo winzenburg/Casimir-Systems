@@ -112,7 +112,7 @@ export function Footer() {
               className="block mt-2 text-[11px] tracking-wider uppercase mono-metric"
               style={{ color: '#9BACC8', letterSpacing: '0.06em' }}
             >
-              Built for CUI // FOUO Workflows
+              Designed for CUI and FOUO Handling
             </div>
             <div
               className="block mt-1.5 text-[11px] tracking-wider uppercase mono-metric"

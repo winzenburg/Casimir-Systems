@@ -87,7 +87,7 @@ export async function POST(req: NextRequest) {
             <p style="font-size: 15px; line-height: 1.7; margin: 0 0 20px;">Hi ${name},</p>
             <p style="font-size: 15px; line-height: 1.7; margin: 0 0 20px;">We've received your request for access to <strong>Casimir Intelligence</strong>. A member of the Casimir Systems team will reach out within one business day to schedule your platform demonstration.</p>
             <div style="background: rgba(37,99,235,0.06); border: 1px solid rgba(37,99,235,0.15); border-radius: 8px; padding: 20px; margin: 28px 0;">
-              <p style="font-size: 13px; color: #334155; line-height: 1.65; margin: 0;">All information provided is handled under CUI/FOUO protocols by Casimir Systems.</p>
+              <p style="font-size: 13px; color: #334155; line-height: 1.65; margin: 0;">Do not submit CUI, FOUO, or classified information through this form. Use only unclassified, publicly releasable details.</p>
             </div>
             <p style="font-size: 14px; color: #64748B; margin: 0;">Casimir Systems: <a href="https://casimirsystems.com" style="color: #2563EB; text-decoration: none;">casimirsystems.com</a></p>
           </div>
