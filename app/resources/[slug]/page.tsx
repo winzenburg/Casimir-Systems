@@ -42,7 +42,7 @@ export default async function ArticlePage({ params }: Props) {
           <Link
             href="/resources"
             className="inline-flex items-center gap-2 text-[12px] font-medium mb-8 transition-colors hover:text-white"
-            style={{ color: '#AFB3BB', fontFamily: 'IBM Plex Sans, sans-serif' }}
+            style={{ color: '#ADB4BA', fontFamily: 'IBM Plex Sans, sans-serif' }}
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             Intelligence Hub
@@ -61,11 +61,11 @@ export default async function ArticlePage({ params }: Props) {
           </h1>
           <p
             className="text-lg mb-8"
-            style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}
+            style={{ color: '#D1D8DE', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}
           >
             {article.description}
           </p>
-          <div className="flex items-center gap-4" style={{ color: '#9BACC8', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 13 }}>
+          <div className="flex items-center gap-4" style={{ color: '#9CADC9', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 13 }}>
             <span>Casimir Systems</span>
             <span>·</span>
             <span>{article.date}</span>
@@ -80,7 +80,7 @@ export default async function ArticlePage({ params }: Props) {
         <div className="max-w-3xl mx-auto">
           <div
             className="rounded-2xl p-10 md:p-14"
-            style={{ background: '#FAFCFF', border: '1px solid #E0E2E5' }}
+            style={{ background: '#F9FCFF', border: '1px solid #DFE2E5' }}
           >
             {article.sections.map((section, i) => (
               <div key={i} className={i > 0 ? 'mt-10' : ''}>
@@ -112,7 +112,7 @@ export default async function ArticlePage({ params }: Props) {
             <Link
               href="/resources"
               className="inline-flex items-center gap-2 text-[13px] font-medium transition-colors"
-              style={{ color: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif' }}
+              style={{ color: '#0076B4', fontFamily: 'IBM Plex Sans, sans-serif' }}
             >
               <ArrowLeft className="w-4 h-4" />
               All articles
@@ -120,7 +120,7 @@ export default async function ArticlePage({ params }: Props) {
             <Link
               href="/contact"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px text-[13px]"
-              style={{ background: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif' }}
+              style={{ background: '#0076B4', fontFamily: 'IBM Plex Sans, sans-serif' }}
             >
               Work With Us
             </Link>

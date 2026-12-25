@@ -48,8 +48,8 @@ export function Nav() {
           background: scrolled ? 'rgba(11, 19, 43, 0.94)' : '#0B132B',
           backdropFilter: scrolled ? 'blur(14px)' : 'none',
           borderBottom: scrolled
-            ? '1px solid rgba(155, 172, 200, 0.18)'
-            : '1px solid rgba(155, 172, 200, 0.08)',
+            ? '1px solid rgba(156, 173, 201, 0.18)'
+            : '1px solid rgba(156, 173, 201, 0.08)',
           boxShadow: scrolled ? '0 8px 28px -8px rgba(4, 9, 22, 0.45)' : 'none',
         }}
       >
@@ -59,7 +59,7 @@ export function Nav() {
             href="/"
             className="inline-flex items-center gap-2.5 shrink-0 min-h-[44px] rounded-full pr-2 transition-transform duration-200 active:scale-[0.96]"
           >
-            <div className="w-8 h-8 rounded-full bg-[#2563EB] flex items-center justify-center shadow-[0_2px_10px_rgba(37,99,235,0.4)]">
+            <div className="w-8 h-8 rounded-full bg-[#0076B4] flex items-center justify-center shadow-[0_2px_10px_rgba(0,118,180,0.4)]">
               <CasimirLogo />
             </div>
             <span
@@ -82,24 +82,24 @@ export function Nav() {
                   className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-full text-[14px] font-medium transition-all duration-[220ms] active:scale-[0.96]"
                   style={{
                     fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif',
-                    color: active ? '#F8FAFC' : '#D3D7DF',
+                    color: active ? '#F8FAFC' : '#D1D8DE',
                     background: active
-                      ? 'color-mix(in srgb, #78ACFF 16%, transparent)'
+                      ? 'color-mix(in srgb, #5BB4F3 16%, transparent)'
                       : 'transparent',
                     border: active
-                      ? '1px solid rgba(120, 172, 255, 0.36)'
+                      ? '1px solid rgba(91, 180, 243, 0.36)'
                       : '1px solid transparent',
                   }}
                   onMouseEnter={(e) => {
                     if (!active) {
-                      e.currentTarget.style.background = 'color-mix(in srgb, #78ACFF 8%, transparent)';
+                      e.currentTarget.style.background = 'color-mix(in srgb, #5BB4F3 8%, transparent)';
                       e.currentTarget.style.color = '#F8FAFC';
                     }
                   }}
                   onMouseLeave={(e) => {
                     if (!active) {
                       e.currentTarget.style.background = 'transparent';
-                      e.currentTarget.style.color = '#D3D7DF';
+                      e.currentTarget.style.color = '#D1D8DE';
                     }
                   }}
                 >
@@ -135,9 +135,9 @@ export function Nav() {
             className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full text-[#F8FAFC] transition-colors active:scale-[0.96]"
             style={{
               background: mobileOpen
-                ? 'color-mix(in srgb, #78ACFF 16%, transparent)'
-                : 'rgba(155, 172, 200, 0.1)',
-              border: '1px solid rgba(155, 172, 200, 0.22)',
+                ? 'color-mix(in srgb, #5BB4F3 16%, transparent)'
+                : 'rgba(156, 173, 201, 0.1)',
+              border: '1px solid rgba(156, 173, 201, 0.22)',
             }}
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -160,7 +160,7 @@ export function Nav() {
             className="fixed inset-x-0 top-[72px] z-40 md:hidden border-b px-6 py-6"
             style={{
               background: '#111A36',
-              borderColor: 'rgba(155, 172, 200, 0.2)',
+              borderColor: 'rgba(156, 173, 201, 0.2)',
               boxShadow: '0 24px 48px -8px rgba(4, 9, 22, 0.65)',
             }}
           >
@@ -175,12 +175,12 @@ export function Nav() {
                     aria-current={active ? 'page' : undefined}
                     className="flex items-center min-h-[44px] px-4 py-2.5 rounded-full text-[15px] font-medium transition-colors"
                     style={{
-                      color: active ? '#F8FAFC' : '#D3D7DF',
+                      color: active ? '#F8FAFC' : '#D1D8DE',
                       background: active
-                        ? 'color-mix(in srgb, #78ACFF 16%, transparent)'
+                        ? 'color-mix(in srgb, #5BB4F3 16%, transparent)'
                         : 'transparent',
                       border: active
-                        ? '1px solid rgba(120, 172, 255, 0.36)'
+                        ? '1px solid rgba(91, 180, 243, 0.36)'
                         : '1px solid transparent',
                     }}
                   >
@@ -188,7 +188,7 @@ export function Nav() {
                   </Link>
                 );
               })}
-              <div className="pt-3 mt-2 border-t" style={{ borderColor: 'rgba(155, 172, 200, 0.16)' }}>
+              <div className="pt-3 mt-2 border-t" style={{ borderColor: 'rgba(156, 173, 201, 0.16)' }}>
                 <Link
                   href="/contact"
                   onClick={() => setMobileMenuPath(null)}

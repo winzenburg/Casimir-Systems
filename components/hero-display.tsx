@@ -13,10 +13,10 @@ interface OrbNode {
 }
 
 const COLORS: Record<NodeType, string> = {
-  feed:      '#2563EB',
-  human:     '#FFA965',
-  validated: '#58D6A8',
-  risk:      '#FF7F87',
+  feed:      '#0076B4',
+  human:     '#F3B24E',
+  validated: '#63D5AA',
+  risk:      '#FC8289',
 };
 
 const NODES: OrbNode[] = [
@@ -72,7 +72,7 @@ export function HeroDisplay() {
         className="absolute top-8 left-12 z-20"
         style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: 10, lineHeight: 1.7 }}
       >
-        <div style={{ color: '#58D6A8', letterSpacing: '0.09em' }}>● SYNTHESIS ACTIVE</div>
+        <div style={{ color: '#63D5AA', letterSpacing: '0.09em' }}>● SYNTHESIS ACTIVE</div>
         <div style={{ color: 'rgba(255,255,255,0.28)', letterSpacing: '0.06em' }}>CASIMIR DECISION LAYER · DEMO</div>
         <div style={{ color: 'rgba(255,255,255,0.18)', letterSpacing: '0.06em' }}>SAMPLE DATA // NOT A CLASSIFICATION MARKING</div>
       </div>
@@ -84,7 +84,7 @@ export function HeroDisplay() {
       >
         <div style={{ color: 'rgba(255,255,255,0.32)', letterSpacing: '0.06em' }}>FEEDS: 2,847</div>
         <div style={{ color: 'rgba(255,255,255,0.32)', letterSpacing: '0.06em' }}>DOMAINS: SPACE·AIR·GND·MAR</div>
-        <div style={{ color: '#FFA965', letterSpacing: '0.06em' }}>FLAGS: 12 ACTIVE</div>
+        <div style={{ color: '#F3B24E', letterSpacing: '0.06em' }}>FLAGS: 12 ACTIVE</div>
       </div>
 
       {/* HUD — bottom left */}
@@ -108,7 +108,7 @@ export function HeroDisplay() {
       {/* Legend */}
       <div className="absolute bottom-8 z-20" style={{ left: '50%', transform: 'translateX(-50%)' }}>
         <div className="flex items-center gap-5" style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: 9, color: 'rgba(255,255,255,0.28)', letterSpacing: '0.07em' }}>
-          {([['#58D6A8', 'VALIDATED'], ['#2563EB', 'FEED'], ['#FFA965', 'HUMAN LOOP'], ['#FF7F87', 'RISK FLAG']] as [string, string][]).map(([color, label]) => (
+          {([['#63D5AA', 'VALIDATED'], ['#0076B4', 'FEED'], ['#F3B24E', 'HUMAN LOOP'], ['#FC8289', 'RISK FLAG']] as [string, string][]).map(([color, label]) => (
             <div key={label} className="flex items-center gap-1.5">
               <div className="w-1.5 h-1.5 rounded-full" style={{ background: color }} />
               {label}
@@ -142,9 +142,9 @@ export function HeroDisplay() {
             </feMerge>
           </filter>
           <radialGradient id="hdAmbient" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="rgba(37,99,235,0.14)" />
-            <stop offset="55%" stopColor="rgba(37,99,235,0.04)" />
-            <stop offset="100%" stopColor="rgba(37,99,235,0)" />
+            <stop offset="0%" stopColor="rgba(0,118,180,0.14)" />
+            <stop offset="55%" stopColor="rgba(0,118,180,0.04)" />
+            <stop offset="100%" stopColor="rgba(0,118,180,0)" />
           </radialGradient>
         </defs>
 
@@ -152,10 +152,10 @@ export function HeroDisplay() {
         <ellipse cx={CX} cy={CY} rx="330" ry="330" fill="url(#hdAmbient)" />
 
         {/* Crosshairs */}
-        <line x1="0" y1={CY} x2="600" y2={CY} stroke="rgba(37,99,235,0.07)" strokeWidth="0.5" />
-        <line x1={CX} y1="0" x2={CX} y2="780" stroke="rgba(37,99,235,0.07)" strokeWidth="0.5" />
-        <line x1={CX - 270} y1={CY - 270} x2={CX + 270} y2={CY + 270} stroke="rgba(37,99,235,0.03)" strokeWidth="0.5" />
-        <line x1={CX + 270} y1={CY - 270} x2={CX - 270} y2={CY + 270} stroke="rgba(37,99,235,0.03)" strokeWidth="0.5" />
+        <line x1="0" y1={CY} x2="600" y2={CY} stroke="rgba(0,118,180,0.07)" strokeWidth="0.5" />
+        <line x1={CX} y1="0" x2={CX} y2="780" stroke="rgba(0,118,180,0.07)" strokeWidth="0.5" />
+        <line x1={CX - 270} y1={CY - 270} x2={CX + 270} y2={CY + 270} stroke="rgba(0,118,180,0.03)" strokeWidth="0.5" />
+        <line x1={CX + 270} y1={CY - 270} x2={CX - 270} y2={CY + 270} stroke="rgba(0,118,180,0.03)" strokeWidth="0.5" />
 
         {/* Orbital rings */}
         {[120, 200, 278].map((r, i) => (
@@ -163,14 +163,14 @@ export function HeroDisplay() {
             key={r}
             cx={CX} cy={CY} r={r}
             fill="none"
-            stroke="rgba(37,99,235,0.13)"
+            stroke="rgba(0,118,180,0.13)"
             strokeWidth={i === 0 ? 0.8 : 0.5}
             strokeDasharray={i === 2 ? '4 9' : undefined}
           />
         ))}
 
         {/* Outer tick ring */}
-        <circle cx={CX} cy={CY} r="308" fill="none" stroke="rgba(37,99,235,0.18)" strokeWidth="0.4" />
+        <circle cx={CX} cy={CY} r="308" fill="none" stroke="rgba(0,118,180,0.18)" strokeWidth="0.4" />
         {Array.from({ length: 72 }).map((_, i) => {
           const angle = i * 5;
           const r1 = 308;
@@ -182,7 +182,7 @@ export function HeroDisplay() {
               key={i}
               x1={p1.x} y1={p1.y}
               x2={p2.x} y2={p2.y}
-              stroke="rgba(37,99,235,0.22)"
+              stroke="rgba(0,118,180,0.22)"
               strokeWidth={i % 18 === 0 ? 1.2 : i % 6 === 0 ? 0.7 : 0.35}
             />
           );
@@ -197,7 +197,7 @@ export function HeroDisplay() {
               x={p.x} y={p.y + 3}
               textAnchor="middle"
               fontSize="7"
-              fill="rgba(37,99,235,0.38)"
+              fill="rgba(0,118,180,0.38)"
               style={{ fontFamily: 'IBM Plex Mono, monospace' }}
             >
               {angle}°
@@ -210,13 +210,13 @@ export function HeroDisplay() {
           {/* Trailing fade wedge */}
           <path
             d={`M ${CX} ${CY} L ${polar(308, 0).x} ${polar(308, 0).y} A 308 308 0 0 0 ${polar(308, -55).x} ${polar(308, -55).y} Z`}
-            fill="rgba(37,99,235,0.05)"
+            fill="rgba(0,118,180,0.05)"
           />
           {/* Sweep arm line */}
           <line
             x1={CX} y1={CY}
             x2={CX} y2={CY - 308}
-            stroke="rgba(37,99,235,0.55)"
+            stroke="rgba(0,118,180,0.55)"
             strokeWidth="1"
           />
         </g>
@@ -247,7 +247,7 @@ export function HeroDisplay() {
               key={`spoke-${i}`}
               x1={CX} y1={CY}
               x2={p.x} y2={p.y}
-              stroke="rgba(37,99,235,0.2)"
+              stroke="rgba(0,118,180,0.2)"
               strokeWidth="0.6"
               style={{ animation: `edgeFade 4s ease-in-out ${i * 0.5}s infinite` }}
             />
@@ -284,7 +284,7 @@ export function HeroDisplay() {
                   x={lx} y={labelP.y + 3.5}
                   textAnchor={anchor}
                   fontSize="6.8"
-                  fill={n.type === 'risk' ? '#FF7F87' : n.type === 'human' ? '#FFA965' : '#9BACC8'}
+                  fill={n.type === 'risk' ? '#FC8289' : n.type === 'human' ? '#F3B24E' : '#9CADC9'}
                   style={{ fontFamily: 'IBM Plex Mono, monospace', letterSpacing: '0.05em' }}
                 >
                   {n.label}
@@ -298,12 +298,12 @@ export function HeroDisplay() {
         <g>
           <circle
             cx={CX} cy={CY} r="42"
-            fill="rgba(37,99,235,0.07)"
+            fill="rgba(0,118,180,0.07)"
             style={{ animation: 'nodePulse 4s ease-out 0s infinite' }}
           />
-          <circle cx={CX} cy={CY} r="25" fill="rgba(37,99,235,0.14)" />
-          <circle cx={CX} cy={CY} r="25" fill="none" stroke="rgba(37,99,235,0.35)" strokeWidth="0.8" strokeDasharray="5 5" />
-          <circle cx={CX} cy={CY} r="14" fill="#1d4ed8" filter="url(#hdHubGlow)" />
+          <circle cx={CX} cy={CY} r="25" fill="rgba(0,118,180,0.14)" />
+          <circle cx={CX} cy={CY} r="25" fill="none" stroke="rgba(0,118,180,0.35)" strokeWidth="0.8" strokeDasharray="5 5" />
+          <circle cx={CX} cy={CY} r="14" fill="#005482" filter="url(#hdHubGlow)" />
           <circle cx={CX} cy={CY} r="5" fill="#fff" opacity={0.9} />
         </g>
 

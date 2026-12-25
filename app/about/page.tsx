@@ -46,15 +46,15 @@ export default function AboutPage() {
         <div className="grid-bg absolute inset-0 opacity-40 pointer-events-none" />
         <div className="relative max-w-4xl mx-auto">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#78ACFF] mb-5" style={{ fontFamily: 'Inter, sans-serif' }}>The Company</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#5BB4F3] mb-5" style={{ fontFamily: 'Inter, sans-serif' }}>The Company</div>
             <h1 className="font-extrabold text-white mb-6" style={{ fontSize: 'clamp(36px,4.5vw,60px)', fontFamily: 'Inter, sans-serif', lineHeight: 1.1, letterSpacing: '-0.03em' }}>
               Building the software<br />that secures the future.
             </h1>
-            <p className="text-lg mb-10 max-w-2xl mx-auto" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+            <p className="text-lg mb-10 max-w-2xl mx-auto" style={{ color: '#D1D8DE', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
               Casimir Systems is an agile defense technology firm building AI-driven decision support applications for the U.S. Department of Defense. Applications are designed for operational use, not multi-year deployments.
             </p>
             <Link href="/platform" className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-[12px] font-semibold text-white transition-colors duration-200 hover:bg-white/10" style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', fontFamily: 'Inter, sans-serif' }}>
-              <span className="w-1.5 h-1.5 rounded-full bg-[#78ACFF]" />
+              <span className="w-1.5 h-1.5 rounded-full bg-[#5BB4F3]" />
               <span className="text-white/50 font-normal">Current product:</span>
               Casimir Intelligence →
             </Link>
@@ -63,24 +63,24 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F2F5F8' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
             <div className="text-center mb-14">
-              <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Company Character · The Strategic Builder</div>
+              <div className="text-[11px] font-semibold tracking-widest uppercase text-[#0076B4] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Company Character · The Strategic Builder</div>
               <h2 className="font-bold text-[#0B132B] mb-4" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.025em', lineHeight: 1.2 }}>Authoritative. Agile. Built to ship.</h2>
-              <p className="text-[17px] text-[#575D68] max-w-2xl mx-auto" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+              <p className="text-[17px] text-[#545F67] max-w-2xl mx-auto" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
                 Casimir Systems doesn&apos;t sell enterprise transformation. We build precise, modular software that works on day one, and we stand behind it with evidence, not marketing.
               </p>
             </div>
           </ScrollReveal>
           <StaggerReveal className="grid md:grid-cols-2 gap-6" staggerMs={100}>
             {VALUES.map((v) => (
-              <div key={v.title} className="rounded-[20px] p-8 flex gap-5" style={{ background: '#FAFCFF', border: '1px solid #E0E2E5' }}>
-                <div className="w-1 rounded-sm bg-[#2563EB] shrink-0" />
+              <div key={v.title} className="rounded-[20px] p-8 flex gap-5" style={{ background: '#F9FCFF', border: '1px solid #DFE2E5' }}>
+                <div className="w-1 rounded-sm bg-[#0076B4] shrink-0" />
                 <div>
                   <h3 className="font-semibold text-[#0B132B] mb-2.5 text-[17px]" style={{ fontFamily: 'Inter, sans-serif' }}>{v.title}</h3>
-                  <p className="text-[14px] text-[#575D68]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>{v.desc}</p>
+                  <p className="text-[14px] text-[#545F67]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>{v.desc}</p>
                 </div>
               </div>
             ))}
@@ -89,12 +89,12 @@ export default function AboutPage() {
       </section>
 
       {/* DoD Domains */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#FAFCFF', borderTop: '1px solid #E0E2E5' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F9FCFF', borderTop: '1px solid #DFE2E5' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Defense Domains</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#0076B4] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Defense Domains</div>
             <h2 className="font-bold text-[#0B132B] mb-4" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.025em', lineHeight: 1.2 }}>Built for DoD. Built for any branch.</h2>
-            <p className="text-[17px] text-[#575D68] max-w-2xl mb-12" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-[17px] text-[#545F67] max-w-2xl mb-12" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               Casimir Systems is not a single-contract company. Our methodology (auditable, human-in-the-loop AI that collapses analysis cycles from weeks to near-real-time) applies wherever DoD stakeholders need faster, more defensible decision support. We prioritize innovation pathways with the shortest chain between operator need and fielded capability.
             </p>
           </ScrollReveal>
@@ -103,9 +103,9 @@ export default function AboutPage() {
               const isSubmitted = d.status === 'submitted';
               const isTargeted = d.status === 'targeted';
               return (
-                <div key={d.label} className="rounded-[20px] p-6 flex gap-4" style={{ background: isSubmitted ? '#0B132B' : '#F8FAFC', border: isSubmitted ? '1px solid rgba(255,169,101,0.35)' : isTargeted ? '1px solid rgba(37,99,235,0.4)' : '1px solid #E0E2E5' }}>
+                <div key={d.label} className="rounded-[20px] p-6 flex gap-4" style={{ background: isSubmitted ? '#0B132B' : '#F8FAFC', border: isSubmitted ? '1px solid rgba(243,178,78,0.35)' : isTargeted ? '1px solid rgba(0,118,180,0.4)' : '1px solid #DFE2E5' }}>
                   <div className="shrink-0 mt-1">
-                    <div className="w-2 h-2 rounded-full mt-1.5" style={{ background: isSubmitted ? '#FFA965' : isTargeted ? '#2563EB' : '#CBD5E1' }} />
+                    <div className="w-2 h-2 rounded-full mt-1.5" style={{ background: isSubmitted ? '#F3B24E' : isTargeted ? '#0076B4' : '#CBD5E1' }} />
                   </div>
                   <div>
                     <div className="font-semibold mb-1 text-[14px]" style={{ fontFamily: 'Inter, sans-serif', color: isSubmitted ? '#fff' : '#0B132B' }}>{d.label}</div>
@@ -124,17 +124,17 @@ export default function AboutPage() {
       </section>
 
       {/* Founder */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8', borderTop: '1px solid #E0E2E5' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F2F5F8', borderTop: '1px solid #DFE2E5' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-10 text-center" style={{ fontFamily: 'Inter, sans-serif' }}>Founder &amp; Principal Investigator</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#0076B4] mb-10 text-center" style={{ fontFamily: 'Inter, sans-serif' }}>Founder &amp; Principal Investigator</div>
           </ScrollReveal>
 
           <ScrollReveal delay={100}>
-            <div className="grid lg:grid-cols-[280px_1fr] gap-16 rounded-2xl p-12 mb-10" style={{ background: '#F8FAFC', border: '1px solid #E0E2E5' }}>
+            <div className="grid lg:grid-cols-[280px_1fr] gap-16 rounded-2xl p-12 mb-10" style={{ background: '#F8FAFC', border: '1px solid #DFE2E5' }}>
               {/* Identity column */}
               <div className="flex flex-col items-center text-center">
-                <div className="w-[120px] h-[120px] rounded-full overflow-hidden mb-5" style={{ border: '3px solid rgba(37,99,235,0.25)' }}>
+                <div className="w-[120px] h-[120px] rounded-full overflow-hidden mb-5" style={{ border: '3px solid rgba(0,118,180,0.25)' }}>
                   <Image
                     src="/uploads/ryan-winzenburg.png"
                     alt="Ryan Winzenburg, Founder & Principal Investigator of Casimir Systems"
@@ -144,16 +144,16 @@ export default function AboutPage() {
                   />
                 </div>
                 <div className="text-[20px] font-bold text-[#0B132B] mb-1" style={{ fontFamily: 'Inter, sans-serif' }}>Ryan Winzenburg</div>
-                <div className="text-[13px] font-medium text-[#2563EB] mb-1" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>Founder &amp; Principal Investigator</div>
-                <div className="text-[12px] text-[#575D68] mb-5" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>191 S Mission Ridge Dr, Rossville, GA</div>
+                <div className="text-[13px] font-medium text-[#0076B4] mb-1" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>Founder &amp; Principal Investigator</div>
+                <div className="text-[12px] text-[#545F67] mb-5" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>191 S Mission Ridge Dr, Rossville, GA</div>
                 <div className="mt-3 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1" style={{ background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.25)' }}>
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#007C5A]" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#047C5A]" />
                   <span className="text-[10px] font-semibold" style={{ color: '#059669', fontFamily: 'Inter, sans-serif' }}>HUBZone-Eligible Principal Office</span>
                 </div>
-                <div className="w-full h-px bg-[#E0E2E5] my-5" />
+                <div className="w-full h-px bg-[#DFE2E5] my-5" />
                 <div className="w-full text-left">
                   <div className="text-[12px] font-semibold text-[#0B132B] mb-2" style={{ fontFamily: 'Inter, sans-serif' }}>Current Role</div>
-                  <div className="text-[11px] text-[#575D68] leading-relaxed" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>
+                  <div className="text-[11px] text-[#545F67] leading-relaxed" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>
                     Founder<br />
                     <span>Winzinvest</span>
                   </div>
@@ -162,18 +162,18 @@ export default function AboutPage() {
 
               {/* Bio column */}
               <div>
-                <p className="text-[16px] text-[#171B23] mb-6" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
+                <p className="text-[16px] text-[#141C22] mb-6" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
                   Ryan Winzenburg has spent 25+ years solving one problem: making complex systems navigable for the people who depend on them most. As a UX leader and information architect, he has built decision-support interfaces across federal government, healthcare, telecommunications, and enterprise technology, at organizations where the cost of a bad decision is measured in lives, dollars, or national infrastructure.
                 </p>
-                <p className="text-[16px] text-[#171B23] mb-8" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
+                <p className="text-[16px] text-[#141C22] mb-8" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
                   Casimir Systems is the synthesis of that career. The architecture behind Casimir Intelligence (multi-layer risk gates, zero-code interfaces, real-time data synthesis) draws directly from systems Ryan has built and validated in the field. He has compressed product development cycles from 18 months to 4 to 6 weeks on prior products, using AI-augmented workflows.
                 </p>
                 <div className="grid md:grid-cols-2 gap-3">
                   {EXPERIENCE.map((e, i) => (
-                    <div key={i} className="rounded-[20px] p-4" style={{ background: '#FAFCFF', border: '1px solid #E0E2E5' }}>
+                    <div key={i} className="rounded-[20px] p-4" style={{ background: '#F9FCFF', border: '1px solid #DFE2E5' }}>
                       <div className="text-[12px] font-semibold text-[#0B132B] mb-0.5" style={{ fontFamily: 'Inter, sans-serif' }}>{e.org}</div>
-                      <div className="text-[11px] text-[#2563EB] mb-1" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>{e.sub}</div>
-                      <div className="text-[11px] text-[#575D68] leading-snug" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>{e.detail}</div>
+                      <div className="text-[11px] text-[#0076B4] mb-1" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>{e.sub}</div>
+                      <div className="text-[11px] text-[#545F67] leading-snug" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>{e.detail}</div>
                     </div>
                   ))}
                 </div>
@@ -184,12 +184,12 @@ export default function AboutPage() {
           {/* Feasibility proof */}
           <ScrollReveal delay={150}>
             <div className="mb-2">
-              <div className="text-[11px] font-semibold tracking-widest uppercase text-[#575D68] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Demonstrated Feasibility · AI Platforms in Production</div>
+              <div className="text-[11px] font-semibold tracking-widest uppercase text-[#545F67] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Demonstrated Feasibility · AI Platforms in Production</div>
               <div className="grid md:grid-cols-2 gap-4">
                 <div className="rounded-[20px] p-7" style={{ background: '#0B132B', border: '1px solid rgba(255,255,255,0.08)' }}>
                   <div className="flex items-center gap-3 mb-4">
-                    <div className="w-9 h-9 rounded-lg flex items-center justify-center" style={{ background: 'rgba(37,99,235,0.2)', border: '1px solid rgba(37,99,235,0.3)' }}>
-                      <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9h12M9 3v12M5 5l8 8M13 5l-8 8" stroke="#2563EB" strokeWidth="1.5" strokeLinecap="round" /></svg>
+                    <div className="w-9 h-9 rounded-lg flex items-center justify-center" style={{ background: 'rgba(0,118,180,0.2)', border: '1px solid rgba(0,118,180,0.3)' }}>
+                      <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9h12M9 3v12M5 5l8 8M13 5l-8 8" stroke="#0076B4" strokeWidth="1.5" strokeLinecap="round" /></svg>
                     </div>
                     <div>
                       <div className="text-[14px] font-bold text-white" style={{ fontFamily: 'Inter, sans-serif' }}>Winzinvest</div>
@@ -203,7 +203,7 @@ export default function AboutPage() {
                 <div className="rounded-[20px] p-7" style={{ background: '#0B132B', border: '1px solid rgba(255,255,255,0.08)' }}>
                   <div className="flex items-center gap-3 mb-4">
                     <div className="w-9 h-9 rounded-lg flex items-center justify-center" style={{ background: 'rgba(16,185,129,0.15)', border: '1px solid rgba(16,185,129,0.3)' }}>
-                      <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6" stroke="#007C5A" strokeWidth="1.5" /><path d="M6 9l2 2 4-4" stroke="#007C5A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                      <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6" stroke="#047C5A" strokeWidth="1.5" /><path d="M6 9l2 2 4-4" stroke="#047C5A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
                     </div>
                     <div>
                       <div className="text-[14px] font-bold text-white" style={{ fontFamily: 'Inter, sans-serif' }}>Kinlet</div>
@@ -220,10 +220,10 @@ export default function AboutPage() {
 
           {/* Hiring CTA */}
           <ScrollReveal delay={200}>
-            <div className="mt-8 p-7 rounded-[20px] flex items-center justify-between gap-8" style={{ background: '#F8FAFC', border: '1px solid #E0E2E5' }}>
+            <div className="mt-8 p-7 rounded-[20px] flex items-center justify-between gap-8" style={{ background: '#F8FAFC', border: '1px solid #DFE2E5' }}>
               <div>
                 <div className="text-[14px] font-semibold text-[#0B132B] mb-1.5" style={{ fontFamily: 'Inter, sans-serif' }}>Building the team.</div>
-                <div className="text-[13px] text-[#575D68]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>
+                <div className="text-[13px] text-[#545F67]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>
                   Casimir Systems is actively recruiting for key roles in intelligence analysis, platform engineering, and DoD acquisition advisory. If you have relevant experience and share the mission, we want to hear from you.
                 </div>
               </div>

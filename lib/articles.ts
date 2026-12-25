@@ -21,7 +21,7 @@ export const ARTICLES: Article[] = [
     title: "The FOCI Problem: Why Foreign Influence is the DoD's Biggest Co-Investment Blind Spot",
     date: 'Apr 14, 2026',
     readTime: '8 min read',
-    color: '#2563EB',
+    color: '#0076B4',
     description:
       'Foreign Ownership, Control, or Influence screening sits at the center of every DoD co-investment decision, yet most acquisition workflows treat it as an afterthought. Here is why that is a systemic problem, and what it costs.',
     sections: [

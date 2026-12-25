@@ -60,11 +60,11 @@ export async function POST(req: NextRequest) {
               <tr><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 13px; color: #64748B; width: 140px;">Full Name</td><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 14px; font-weight: 600;">${name}</td></tr>
               <tr><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 13px; color: #64748B;">Organization</td><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 14px; font-weight: 600;">${org}</td></tr>
               <tr><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 13px; color: #64748B;">Role</td><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 14px;">${role}</td></tr>
-              <tr><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 13px; color: #64748B;">Email</td><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 14px;"><a href="mailto:${email}" style="color: #2563EB;">${email}</a></td></tr>
+              <tr><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 13px; color: #64748B;">Email</td><td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-size: 14px;"><a href="mailto:${email}" style="color: #0076B4;">${email}</a></td></tr>
               ${message ? `<tr><td style="padding: 10px 0; font-size: 13px; color: #64748B; vertical-align: top;">S&amp;T Domain</td><td style="padding: 10px 0; font-size: 14px; line-height: 1.6;">${message}</td></tr>` : ''}
             </table>
             <div style="margin-top: 28px;">
-              <a href="mailto:${email}?subject=Re: Casimir Intelligence Access Request" style="background: #2563EB; color: #fff; padding: 12px 24px; border-radius: 6px; font-size: 14px; font-weight: 600; text-decoration: none; display: inline-block;">Reply to ${name}</a>
+              <a href="mailto:${email}?subject=Re: Casimir Intelligence Access Request" style="background: #0076B4; color: #fff; padding: 12px 24px; border-radius: 6px; font-size: 14px; font-weight: 600; text-decoration: none; display: inline-block;">Reply to ${name}</a>
             </div>
           </div>
         </div>
@@ -86,10 +86,10 @@ export async function POST(req: NextRequest) {
           <div style="background: #F8FAFC; padding: 40px; border: 1px solid #E2E8F0; border-top: none; border-radius: 0 0 12px 12px;">
             <p style="font-size: 15px; line-height: 1.7; margin: 0 0 20px;">Hi ${name},</p>
             <p style="font-size: 15px; line-height: 1.7; margin: 0 0 20px;">We've received your request for access to <strong>Casimir Intelligence</strong>. A member of the Casimir Systems team will reach out within one business day to schedule your platform demonstration.</p>
-            <div style="background: rgba(37,99,235,0.06); border: 1px solid rgba(37,99,235,0.15); border-radius: 8px; padding: 20px; margin: 28px 0;">
+            <div style="background: rgba(0,118,180,0.06); border: 1px solid rgba(0,118,180,0.15); border-radius: 8px; padding: 20px; margin: 28px 0;">
               <p style="font-size: 13px; color: #334155; line-height: 1.65; margin: 0;">Do not submit CUI, FOUO, or classified information through this form. Use only unclassified, publicly releasable details.</p>
             </div>
-            <p style="font-size: 14px; color: #64748B; margin: 0;">Casimir Systems: <a href="https://casimirsystems.com" style="color: #2563EB; text-decoration: none;">casimirsystems.com</a></p>
+            <p style="font-size: 14px; color: #64748B; margin: 0;">Casimir Systems: <a href="https://casimirsystems.com" style="color: #0076B4; text-decoration: none;">casimirsystems.com</a></p>
           </div>
         </div>
       `,
