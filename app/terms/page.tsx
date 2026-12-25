@@ -13,11 +13,11 @@ const SECTIONS = [
   },
   {
     title: 'Use of Services',
-    body: `Casimir Systems provides AI-powered decision support applications for U.S. government and defense organizations. Access to the Casimir Intelligence platform is governed by individual contracts, memoranda of agreement, or authorized demonstration arrangements. Unauthorized access or use is strictly prohibited.`,
+    body: `Casimir Systems, LLC provides AI-powered decision support applications for U.S. government and defense organizations. Access to the Casimir Intelligence platform is governed by individual contracts, memoranda of agreement, or authorized demonstration arrangements. Unauthorized access or use is strictly prohibited.`,
   },
   {
     title: 'Intellectual Property',
-    body: `All content, software, and technology on this website and within Casimir Systems products, including but not limited to the Casimir Intelligence platform, its algorithms, user interfaces, and documentation, are the proprietary property of Casimir Systems, Inc. and are protected by applicable intellectual property laws. SBIR Data Rights apply as specified in applicable DFARS clauses.`,
+    body: `All content, software, and technology on this website and within Casimir Systems products, including but not limited to the Casimir Intelligence platform, its algorithms, user interfaces, and documentation, are the proprietary property of Casimir Systems, LLC and are protected by applicable intellectual property laws. If a future SBIR award includes data-rights clauses, those clauses will govern as specified in the applicable DFARS language.`,
   },
   {
     title: 'Government Rights',
@@ -25,11 +25,11 @@ const SECTIONS = [
   },
   {
     title: 'Disclaimer of Warranties',
-    body: `This website and its content are provided "as is" without warranty of any kind, express or implied. Casimir Systems makes no warranties regarding the accuracy, completeness, or suitability of any information on this site for any particular purpose. Platform warranties and SLAs are defined in individual government contracts.`,
+    body: `This website and its content are provided "as is" without warranty of any kind, express or implied. Casimir Systems, LLC makes no warranties regarding the accuracy, completeness, or suitability of any information on this site for any particular purpose. Platform warranties and SLAs are defined in individual government contracts.`,
   },
   {
     title: 'Limitation of Liability',
-    body: `To the maximum extent permitted by applicable law, Casimir Systems shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of this website or our services. Total liability shall not exceed amounts paid under the applicable contract in the preceding twelve months.`,
+    body: `To the maximum extent permitted by applicable law, Casimir Systems, LLC shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of this website or our services. Total liability shall not exceed amounts paid under the applicable contract in the preceding twelve months.`,
   },
   {
     title: 'Governing Law',
