@@ -25,15 +25,15 @@ export default function ResourcesPage() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative pt-36 pb-24 px-6 lg:px-10 text-center" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="relative pt-36 pb-24 px-6 lg:px-10 text-center" style={{ background: '#0B132B' }}>
         <div className="grid-bg absolute inset-0 opacity-40 pointer-events-none" />
         <div className="relative max-w-4xl mx-auto">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Casimir Systems · Intelligence Hub</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#78ACFF] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Casimir Systems · Intelligence Hub</div>
             <h1 className="font-extrabold text-white mb-5" style={{ fontSize: 'clamp(36px,4.5vw,60px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.03em', lineHeight: 1.1 }}>
               Thought leadership from the<br />frontier of defense tech.
             </h1>
-            <p className="text-lg max-w-2xl mx-auto" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-lg max-w-2xl mx-auto" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               Analysis, whitepapers, and research from the Casimir Systems intelligence team, covering S&T ecosystem trends, co-investment strategy, and DoD acquisition.
             </p>
           </ScrollReveal>
@@ -41,7 +41,7 @@ export default function ResourcesPage() {
       </section>
 
       {/* Articles */}
-      <section className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F8FAFC' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
             <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Latest Insights</div>
@@ -52,8 +52,8 @@ export default function ResourcesPage() {
               <Link
                 key={i}
                 href={`/resources/${a.slug}`}
-                className="rounded-xl overflow-hidden transition-all duration-200 hover:-translate-y-1 block"
-                style={{ background: '#fff', border: '1px solid #E2E8F0', boxShadow: '0 1px 3px rgba(0,0,0,0.05)' }}
+                className="rounded-[20px] overflow-hidden transition-all duration-200 hover:-translate-y-1 block"
+                style={{ background: '#FAFCFF', border: '1px solid #E0E2E5', boxShadow: '0 1px 3px rgba(0,0,0,0.05)' }}
               >
                 <div className="h-1" style={{ background: a.color }} />
                 <div className="p-7">
@@ -61,7 +61,7 @@ export default function ResourcesPage() {
                     {a.tag}
                   </div>
                   <h3 className="font-semibold text-[#0B132B] mb-5 text-[16px] leading-snug" style={{ fontFamily: 'Inter, sans-serif' }}>{a.title}</h3>
-                  <div className="flex justify-between text-[12px] text-[#64748B]" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>
+                  <div className="flex justify-between text-[12px] text-[#575D68]" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>
                     <span>{a.date}</span>
                     <span>{a.readTime}</span>
                   </div>
@@ -71,7 +71,7 @@ export default function ResourcesPage() {
           </StaggerReveal>
           <ScrollReveal delay={200}>
             <div className="mt-10 text-center">
-              <div className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[12px] text-[#64748B]" style={{ background: '#fff', border: '1px solid #E2E8F0', fontFamily: 'IBM Plex Sans, sans-serif' }}>
+              <div className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[12px] text-[#575D68]" style={{ background: '#fff', border: '1px solid #E0E2E5', fontFamily: 'IBM Plex Sans, sans-serif' }}>
                 Additional briefings publishing Q3 2026
               </div>
             </div>
@@ -80,21 +80,21 @@ export default function ResourcesPage() {
       </section>
 
       {/* Glossary */}
-      <section className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#fff', borderTop: '1px solid #E2E8F0' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#FAFCFF', borderTop: '1px solid #E0E2E5' }}>
         <div className="max-w-4xl mx-auto">
           <ScrollReveal>
             <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Reference</div>
             <h2 className="font-bold text-[#0B132B] mb-3" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>S&T Intelligence Glossary</h2>
-            <p className="text-[17px] text-[#64748B] mb-10" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-[17px] text-[#575D68] mb-10" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               Standard terminology used across the DoD co-investment and SBIR ecosystem.
             </p>
           </ScrollReveal>
           <ScrollReveal delay={100}>
-            <div className="rounded-xl overflow-hidden" style={{ border: '1px solid #E2E8F0' }}>
+            <div className="rounded-[20px] overflow-hidden" style={{ border: '1px solid #E0E2E5' }}>
               {GLOSSARY.map(([term, def], i) => (
-                <div key={i} className="grid" style={{ gridTemplateColumns: '160px 1fr', borderBottom: i < GLOSSARY.length - 1 ? '1px solid #E2E8F0' : 'none', background: i % 2 === 0 ? '#fff' : '#F8FAFC' }}>
-                  <div className="px-6 py-4 text-[13px] font-semibold text-[#2563EB]" style={{ fontFamily: 'Inter, sans-serif', borderRight: '1px solid #E2E8F0' }}>{term}</div>
-                  <div className="px-6 py-4 text-[14px] text-[#334155]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>{def}</div>
+                <div key={i} className="grid" style={{ gridTemplateColumns: '160px 1fr', borderBottom: i < GLOSSARY.length - 1 ? '1px solid #E0E2E5' : 'none', background: i % 2 === 0 ? '#fff' : '#F8FAFC' }}>
+                  <div className="px-6 py-4 text-[13px] font-semibold text-[#2563EB]" style={{ fontFamily: 'Inter, sans-serif', borderRight: '1px solid #E0E2E5' }}>{term}</div>
+                  <div className="px-6 py-4 text-[14px] text-[#171B23]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>{def}</div>
                 </div>
               ))}
             </div>
@@ -103,15 +103,15 @@ export default function ResourcesPage() {
       </section>
 
       {/* Stay informed CTA */}
-      <section className="py-28 lg:py-32 px-6 lg:px-10 text-center" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="py-28 lg:py-32 px-6 lg:px-10 text-center" style={{ background: '#0B132B' }}>
         <div className="max-w-xl mx-auto">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Intelligence Updates</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#78ACFF] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Intelligence Updates</div>
             <h2 className="font-bold text-white mb-5" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>Stay ahead of the S&T landscape.</h2>
-            <p className="text-[17px] mb-8" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-[17px] mb-8" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               Request early access to Casimir Intelligence and receive briefings as they publish.
             </p>
-            <a href="/contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px" style={{ background: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15 }}>
+            <a href="/contact" className="btn-primary btn-primary-lifted">
               Request Access
             </a>
           </ScrollReveal>

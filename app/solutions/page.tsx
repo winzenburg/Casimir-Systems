@@ -67,15 +67,15 @@ export default function SolutionsPage() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative pt-36 pb-24 px-6 lg:px-10" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="relative pt-36 pb-24 px-6 lg:px-10" style={{ background: '#0B132B' }}>
         <div className="grid-bg absolute inset-0 opacity-40 pointer-events-none" />
         <div className="relative max-w-5xl mx-auto text-center">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Casimir Systems · Who We Serve</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#78ACFF] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Casimir Systems · Who We Serve</div>
             <h1 className="font-extrabold text-white mb-5" style={{ fontSize: 'clamp(36px,4.5vw,60px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.03em', lineHeight: 1.1 }}>
               Precision tools for the people<br />making the decisions.
             </h1>
-            <p className="text-lg max-w-2xl mx-auto" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-lg max-w-2xl mx-auto" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               Casimir Systems builds decision support applications for the DoD acquisition workforce, across services, program offices, and innovation organizations. Every application is designed around the specific Jobs To Be Done of its users.
             </p>
           </ScrollReveal>
@@ -83,10 +83,10 @@ export default function SolutionsPage() {
       </section>
 
       {/* Persona switcher */}
-      <section className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F8FAFC' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8' }}>
         <div className="max-w-7xl mx-auto">
           {/* Tab switcher */}
-          <div className="flex gap-1 rounded-xl p-1 mb-14 w-fit" style={{ background: '#E2E8F0' }}>
+          <div className="flex gap-1 rounded-[20px] p-1 mb-14 w-fit" style={{ background: '#E0E2E5' }}>
             {PERSONAS.map((p, i) => (
               <button
                 key={i}
@@ -111,23 +111,23 @@ export default function SolutionsPage() {
             <div>
               <div className="text-[11px] font-semibold tracking-widest uppercase mb-2" style={{ color: persona.color, fontFamily: 'Inter, sans-serif' }}>{persona.subtitle}</div>
               <h2 className="font-bold text-[#0B132B] mb-5" style={{ fontSize: 32, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em', lineHeight: 1.25 }}>{persona.title}</h2>
-              <div className="rounded-xl p-6 mb-7" style={{ background: '#fff', border: '1px solid #E2E8F0' }}>
-                <div className="text-[11px] font-semibold tracking-widest uppercase text-[#64748B] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>The Challenge</div>
-                <p className="text-[15px] text-[#334155]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>{persona.challenge}</p>
+              <div className="rounded-[20px] p-6 mb-7" style={{ background: '#FAFCFF', border: '1px solid #E0E2E5' }}>
+                <div className="text-[11px] font-semibold tracking-widest uppercase text-[#575D68] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>The Challenge</div>
+                <p className="text-[15px] text-[#171B23]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>{persona.challenge}</p>
               </div>
-              <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px" style={{ background: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 14 }}>
+              <Link href="/contact" className="btn-primary">
                 Request a Tailored Demo <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
 
             <div>
-              <div className="text-[11px] font-semibold tracking-widest uppercase text-[#64748B] mb-5" style={{ fontFamily: 'Inter, sans-serif' }}>Jobs To Be Done</div>
+              <div className="text-[11px] font-semibold tracking-widest uppercase text-[#575D68] mb-5" style={{ fontFamily: 'Inter, sans-serif' }}>Jobs To Be Done</div>
               {persona.jobs.map((job, k) => (
-                <div key={k} className="flex gap-4 py-4" style={{ borderBottom: k < persona.jobs.length - 1 ? '1px solid #E2E8F0' : 'none' }}>
+                <div key={k} className="flex gap-4 py-4" style={{ borderBottom: k < persona.jobs.length - 1 ? '1px solid #E0E2E5' : 'none' }}>
                   <div className="w-7 h-7 rounded-full flex items-center justify-center shrink-0 text-[12px] font-bold" style={{ background: `${persona.color}14`, border: `1px solid ${persona.color}30`, color: persona.color, fontFamily: 'Inter, sans-serif' }}>
                     {k + 1}
                   </div>
-                  <p className="text-[15px] text-[#334155] pt-0.5" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>{job}</p>
+                  <p className="text-[15px] text-[#171B23] pt-0.5" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>{job}</p>
                 </div>
               ))}
             </div>
@@ -136,7 +136,7 @@ export default function SolutionsPage() {
       </section>
 
       {/* All personas overview */}
-      <section className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#fff', borderTop: '1px solid #E2E8F0' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#FAFCFF', borderTop: '1px solid #E0E2E5' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
             <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Who We Serve</div>
@@ -147,14 +147,14 @@ export default function SolutionsPage() {
               <ScrollReveal key={i} delay={i * 80}>
                 <button
                   onClick={() => { setActive(i); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-                  className="text-left p-8 rounded-xl w-full transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
-                  style={{ background: '#F8FAFC', border: '1px solid #E2E8F0' }}
+                  className="text-left p-8 rounded-[20px] w-full transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
+                  style={{ background: '#F3F5F8', border: '1px solid #E0E2E5' }}
                 >
                   <div className="flex items-center gap-3 mb-3">
                     <span className="text-2xl leading-none shrink-0" style={{ color: p.color }}>{p.icon}</span>
                     <h3 className="font-semibold text-[#0B132B] text-lg" style={{ fontFamily: 'Inter, sans-serif' }}>{p.title}</h3>
                   </div>
-                  <p className="text-[13px] text-[#64748B]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>{p.subtitle}</p>
+                  <p className="text-[13px] text-[#575D68]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>{p.subtitle}</p>
                 </button>
               </ScrollReveal>
             ))}
@@ -163,14 +163,14 @@ export default function SolutionsPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-28 lg:py-32 px-6 lg:px-10 text-center" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="py-28 lg:py-32 px-6 lg:px-10 text-center" style={{ background: '#0B132B' }}>
         <div className="max-w-xl mx-auto">
           <ScrollReveal>
             <h2 className="font-bold text-white mb-5" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>Ready to see it in action?</h2>
-            <p className="text-[17px] mb-8" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-[17px] mb-8" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               Schedule a scoped demonstration tailored to your specific role and mission requirements.
             </p>
-            <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px" style={{ background: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15 }}>
+            <Link href="/contact" className="btn-primary btn-primary-lifted">
               Request a Demo <ArrowRight className="w-4 h-4" />
             </Link>
           </ScrollReveal>

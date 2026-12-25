@@ -90,7 +90,7 @@ export default function PlatformPage() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative pt-36 pb-24 px-6 lg:px-10 text-center overflow-hidden" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="relative pt-36 pb-24 px-6 lg:px-10 text-center overflow-hidden" style={{ background: '#0B132B' }}>
         <div className="grid-bg absolute inset-0 opacity-40 pointer-events-none" />
         {/* Soft signal-blue glow behind the mockup */}
         <div
@@ -103,17 +103,17 @@ export default function PlatformPage() {
               <div className="flex items-center gap-1.5 rounded-full px-3.5 py-1" style={{ background: 'rgba(37,99,235,0.15)', border: '1px solid rgba(37,99,235,0.3)' }}>
                 <span className="text-[10px] font-bold tracking-widest uppercase text-[#60A5FA]" style={{ fontFamily: 'Inter, sans-serif' }}>Product</span>
               </div>
-              <span className="text-[12px]" style={{ color: 'rgba(255,255,255,0.3)', fontFamily: 'IBM Plex Sans, sans-serif' }}>by</span>
-              <span className="text-[12px] font-semibold" style={{ color: 'rgba(255,255,255,0.55)', fontFamily: 'Inter, sans-serif' }}>Casimir Systems</span>
+              <span className="text-[12px]" style={{ color: '#9BACC8', fontFamily: 'IBM Plex Sans, sans-serif' }}>by</span>
+              <span className="text-[12px] font-semibold" style={{ color: '#D3D7DF', fontFamily: 'Inter, sans-serif' }}>Casimir Systems</span>
             </div>
             <h1 className="font-extrabold text-white mb-6 mx-auto" style={{ fontSize: 'clamp(40px,5vw,72px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.03em', lineHeight: 1.08, maxWidth: 900 }}>
-              Aligning Private Capital<br /><span style={{ color: '#2563EB' }}>with National Security.</span>
+              Aligning Private Capital<br /><span style={{ color: '#78ACFF' }}>with National Security.</span>
             </h1>
-            <p className="text-lg mb-12 max-w-2xl mx-auto" style={{ color: 'rgba(255,255,255,0.55)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+            <p className="text-lg mb-12 max-w-2xl mx-auto" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
               A zero-code, fully auditable platform that maps S&T ecosystems, tracks VC flows, and synthesizes AI-powered intelligence briefs, purpose-built for U.S. Space Force Task Force Futures.
             </p>
             <div className="flex gap-3 justify-center flex-wrap">
-              <Link href="/contact" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px" style={{ background: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15 }}>
+              <Link href="/contact" className="btn-primary btn-primary-lifted">
                 Request Access
               </Link>
               <Link href="/solutions" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px" style={{ border: '1px solid rgba(255,255,255,0.25)', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15 }}>
@@ -124,7 +124,7 @@ export default function PlatformPage() {
           <ScrollReveal delay={250}>
             <div className="mt-20 max-w-5xl mx-auto">
               <PlatformMockup />
-              <p className="mt-5 text-[12px]" style={{ color: 'rgba(255,255,255,0.35)', fontFamily: 'IBM Plex Mono, monospace', letterSpacing: '0.05em' }}>
+              <p className="mt-5 text-[12px]" style={{ color: '#9BACC8', fontFamily: 'IBM Plex Mono, monospace', letterSpacing: '0.05em' }}>
                 LIVE PLATFORM · ECOSYSTEM MODULE · DEMONSTRATION DATA
               </p>
             </div>
@@ -133,7 +133,7 @@ export default function PlatformPage() {
       </section>
 
       {/* Features — alternating light sections */}
-      <section className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F8FAFC' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8' }}>
         <div className="max-w-7xl mx-auto">
           {/* Section intro */}
           <ScrollReveal>
@@ -142,7 +142,7 @@ export default function PlatformPage() {
               <h2 className="font-bold text-[#0B132B] mb-5" style={{ fontSize: 'clamp(30px,3.4vw,42px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em', lineHeight: 1.15 }}>
                 Four modules. One decision layer.<br />Designed around the analyst.
               </h2>
-              <p className="text-[17px] text-[#64748B] m-0" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8, maxWidth: 640 }}>
+              <p className="text-[17px] text-[#575D68] m-0" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8, maxWidth: 640 }}>
                 Every screen starts with a question a real analyst asks under real time pressure, then removes
                 everything that stands between that question and a defensible answer. No query languages,
                 no engineering tickets, no black boxes.
@@ -160,14 +160,14 @@ export default function PlatformPage() {
                       <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>{f.eyebrow}</div>
                       <p className="text-[17px] italic mb-4" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>{f.question}</p>
                       <h3 className="font-bold text-[#0B132B] mb-5" style={{ fontSize: 30, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em', lineHeight: 1.25 }}>{f.title}</h3>
-                      <p className="text-[16px] text-[#64748B] mb-8" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>{f.desc}</p>
+                      <p className="text-[16px] text-[#575D68] mb-8" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>{f.desc}</p>
                       <div className="flex flex-col gap-3.5">
                         {f.points.map((pt, j) => (
                           <div key={j} className="flex items-start gap-3">
-                            <div className="w-[18px] h-[18px] rounded-full bg-[#10B981] flex items-center justify-center shrink-0 mt-0.5">
+                            <div className="w-[18px] h-[18px] rounded-full bg-[#007C5A] flex items-center justify-center shrink-0 mt-0.5">
                               <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2.5 2.5L8 3" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
                             </div>
-                            <span className="text-[14.5px] text-[#334155]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>{pt}</span>
+                            <span className="text-[14.5px] text-[#171B23]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>{pt}</span>
                           </div>
                         ))}
                       </div>
@@ -184,14 +184,14 @@ export default function PlatformPage() {
       </section>
 
       {/* Design credo band */}
-      <section className="py-24 lg:py-28 px-6 lg:px-10" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="py-24 lg:py-28 px-6 lg:px-10" style={{ background: '#0B132B' }}>
         <div className="max-w-4xl mx-auto text-center">
           <ScrollReveal>
             <div className="text-[11px] font-semibold tracking-widest uppercase mb-8" style={{ color: '#60A5FA', fontFamily: 'Inter, sans-serif' }}>Design Principle</div>
             <p className="font-bold text-white m-0" style={{ fontSize: 'clamp(24px,3vw,36px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em', lineHeight: 1.35 }}>
               Software for high-stakes decisions should <span style={{ color: '#60A5FA' }}>reduce cognitive load</span>, never add to it.
             </p>
-            <p className="text-[16px] mt-8 max-w-2xl mx-auto" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
+            <p className="text-[16px] mt-8 max-w-2xl mx-auto" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
               Casimir Intelligence is built by a design-led team with two decades of enterprise UX practice.
               Precision, clarity, and trust are engineered into every screen, because an analyst&rsquo;s attention
               is the scarcest resource in the building.
@@ -201,7 +201,7 @@ export default function PlatformPage() {
       </section>
 
       {/* SBIR / D2P2 context */}
-      <section className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#fff' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#FAFCFF' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
             <div className="grid lg:grid-cols-2 gap-20 items-start">
@@ -209,13 +209,13 @@ export default function PlatformPage() {
                 <div className="inline-flex items-center gap-2 rounded-full px-3 py-1 mb-5" style={{ background: 'rgba(37,99,235,0.06)', border: '1px solid rgba(37,99,235,0.2)' }}>
                   <span className="text-[10px] font-bold tracking-widest uppercase text-[#2563EB]" style={{ fontFamily: 'Inter, sans-serif' }}>Direct-to-Phase II Submission</span>
                   <span className="w-px h-2.5 bg-[rgba(37,99,235,0.2)]" />
-                  <span className="text-[11px] text-[#64748B]" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>U.S. Space Force · SpaceWERX</span>
+                  <span className="text-[11px] text-[#575D68]" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>U.S. Space Force · SpaceWERX</span>
                 </div>
                 <h2 className="font-bold text-[#0B132B] mb-5" style={{ fontSize: 32, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em', lineHeight: 1.25 }}>Purpose-built for a specific mission requirement.</h2>
-                <p className="text-[15px] text-[#64748B] mb-5" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
-                  Casimir Intelligence was purpose-built for U.S. Space Force Task Force Futures in response to a Direct-to-Phase II SBIR solicitation, the DoD's fast-track mechanism for companies demonstrating working capability at the time of proposal. Our proposal is submitted; the award decision is pending.
+                <p className="text-[15px] text-[#575D68] mb-5" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+                  Casimir Intelligence was purpose-built for U.S. Space Force Task Force Futures in response to a Direct-to-Phase II SBIR solicitation, the DoD&apos;s fast-track mechanism for companies demonstrating working capability at the time of proposal. Our proposal is submitted; the award decision is pending.
                 </p>
-                <p className="text-[15px] text-[#64748B] mb-8" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+                <p className="text-[15px] text-[#575D68] mb-8" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
                   We are not proposing to build this. The platform is functioning. TF-F needs this capability now, not in three years.
                 </p>
                 <div className="flex gap-2 flex-wrap">
@@ -229,21 +229,21 @@ export default function PlatformPage() {
               </div>
 
               <div>
-                <div className="text-[11px] font-semibold tracking-widest uppercase text-[#64748B] mb-5" style={{ fontFamily: 'Inter, sans-serif' }}>Solicitation Requirements → Platform Capabilities</div>
+                <div className="text-[11px] font-semibold tracking-widest uppercase text-[#575D68] mb-5" style={{ fontFamily: 'Inter, sans-serif' }}>Solicitation Requirements → Platform Capabilities</div>
                 {SBIR_REQS.map((item, i) => (
-                  <div key={i} className="flex gap-4 py-5" style={{ borderBottom: i < SBIR_REQS.length - 1 ? '1px solid #E2E8F0' : 'none' }}>
+                  <div key={i} className="flex gap-4 py-5" style={{ borderBottom: i < SBIR_REQS.length - 1 ? '1px solid #E0E2E5' : 'none' }}>
                     <div className="shrink-0 mt-0.5">
                       <div className="w-5 h-5 rounded-full flex items-center justify-center" style={{ background: '#F0FDF4', border: '1px solid rgba(16,185,129,0.3)' }}>
-                        <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2.5 2.5L8 3" stroke="#10B981" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                        <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2.5 2.5L8 3" stroke="#007C5A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
                       </div>
                     </div>
                     <div>
                       <div className="text-[14px] font-semibold text-[#0B132B] mb-1.5" style={{ fontFamily: 'Inter, sans-serif' }}>{item.req}</div>
-                      <div className="text-[13.5px] text-[#64748B]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>{item.cap}</div>
+                      <div className="text-[13.5px] text-[#575D68]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>{item.cap}</div>
                     </div>
                   </div>
                 ))}
-                <div className="mt-6 rounded-xl p-5" style={{ background: '#0B132B' }}>
+                <div className="mt-6 rounded-[20px] p-5" style={{ background: '#0B132B' }}>
                   <div className="text-[11px] font-semibold tracking-widest uppercase mb-2" style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'Inter, sans-serif' }}>Phase II Feasibility Standard</div>
                   <p className="text-[13px] m-0" style={{ color: 'rgba(255,255,255,0.65)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
                     Direct-to-Phase II requires a functioning platform, not a prototype, at time of proposal. Casimir Intelligence satisfies this standard.
@@ -256,26 +256,26 @@ export default function PlatformPage() {
       </section>
 
       {/* Security */}
-      <section className="py-28 lg:py-32 px-6 lg:px-10 text-center" style={{ background: '#0B132B', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
+      <section data-surface="dark" className="py-28 lg:py-32 px-6 lg:px-10 text-center" style={{ background: '#0B132B', borderTop: '1px solid rgba(155, 172, 200, 0.16)' }}>
         <div className="max-w-5xl mx-auto">
           <ScrollReveal>
             <div className="text-[11px] font-semibold tracking-widest uppercase mb-4" style={{ color: '#60A5FA', fontFamily: 'Inter, sans-serif' }}>Security &amp; Compliance</div>
             <h2 className="font-bold text-white mb-5" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>Built to operate in the DoD environment.</h2>
-            <p className="text-[17px] max-w-xl mx-auto mb-14" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+            <p className="text-[17px] max-w-xl mx-auto mb-14" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
               Casimir Intelligence meets or exceeds all compliance requirements for handling Controlled Unclassified Information in defense acquisition contexts.
             </p>
           </ScrollReveal>
           <StaggerReveal className="flex gap-4 justify-center flex-wrap" staggerMs={80}>
             {SECURITY_BADGES.map((b) => (
-              <div key={b.label} className="rounded-xl py-5 px-7 text-center min-w-[140px]" style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.12)' }}>
+              <div key={b.label} className="rounded-[20px] py-5 px-7 text-center min-w-[140px]" style={{ background: '#172243', border: '1px solid rgba(255,255,255,0.12)' }}>
                 <div className="text-[15px] font-semibold text-white mb-1.5" style={{ fontFamily: 'Inter, sans-serif' }}>{b.label}</div>
-                <div className="text-[12px]" style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'IBM Plex Sans, sans-serif' }}>{b.sub}</div>
+                <div className="text-[12px]" style={{ color: '#AFB3BB', fontFamily: 'IBM Plex Sans, sans-serif' }}>{b.sub}</div>
               </div>
             ))}
           </StaggerReveal>
           <ScrollReveal delay={300}>
             <div className="mt-14">
-              <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px" style={{ background: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15 }}>
+              <Link href="/contact" className="btn-primary btn-primary-lifted">
                 Request Security Documentation
               </Link>
             </div>

@@ -63,20 +63,20 @@ export default function SecurityPage() {
   return (
     <div style={{ background: '#F8FAFC', minHeight: '100vh' }}>
       {/* Header */}
-      <section className="pt-36 pb-20 px-6 lg:px-10" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="pt-36 pb-20 px-6 lg:px-10" style={{ background: '#0B132B' }}>
         <div className="max-w-5xl mx-auto">
-          <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Trust & Compliance</div>
+          <div className="text-[11px] font-semibold tracking-widest uppercase text-[#78ACFF] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Trust & Compliance</div>
           <h1 className="text-white font-bold mb-4" style={{ fontSize: 'clamp(28px,3vw,42px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.025em' }}>
             Security Posture
           </h1>
-          <p className="max-w-2xl" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 16, lineHeight: 1.75 }}>
+          <p className="max-w-2xl" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 16, lineHeight: 1.75 }}>
             Casimir Systems is built compliance-first. Security and data handling requirements are not afterthoughts. They are baked into the architectural foundation of every system we ship.
           </p>
         </div>
       </section>
 
       {/* Compliance Frameworks */}
-      <section className="py-24 lg:py-28 px-6 lg:px-10" style={{ background: '#fff' }}>
+      <section data-surface="light" className="py-24 lg:py-28 px-6 lg:px-10" style={{ background: '#FAFCFF' }}>
         <div className="max-w-5xl mx-auto">
           <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Applicable Frameworks</div>
           <h2 className="font-bold text-[#0B132B] mb-10" style={{ fontSize: 'clamp(24px,2.5vw,34px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>
@@ -84,11 +84,11 @@ export default function SecurityPage() {
           </h2>
           <div className="grid md:grid-cols-2 gap-4">
             {FRAMEWORKS.map((f) => (
-              <div key={f.label} className="flex gap-4 p-5 rounded-xl" style={{ background: '#F8FAFC', border: '1px solid #E2E8F0' }}>
+              <div key={f.label} className="flex gap-4 p-5 rounded-[20px]" style={{ background: '#F3F5F8', border: '1px solid #E0E2E5' }}>
                 <div className="w-2 h-2 rounded-full mt-2 shrink-0" style={{ background: '#2563EB' }} />
                 <div>
                   <div className="font-semibold text-[#0B132B] mb-1" style={{ fontSize: 14, fontFamily: 'Inter, sans-serif' }}>{f.label}</div>
-                  <div className="text-[#64748B]" style={{ fontSize: 13, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>{f.desc}</div>
+                  <div className="text-[#575D68]" style={{ fontSize: 13, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>{f.desc}</div>
                 </div>
               </div>
             ))}
@@ -97,7 +97,7 @@ export default function SecurityPage() {
       </section>
 
       {/* Security Controls */}
-      <section className="py-24 lg:py-28 px-6 lg:px-10" style={{ background: '#F8FAFC' }}>
+      <section data-surface="light" className="py-24 lg:py-28 px-6 lg:px-10" style={{ background: '#F3F5F8' }}>
         <div className="max-w-5xl mx-auto">
           <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Platform Controls</div>
           <h2 className="font-bold text-[#0B132B] mb-10" style={{ fontSize: 'clamp(24px,2.5vw,34px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>
@@ -105,7 +105,7 @@ export default function SecurityPage() {
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             {CONTROLS.map(({ icon: Icon, title, items }) => (
-              <div key={title} className="p-8 rounded-xl" style={{ background: '#fff', border: '1px solid #E2E8F0' }}>
+              <div key={title} className="p-8 rounded-[20px]" style={{ background: '#FAFCFF', border: '1px solid #E0E2E5' }}>
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0" style={{ background: 'rgba(37,99,235,0.08)', border: '1px solid rgba(37,99,235,0.15)' }}>
                     <Icon className="w-5 h-5 text-[#2563EB]" />
@@ -114,8 +114,8 @@ export default function SecurityPage() {
                 </div>
                 <ul className="space-y-2.5">
                   {items.map((item) => (
-                    <li key={item} className="flex gap-2.5 text-[#64748B]" style={{ fontSize: 13, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>
-                      <span className="text-[#10B981] mt-0.5 shrink-0">✓</span>
+                    <li key={item} className="flex gap-2.5 text-[#575D68]" style={{ fontSize: 13, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>
+                      <span className="text-[#007C5A] mt-0.5 shrink-0">✓</span>
                       {item}
                     </li>
                   ))}
@@ -127,14 +127,14 @@ export default function SecurityPage() {
       </section>
 
       {/* Contact */}
-      <section className="py-24 px-6 lg:px-10 text-center" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="py-24 px-6 lg:px-10 text-center" style={{ background: '#0B132B' }}>
         <div className="max-w-lg mx-auto">
           <h2 className="font-bold text-white mb-4" style={{ fontSize: 24, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>
             Security questions or concerns?
           </h2>
-          <p className="mb-6" style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15, lineHeight: 1.75 }}>
+          <p className="mb-6" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15, lineHeight: 1.75 }}>
             For security inquiries, vulnerability disclosures, or compliance documentation requests, contact us at{' '}
-            <a href="mailto:security@casimirsystems.com" className="text-[#2563EB] hover:text-[#60a5fa] transition-colors">
+            <a href="mailto:security@casimirsystems.com" className="text-[#78ACFF] hover:text-[#60a5fa] transition-colors">
               security@casimirsystems.com
             </a>
           </p>

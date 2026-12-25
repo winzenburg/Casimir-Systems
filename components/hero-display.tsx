@@ -14,9 +14,9 @@ interface OrbNode {
 
 const COLORS: Record<NodeType, string> = {
   feed:      '#2563EB',
-  human:     '#F59E0B',
-  validated: '#10B981',
-  risk:      '#EF4444',
+  human:     '#FFA965',
+  validated: '#58D6A8',
+  risk:      '#FF7F87',
 };
 
 const NODES: OrbNode[] = [
@@ -72,7 +72,7 @@ export function HeroDisplay() {
         className="absolute top-8 left-12 z-20"
         style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: 10, lineHeight: 1.7 }}
       >
-        <div style={{ color: '#10B981', letterSpacing: '0.09em' }}>● SYNTHESIS ACTIVE</div>
+        <div style={{ color: '#58D6A8', letterSpacing: '0.09em' }}>● SYNTHESIS ACTIVE</div>
         <div style={{ color: 'rgba(255,255,255,0.28)', letterSpacing: '0.06em' }}>CASIMIR DECISION LAYER v4.2</div>
         <div style={{ color: 'rgba(255,255,255,0.18)', letterSpacing: '0.06em' }}>UNCLASSIFIED // FOUO</div>
       </div>
@@ -84,7 +84,7 @@ export function HeroDisplay() {
       >
         <div style={{ color: 'rgba(255,255,255,0.32)', letterSpacing: '0.06em' }}>FEEDS: 2,847</div>
         <div style={{ color: 'rgba(255,255,255,0.32)', letterSpacing: '0.06em' }}>DOMAINS: SPACE·AIR·GND·MAR</div>
-        <div style={{ color: '#F59E0B', letterSpacing: '0.06em' }}>FLAGS: 12 ACTIVE</div>
+        <div style={{ color: '#FFA965', letterSpacing: '0.06em' }}>FLAGS: 12 ACTIVE</div>
       </div>
 
       {/* HUD — bottom left */}
@@ -108,7 +108,7 @@ export function HeroDisplay() {
       {/* Legend */}
       <div className="absolute bottom-8 z-20" style={{ left: '50%', transform: 'translateX(-50%)' }}>
         <div className="flex items-center gap-5" style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: 9, color: 'rgba(255,255,255,0.28)', letterSpacing: '0.07em' }}>
-          {([['#10B981', 'VALIDATED'], ['#2563EB', 'FEED'], ['#F59E0B', 'HUMAN LOOP'], ['#EF4444', 'RISK FLAG']] as [string, string][]).map(([color, label]) => (
+          {([['#58D6A8', 'VALIDATED'], ['#2563EB', 'FEED'], ['#FFA965', 'HUMAN LOOP'], ['#FF7F87', 'RISK FLAG']] as [string, string][]).map(([color, label]) => (
             <div key={label} className="flex items-center gap-1.5">
               <div className="w-1.5 h-1.5 rounded-full" style={{ background: color }} />
               {label}
@@ -284,7 +284,7 @@ export function HeroDisplay() {
                   x={lx} y={labelP.y + 3.5}
                   textAnchor={anchor}
                   fontSize="6.8"
-                  fill={n.type === 'risk' ? '#EF4444' : n.type === 'human' ? '#F59E0B' : 'rgba(255,255,255,0.35)'}
+                  fill={n.type === 'risk' ? '#FF7F87' : n.type === 'human' ? '#FFA965' : '#9BACC8'}
                   style={{ fontFamily: 'IBM Plex Mono, monospace', letterSpacing: '0.05em' }}
                 >
                   {n.label}

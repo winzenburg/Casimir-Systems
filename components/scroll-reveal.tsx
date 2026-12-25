@@ -1,6 +1,6 @@
 'use client';
 
-import { motion, useInView } from 'framer-motion';
+import { motion, useInView, useReducedMotion } from 'framer-motion';
 import { useRef } from 'react';
 
 interface ScrollRevealProps {
@@ -12,17 +12,22 @@ interface ScrollRevealProps {
 
 export function ScrollReveal({ children, delay = 0, className, once = true }: ScrollRevealProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { once, margin: '-80px 0px' });
+  const inView = useInView(ref, { once, margin: '-70px 0px' });
+  const prefersReducedMotion = useReducedMotion();
+
+  if (prefersReducedMotion) {
+    return <div className={className}>{children}</div>;
+  }
 
   return (
     <motion.div
       ref={ref}
-      initial={{ opacity: 0, y: 24 }}
-      animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
+      initial={{ opacity: 0, y: 20 }}
+      animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
       transition={{
-        duration: 0.6,
+        duration: 0.52,
         delay: delay / 1000,
-        ease: [0.25, 0.1, 0.25, 1],
+        ease: [0.18, 1.15, 0.32, 1],
       }}
       className={className}
     >
@@ -37,21 +42,26 @@ interface StaggerRevealProps {
   className?: string;
 }
 
-export function StaggerReveal({ children, staggerMs = 100, className }: StaggerRevealProps) {
+export function StaggerReveal({ children, staggerMs = 80, className }: StaggerRevealProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { once: true, margin: '-60px 0px' });
+  const inView = useInView(ref, { once: true, margin: '-50px 0px' });
+  const prefersReducedMotion = useReducedMotion();
+
+  if (prefersReducedMotion) {
+    return <div className={className}>{children}</div>;
+  }
 
   return (
     <div ref={ref} className={className}>
       {children.map((child, i) => (
         <motion.div
           key={i}
-          initial={{ opacity: 0, y: 24 }}
-          animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
+          initial={{ opacity: 0, y: 20 }}
+          animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{
-            duration: 0.55,
+            duration: 0.52,
             delay: (i * staggerMs) / 1000,
-            ease: [0.25, 0.1, 0.25, 1],
+            ease: [0.18, 1.15, 0.32, 1],
           }}
         >
           {child}
