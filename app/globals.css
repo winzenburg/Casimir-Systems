@@ -5,83 +5,255 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans:    "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-heading: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-mono:    "IBM Plex Mono", ui-monospace, monospace;
+  --font-sans:    var(--font-ibm-plex), "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono:    var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 
-  /* Casimir brand colors */
-  --color-navy:        oklch(0.142 0.046 264);  /* #0B132B */
-  --color-navy-mid:    oklch(0.192 0.021 264);  /* #111827 */
-  --color-navy-light:  oklch(0.248 0.058 264);  /* #1E2D4E */
-  --color-signal:      oklch(0.528 0.243 264);  /* #2563EB */
-  --color-titanium:    oklch(0.983 0.003 264);  /* #F8FAFC */
-  --color-slate-cs:    oklch(0.529 0.034 252);  /* #64748B */
-  --color-alert-red:   oklch(0.628 0.219 27);   /* #EF4444 */
-  --color-verified:    oklch(0.694 0.168 162);  /* #10B981 */
-  --color-amber-cs:    oklch(0.769 0.163 80);   /* #F59E0B */
+  /* Casimir brand colors (preserved semantic variables bridged to Kinetic Casimir palette) */
+  --color-navy:        #0B132B;
+  --color-navy-mid:    #111A36;
+  --color-navy-light:  #1E2C52;
+  --color-signal:      #2563EB;
+  --color-signal-dark: #78ACFF;
+  --color-titanium:    #F8FAFC;
+  --color-slate-cs:    #575D68;
+  --color-alert-red:   #B9273F;
+  --color-verified:    #007C5A;
+  --color-amber-cs:    #A15600;
 
-  /* shadcn tokens */
-  --color-background:           oklch(0.142 0.046 264);
-  --color-foreground:           oklch(0.983 0.003 264);
-  --color-card:                 oklch(0.192 0.021 264);
-  --color-card-foreground:      oklch(0.983 0.003 264);
-  --color-popover:              oklch(0.192 0.021 264);
-  --color-popover-foreground:   oklch(0.983 0.003 264);
-  --color-primary:              oklch(0.528 0.243 264);
-  --color-primary-foreground:   oklch(0.983 0.003 264);
-  --color-secondary:            oklch(0.248 0.058 264);
-  --color-secondary-foreground: oklch(0.983 0.003 264);
-  --color-muted:                oklch(0.192 0.021 264);
-  --color-muted-foreground:     oklch(0.529 0.034 252);
-  --color-accent:               oklch(0.248 0.058 264);
-  --color-accent-foreground:    oklch(0.983 0.003 264);
-  --color-destructive:          oklch(0.628 0.219 27);
-  --color-border:               oklch(1 0 0 / 8%);
-  --color-input:                oklch(1 0 0 / 10%);
-  --color-ring:                 oklch(0.528 0.243 264);
-  --radius: 0.5rem;
+  /* shadcn tokens bridged to Casimir WCAG 2.2 AA palette */
+  --color-background:           var(--cs-bg-page);
+  --color-foreground:           var(--cs-ink-primary);
+  --color-card:                 var(--cs-surface-card);
+  --color-card-foreground:      var(--cs-ink-primary);
+  --color-popover:              var(--cs-surface-elevated);
+  --color-popover-foreground:   var(--cs-ink-primary);
+  --color-primary:              var(--cs-primary);
+  --color-primary-foreground:   var(--cs-on-primary);
+  --color-secondary:            var(--cs-secondary);
+  --color-secondary-foreground: var(--cs-on-primary);
+  --color-muted:                var(--cs-bg-sunken);
+  --color-muted-foreground:     var(--cs-ink-secondary);
+  --color-accent:               var(--cs-elev-2);
+  --color-accent-foreground:    var(--cs-ink-primary);
+  --color-destructive:          var(--cs-danger-solid);
+  --color-border:               var(--cs-border-default);
+  --color-input:                var(--cs-border-input);
+  --color-ring:                 var(--cs-focus-ring);
+  --radius: 0.75rem;
 }
 
-/* ── Shadow scale (Casimir Navy-tinted) ───────────────────────── */
-:root {
-  --radius: 0.5rem;
-  --shadow-xs:  0 1px 2px rgba(11,19,43,0.05);
-  --shadow-sm:  0 1px 3px rgba(11,19,43,0.07), 0 1px 2px rgba(11,19,43,0.04);
-  --shadow-md:  0 4px 8px rgba(11,19,43,0.08), 0 2px 4px rgba(11,19,43,0.04);
-  --shadow-lg:  0 12px 24px rgba(11,19,43,0.09), 0 4px 8px rgba(11,19,43,0.05);
-  --shadow-xl:  0 24px 48px rgba(11,19,43,0.12), 0 8px 16px rgba(11,19,43,0.06);
+/* ── Casimir Kinetic Token Layer (Light Mode — WCAG 2.2 AA verified) ── */
+:root,
+[data-surface="light"] {
+  --radius: 0.75rem;
+
+  /* Palette — Light */
+  --cs-bg-page:           #F3F5F8;
+  --cs-bg-paper:          #F8FAFC;
+  --cs-bg-sunken:         #ECEEF1;
+  --cs-surface-0:         #FAFCFF;
+  --cs-surface-card:      #FFFFFF;
+  --cs-surface-elevated:  #FCFDFF;
+
+  --cs-ink-primary:       #171B23;
+  --cs-ink-secondary:     #575D68;
+  --cs-ink-subtle:        #696F7A;
+
+  --cs-border-default:    #E0E2E5;
+  --cs-border-strong:     #C2C9D5;
+  --cs-border-input:      #818793;
+
+  /* Brand — Light (Signal Blue exact 4.73:1; Casimir Navy 16.83:1) */
+  --cs-primary:           #2563EB;
+  --cs-primary-hover:     #0947CD;
+  --cs-primary-active:    #012F9C;
+  --cs-on-primary:        #FAFCFF;
+  --cs-secondary:         #0B132B;
+  --cs-focus-ring:        #2563EB;
+
+  /* Primary scale */
+  --cs-primary-50:        #F2F7FF;
+  --cs-primary-100:       #DDEBFF;
+  --cs-primary-200:       #C2DCFF;
+  --cs-primary-300:       #9CC3FF;
+  --cs-primary-400:       #6CA3FC;
+  --cs-primary-500:       #4281F7;
+  --cs-primary-600:       #2563EB;
+  --cs-primary-700:       #0947CD;
+  --cs-primary-800:       #012F9C;
+  --cs-primary-900:       #032471;
+
+  /* Status — Light (WCAG 2.2 AA verified) */
+  --cs-success-solid:     #007C5A;
+  --cs-success-on-solid:  #FAFCFF;
+  --cs-success-fill:      #E1EFEF;
+  --cs-success-text:      #085B47;
+
+  --cs-warning-solid:     #A15600;
+  --cs-warning-on-solid:  #FAFCFF;
+  --cs-warning-fill:      #F1EBE5;
+  --cs-warning-text:      #72420C;
+
+  --cs-danger-solid:      #B9273F;
+  --cs-danger-on-solid:   #FAFCFF;
+  --cs-danger-fill:       #F3E7EC;
+  --cs-danger-text:       #822335;
+
+  --cs-info-solid:        #2E5DA5;
+  --cs-info-on-solid:     #FAFCFF;
+  --cs-info-fill:         #E6ECF6;
+  --cs-info-text:         #264779;
+
+  /* 6-level Light Elevation Scale (Signal Blue surface tinting: 0%, 0%, 3%, 5%, 7%, 9%) */
+  --cs-elev-0:            #F3F5F8;
+  --cs-elev-1:            #FAFCFF;
+  --cs-elev-2:            color-mix(in srgb, #2563EB 3%, #FAFCFF);
+  --cs-elev-3:            color-mix(in srgb, #2563EB 5%, #FAFCFF);
+  --cs-elev-4:            color-mix(in srgb, #2563EB 7%, #FAFCFF);
+  --cs-elev-5:            color-mix(in srgb, #2563EB 9%, #FAFCFF);
+
+  /* Shadow scale (Casimir Navy-tinted, 6 levels) */
+  --shadow-0:  none;
+  --shadow-xs: 0 1px 2px rgba(11,19,43,0.06);
+  --shadow-sm: 0 1px 3px rgba(11,19,43,0.07), 0 1px 2px rgba(11,19,43,0.04);
+  --shadow-md: 0 6px 14px -2px rgba(11,19,43,0.09), 0 2px 5px -1px rgba(11,19,43,0.05);
+  --shadow-lg: 0 14px 28px -4px rgba(11,19,43,0.11), 0 4px 10px -2px rgba(11,19,43,0.06);
+  --shadow-xl: 0 24px 48px -8px rgba(11,19,43,0.14), 0 8px 18px -4px rgba(11,19,43,0.07);
+
+  /* Kinetic Direction — Geometry, Motion, Interaction */
+  --cs-radius-pill:       9999px;
+  --cs-radius-sm:         8px;
+  --cs-radius-md:         12px;
+  --cs-radius-lg:         16px;
+  --cs-radius-xl:         20px;
+  --cs-radius-2xl:        24px;
+
+  --cs-duration-light:    220ms;
+  --cs-duration-heavy:    520ms;
+  --cs-spring-light:      cubic-bezier(0.22, 1.35, 0.36, 1);
+  --cs-spring-heavy:      cubic-bezier(0.18, 1.22, 0.32, 1);
+  --cs-press-scale:       0.96;
+  --cs-hover-lift:        -2px;
+
+  /* State layers (color-mix: 5% hover, 9% press, 10% selected) */
+  --cs-state-hover:       color-mix(in srgb, currentColor 5%, transparent);
+  --cs-state-press:       color-mix(in srgb, currentColor 9%, transparent);
+  --cs-state-selected:    color-mix(in srgb, var(--cs-primary) 10%, transparent);
+
+  /* Touch target & focus ring */
+  --cs-target-min:        44px;
+  --cs-focus-width:       3px;
+  --cs-focus-offset:      2px;
+}
+
+/* ── Dark Mode / Casimir Navy Bands (WCAG 2.2 AA verified) ───── */
+[data-surface="dark"],
+.surface-dark {
+  --cs-bg-page:           #0B132B;
+  --cs-bg-paper:          #0E1733;
+  --cs-bg-sunken:         #080E21;
+  --cs-surface-0:         #111A36;
+  --cs-surface-card:      #172243;
+  --cs-surface-elevated:  #1E2C52;
+
+  /* 6-level Dark Stepped Navy Surfaces */
+  --cs-elev-0:            #0B132B;
+  --cs-elev-1:            #111A36;
+  --cs-elev-2:            #172243;
+  --cs-elev-3:            #1E2C52;
+  --cs-elev-4:            #253661;
+  --cs-elev-5:            #2D4172;
+
+  /* Palette Dark Neutral counterparts */
+  --cs-neutral-bg:        #1F2125;
+  --cs-neutral-surface:   #25272B;
+  --cs-neutral-elevated:  #303236;
+
+  --cs-ink-primary:       #D3D7DF;
+  --cs-ink-display:       #F8FAFC;
+  --cs-ink-secondary:     #AFB3BB;
+  --cs-ink-subtle:        #A7ACB3;
+
+  --cs-border-default:    rgba(155, 172, 200, 0.16);
+  --cs-border-strong:     rgba(155, 172, 200, 0.28);
+  --cs-border-input:      #81858D;
+
+  /* Lifted Signal Blue (#78ACFF: 6.5:1 on dark cards, 4.80:1 on hardest surface) */
+  --cs-primary:           #78ACFF;
+  --cs-primary-hover:     #9CC3FF;
+  --cs-primary-active:    #6CA3FC;
+  --cs-on-primary:        #121418;
+  --cs-secondary:         #9BACC8;
+  --cs-focus-ring:        #78ACFF;
+
+  /* Status — Dark (WCAG 2.2 AA verified) */
+  --cs-success-solid:     #58D6A8;
+  --cs-success-on-solid:  #121418;
+  --cs-success-fill:      #2D433F;
+  --cs-success-text:      #71D6B3;
+
+  --cs-warning-solid:     #FFA965;
+  --cs-warning-on-solid:  #121418;
+  --cs-warning-fill:      #483C34;
+  --cs-warning-text:      #F6B27D;
+
+  --cs-danger-solid:      #FF7F87;
+  --cs-danger-on-solid:   #121418;
+  --cs-danger-fill:       #48353A;
+  --cs-danger-text:       #F69199;
+
+  --cs-info-solid:        #81D4FE;
+  --cs-info-on-solid:     #121418;
+  --cs-info-fill:         #34434D;
+  --cs-info-text:         #91D5F8;
+
+  --cs-state-selected:    color-mix(in srgb, #78ACFF 10%, transparent);
 }
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border;
   }
   body {
-    @apply bg-background text-foreground antialiased;
-    font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+    background-color: #0B132B;
+    color: #F8FAFC;
+    font-family: var(--font-ibm-plex), "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
   }
   html {
     scroll-behavior: smooth;
+  }
+
+  /* Crisp 3px focus rings with 2px offset across all interactive elements */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: var(--cs-focus-width) solid var(--cs-focus-ring);
+    outline-offset: var(--cs-focus-offset);
   }
 }
 
 /* ── Grid dot background ──────────────────────────────────────── */
 .grid-bg {
-  background-image: radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px);
+  background-image: radial-gradient(circle, rgba(155, 172, 200, 0.1) 1px, transparent 1px);
   background-size: 28px 28px;
 }
 
 /* ── Scan line animation ──────────────────────────────────────── */
 .scan-line {
   position: absolute;
-  left: 0; right: 0;
+  left: 0;
+  right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(37,99,235,0.35), transparent);
+  background: linear-gradient(90deg, transparent, rgba(120, 172, 255, 0.42), transparent);
   animation: scanLine 4s linear infinite;
   pointer-events: none;
 }
@@ -89,28 +261,66 @@
 /* ── Eyebrow label ────────────────────────────────────────────── */
 .eyebrow {
   display: block;
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-inter), "Inter", sans-serif;
   font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-weight: 700;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
-  color: #2563EB;
+  color: var(--cs-primary);
   margin-bottom: 12px;
 }
 
-/* ── Card utilities (light surfaces) ─────────────────────────── */
+/* ── Card utilities (Kinetic elevation & generous radii) ─────── */
 .card-light {
-  background: #ffffff;
-  border: 1px solid #E8EDF2;
-  border-radius: 12px;
+  background: var(--cs-elev-1);
+  border: 1px solid var(--cs-border-default);
+  border-radius: var(--cs-radius-xl);
   box-shadow: var(--shadow-sm);
 }
+
+.card-light-elevated {
+  background: var(--cs-elev-2);
+  border: 1px solid var(--cs-border-default);
+  border-radius: var(--cs-radius-xl);
+  box-shadow: var(--shadow-md);
+}
+
 .card-light-hover {
-  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  transition:
+    box-shadow var(--cs-duration-light) var(--cs-spring-light),
+    transform var(--cs-duration-light) var(--cs-spring-light),
+    background-color var(--cs-duration-light) ease,
+    border-color var(--cs-duration-light) ease;
 }
 .card-light-hover:hover {
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
+  background: var(--cs-elev-2);
+  border-color: color-mix(in srgb, #2563EB 28%, #E0E2E5);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(var(--cs-hover-lift));
+}
+.card-light-hover:active {
+  transform: scale(0.99);
+}
+
+.card-dark {
+  background: var(--cs-elev-2, #172243);
+  border: 1px solid rgba(155, 172, 200, 0.16);
+  border-radius: var(--cs-radius-xl);
+  box-shadow: 0 8px 24px -6px rgba(4, 9, 22, 0.45);
+}
+
+.card-dark-hover {
+  transition:
+    transform var(--cs-duration-light) var(--cs-spring-light),
+    background-color var(--cs-duration-light) ease,
+    border-color var(--cs-duration-light) ease,
+    box-shadow var(--cs-duration-light) var(--cs-spring-light);
+}
+.card-dark-hover:hover {
+  background: #1E2C52;
+  border-color: rgba(120, 172, 255, 0.36);
+  transform: translateY(var(--cs-hover-lift));
+  box-shadow: 0 14px 32px -6px rgba(4, 9, 22, 0.55);
 }
 
 /* ── Section container ────────────────────────────────────────── */
@@ -121,53 +331,182 @@
   padding-right: 40px;
 }
 @media (max-width: 768px) {
-  .section-inner { padding-left: 24px; padding-right: 24px; }
+  .section-inner {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
 }
 
-/* ── Primary button ───────────────────────────────────────────── */
+/* ── Kinetic Pill Buttons (44px touch targets, 9999px radius, weighted spring) ── */
 .btn-primary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 12px 24px;
+  min-height: var(--cs-target-min);
+  padding: 11px 24px;
   background: #2563EB;
-  color: #ffffff;
-  font-family: "IBM Plex Sans", sans-serif;
+  color: #FAFCFF;
+  font-family: var(--font-ibm-plex), "IBM Plex Sans", sans-serif;
   font-size: 14px;
-  font-weight: 500;
-  border-radius: 8px;
-  border: none;
+  font-weight: 600;
+  border-radius: var(--cs-radius-pill);
+  border: 1px solid transparent;
   cursor: pointer;
-  transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
   text-decoration: none;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.28);
+  transition:
+    background-color var(--cs-duration-light) ease,
+    transform var(--cs-duration-light) var(--cs-spring-light),
+    box-shadow var(--cs-duration-light) var(--cs-spring-light);
 }
 .btn-primary:hover {
-  background: #1d4ed8;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(37,99,235,0.35);
+  background: #0947CD;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -2px rgba(37, 99, 235, 0.42);
 }
-.btn-primary:active { transform: translateY(0); }
+.btn-primary:active {
+  background: #012F9C;
+  transform: scale(var(--cs-press-scale));
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+}
 
-/* ── Ghost button (dark background) ──────────────────────────── */
+/* Dark-surface primary button variant (uses lifted #78ACFF for 6.5:1+ AA contrast) */
+[data-surface="dark"] .btn-primary-lifted,
+.surface-dark .btn-primary-lifted {
+  background: #78ACFF;
+  color: #121418;
+  box-shadow: 0 4px 16px rgba(120, 172, 255, 0.28);
+}
+[data-surface="dark"] .btn-primary-lifted:hover,
+.surface-dark .btn-primary-lifted:hover {
+  background: #9CC3FF;
+  box-shadow: 0 8px 24px rgba(120, 172, 255, 0.36);
+}
+
+/* ── Ghost button (dark background, pill geometry, 44px target) ── */
 .btn-ghost {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 12px 24px;
+  min-height: var(--cs-target-min);
+  padding: 11px 24px;
   background: transparent;
-  color: #ffffff;
-  font-family: "IBM Plex Sans", sans-serif;
+  color: #F8FAFC;
+  font-family: var(--font-ibm-plex), "IBM Plex Sans", sans-serif;
   font-size: 14px;
   font-weight: 500;
-  border-radius: 8px;
-  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: var(--cs-radius-pill);
+  border: 1px solid rgba(155, 172, 200, 0.34);
   cursor: pointer;
-  transition: background 0.15s ease, border-color 0.15s ease;
   text-decoration: none;
+  transition:
+    background-color var(--cs-duration-light) ease,
+    border-color var(--cs-duration-light) ease,
+    transform var(--cs-duration-light) var(--cs-spring-light);
 }
 .btn-ghost:hover {
-  background: rgba(255,255,255,0.06);
-  border-color: rgba(255,255,255,0.35);
+  background: color-mix(in srgb, #78ACFF 10%, transparent);
+  border-color: rgba(120, 172, 255, 0.6);
+  transform: translateY(-2px);
+}
+.btn-ghost:active {
+  background: color-mix(in srgb, #78ACFF 16%, transparent);
+  transform: scale(var(--cs-press-scale));
+}
+
+/* ── Secondary button (light surface, pill geometry, 44px target) ── */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--cs-target-min);
+  padding: 11px 24px;
+  background: var(--cs-elev-1);
+  color: #0B132B;
+  font-family: var(--font-ibm-plex), "IBM Plex Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--cs-radius-pill);
+  border: 1px solid var(--cs-border-strong);
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background-color var(--cs-duration-light) ease,
+    border-color var(--cs-duration-light) ease,
+    transform var(--cs-duration-light) var(--cs-spring-light),
+    box-shadow var(--cs-duration-light) var(--cs-spring-light);
+}
+.btn-secondary:hover {
+  background: color-mix(in srgb, #2563EB 5%, #FAFCFF);
+  border-color: #2563EB;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+.btn-secondary:active {
+  background: color-mix(in srgb, #2563EB 9%, #FAFCFF);
+  transform: scale(var(--cs-press-scale));
+}
+
+/* ── Kinetic Pill Inputs (44px target, WCAG AA #818793 border) ── */
+.input-kinetic {
+  width: 100%;
+  min-height: var(--cs-target-min);
+  padding: 10px 18px;
+  border-radius: var(--cs-radius-pill);
+  border: 1.5px solid var(--cs-border-input);
+  background: #FAFCFF;
+  color: #171B23;
+  font-family: var(--font-ibm-plex), "IBM Plex Sans", sans-serif;
+  font-size: 14px;
+  transition:
+    border-color var(--cs-duration-light) ease,
+    background-color var(--cs-duration-light) ease,
+    box-shadow var(--cs-duration-light) ease;
+}
+.input-kinetic::placeholder {
+  color: #575D68;
+}
+.input-kinetic:hover {
+  border-color: #2563EB;
+}
+.input-kinetic:focus {
+  outline: none;
+  border-color: #2563EB;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
+}
+
+.textarea-kinetic {
+  width: 100%;
+  min-height: 120px;
+  padding: 14px 18px;
+  border-radius: var(--cs-radius-xl);
+  border: 1.5px solid var(--cs-border-input);
+  background: #FAFCFF;
+  color: #171B23;
+  font-family: var(--font-ibm-plex), "IBM Plex Sans", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+  transition:
+    border-color var(--cs-duration-light) ease,
+    background-color var(--cs-duration-light) ease,
+    box-shadow var(--cs-duration-light) ease;
+}
+.textarea-kinetic::placeholder {
+  color: #575D68;
+}
+.textarea-kinetic:hover {
+  border-color: #2563EB;
+}
+.textarea-kinetic:focus {
+  outline: none;
+  border-color: #2563EB;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
 }
 
 /* ── Keyframes ────────────────────────────────────────────────── */
@@ -179,8 +518,40 @@
 @keyframes fadeUp     { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes radarSpin  { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 
-/* ── Tabular numbers for data ─────────────────────────────────── */
+/* ── Tabular numbers & technical monospace readouts ──────────── */
 .tabular {
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum";
+}
+
+.mono-metric {
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* ── Full prefers-reduced-motion support ─────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .btn-primary:hover,
+  .btn-primary:active,
+  .btn-ghost:hover,
+  .btn-ghost:active,
+  .btn-secondary:hover,
+  .btn-secondary:active,
+  .card-light-hover:hover,
+  .card-light-hover:active,
+  .card-dark-hover:hover {
+    transform: none !important;
+  }
+  .scan-line {
+    display: none;
+  }
 }

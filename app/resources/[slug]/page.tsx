@@ -37,12 +37,12 @@ export default async function ArticlePage({ params }: Props) {
   return (
     <div style={{ background: '#F8FAFC', minHeight: '100vh' }}>
       {/* Header */}
-      <section className="pt-36 pb-20 px-6 lg:px-10" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="pt-36 pb-20 px-6 lg:px-10" style={{ background: '#0B132B' }}>
         <div className="max-w-3xl mx-auto">
           <Link
             href="/resources"
             className="inline-flex items-center gap-2 text-[12px] font-medium mb-8 transition-colors hover:text-white"
-            style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'IBM Plex Sans, sans-serif' }}
+            style={{ color: '#AFB3BB', fontFamily: 'IBM Plex Sans, sans-serif' }}
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             Intelligence Hub
@@ -61,11 +61,11 @@ export default async function ArticlePage({ params }: Props) {
           </h1>
           <p
             className="text-lg mb-8"
-            style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}
+            style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}
           >
             {article.description}
           </p>
-          <div className="flex items-center gap-4" style={{ color: 'rgba(255,255,255,0.35)', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 13 }}>
+          <div className="flex items-center gap-4" style={{ color: '#9BACC8', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 13 }}>
             <span>Casimir Systems</span>
             <span>·</span>
             <span>{article.date}</span>
@@ -76,11 +76,11 @@ export default async function ArticlePage({ params }: Props) {
       </section>
 
       {/* Article body */}
-      <section className="py-20 px-6 lg:px-10">
+      <section data-surface="light" className="py-20 px-6 lg:px-10">
         <div className="max-w-3xl mx-auto">
           <div
             className="rounded-2xl p-10 md:p-14"
-            style={{ background: '#fff', border: '1px solid #E2E8F0' }}
+            style={{ background: '#FAFCFF', border: '1px solid #E0E2E5' }}
           >
             {article.sections.map((section, i) => (
               <div key={i} className={i > 0 ? 'mt-10' : ''}>

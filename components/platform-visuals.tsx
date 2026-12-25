@@ -28,7 +28,7 @@ function ModuleTopBar({ title, subtitle }: { title: string; subtitle: string }) 
 
 function ModuleFrame({ title, subtitle, children }: { title: string; subtitle: string; children: React.ReactNode }) {
   return (
-    <div className="w-full rounded-xl overflow-hidden" style={{ background: '#fff', border: '1px solid #E2E8F0' }}>
+    <div className="w-full rounded-[20px] overflow-hidden" style={{ background: '#fff', border: '1px solid #E0E2E5' }}>
       <ModuleTopBar title={title} subtitle={subtitle} />
       {children}
     </div>
@@ -65,13 +65,13 @@ export function EcosystemPanel() {
         </div>
 
         {/* Entity detail slide — white, matches product detail panel */}
-        <div className="hidden sm:flex flex-col shrink-0" style={{ width: 220, background: '#fff', borderLeft: '1px solid #E2E8F0' }}>
-          <div className="px-4 py-3" style={{ borderBottom: '1px solid #E2E8F0', background: '#F8FAFC' }}>
+        <div className="hidden sm:flex flex-col shrink-0" style={{ width: 220, background: '#fff', borderLeft: '1px solid #E0E2E5' }}>
+          <div className="px-4 py-3" style={{ borderBottom: '1px solid #E0E2E5', background: '#F8FAFC' }}>
             <div className="flex items-center gap-2">
               <Building2 size={13} style={{ color: '#2563EB' }} />
               <span className="text-[13px] font-bold" style={{ color: '#0F172A', fontFamily: 'Inter, sans-serif' }}>Shield AI</span>
             </div>
-            <div className="text-[10.5px] mt-1.5" style={{ color: '#64748B', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.5 }}>
+            <div className="text-[10.5px] mt-1.5" style={{ color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.5 }}>
               Autonomy stack for aircraft: Hivemind pilot AI
             </div>
           </div>
@@ -83,7 +83,7 @@ export function EcosystemPanel() {
               </div>
             ))}
           </div>
-          <div className="px-4 py-3" style={{ borderTop: '1px solid #E2E8F0' }}>
+          <div className="px-4 py-3" style={{ borderTop: '1px solid #E0E2E5' }}>
             <div className="text-[10.5px] font-medium text-center text-white rounded py-2" style={{ background: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif' }}>
               View Full Profile →
             </div>
@@ -113,14 +113,14 @@ export function InvestmentPanel() {
   return (
     <ModuleFrame title="Capital Flows" subtitle="RDT&E + VC Co-Investment Tracking">
       {/* Metric strip */}
-      <div className="grid grid-cols-3" style={{ borderBottom: '1px solid #E2E8F0' }}>
+      <div className="grid grid-cols-3" style={{ borderBottom: '1px solid #E0E2E5' }}>
         {[
           { label: 'TOTAL TRACKED', value: '$4.2B', sub: 'FY24–FY26' },
           { label: 'INVESTMENTS',   value: '312',   sub: 'across sources' },
           { label: 'CO-INV SIGNALS', value: '22',   sub: 'active candidates' },
         ].map((m, i) => (
-          <div key={m.label} className="px-5 py-4" style={{ borderRight: i < 2 ? '1px solid #E2E8F0' : 'none' }}>
-            <div className="text-[9px] font-semibold mb-1.5" style={{ color: '#64748B', letterSpacing: '0.08em', fontFamily: 'Inter, sans-serif' }}>{m.label}</div>
+          <div key={m.label} className="px-5 py-4" style={{ borderRight: i < 2 ? '1px solid #E0E2E5' : 'none' }}>
+            <div className="text-[9px] font-semibold mb-1.5" style={{ color: '#575D68', letterSpacing: '0.08em', fontFamily: 'Inter, sans-serif' }}>{m.label}</div>
             <div className="text-[21px] font-bold leading-none" style={{ color: '#0F172A', fontFamily: 'IBM Plex Mono, monospace' }}>{m.value}</div>
             <div className="text-[10px] mt-1.5" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Sans, sans-serif' }}>{m.sub}</div>
           </div>
@@ -144,7 +144,7 @@ export function InvestmentPanel() {
             <div style={{ height: 6, background: '#F1F5F9', borderRadius: 3 }}>
               <div style={{ height: '100%', width: `${r.pct}%`, background: TYPE_COLOR[r.type], borderRadius: 3 }} />
             </div>
-            <div className="text-[10.5px] mt-1.5" style={{ color: '#64748B', fontFamily: 'IBM Plex Sans, sans-serif' }}>{r.note}</div>
+            <div className="text-[10.5px] mt-1.5" style={{ color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif' }}>{r.note}</div>
           </div>
         ))}
       </div>
@@ -159,7 +159,7 @@ export function SynthesisPanel() {
     <ModuleFrame title="Knowledge Synthesis" subtitle="AI Briefs & Analyst Continuity">
       <div className="p-5" style={{ background: '#F8FAFC' }}>
         {/* Knowledge article card — matches product card style */}
-        <div className="rounded-lg p-5" style={{ background: '#fff', border: '1px solid #E2E8F0', boxShadow: '0 1px 2px rgba(0,0,0,0.04)' }}>
+        <div className="rounded-lg p-5" style={{ background: '#fff', border: '1px solid #E0E2E5', boxShadow: '0 1px 2px rgba(0,0,0,0.04)' }}>
           <div className="flex items-center gap-2 mb-3 flex-wrap">
             <span className="inline-flex items-center gap-1 text-[10px] font-semibold rounded px-2 py-0.5" style={{ background: 'rgba(16,185,129,0.1)', color: '#047857', fontFamily: 'Inter, sans-serif' }}>
               <FileText size={10} /> Published
@@ -180,10 +180,10 @@ export function SynthesisPanel() {
           </p>
 
           <div className="flex items-center gap-4 mt-3.5 flex-wrap">
-            <span className="flex items-center gap-1.5 text-[10.5px]" style={{ color: '#64748B', fontFamily: 'IBM Plex Sans, sans-serif' }}>
+            <span className="flex items-center gap-1.5 text-[10.5px]" style={{ color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif' }}>
               <User size={10} /> AI-drafted · Claude Sonnet
             </span>
-            <span className="flex items-center gap-1.5 text-[10.5px]" style={{ color: '#64748B', fontFamily: 'IBM Plex Sans, sans-serif' }}>
+            <span className="flex items-center gap-1.5 text-[10.5px]" style={{ color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif' }}>
               <Tag size={10} /> autonomy, DARPA ACE, adversary air
             </span>
           </div>
@@ -200,7 +200,7 @@ export function SynthesisPanel() {
         </div>
 
         {/* HITL review bar */}
-        <div className="flex items-center justify-between gap-3 mt-4 rounded-lg px-4 py-3.5 flex-wrap" style={{ background: '#fff', border: '1px solid #E2E8F0' }}>
+        <div className="flex items-center justify-between gap-3 mt-4 rounded-lg px-4 py-3.5 flex-wrap" style={{ background: '#fff', border: '1px solid #E0E2E5' }}>
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full flex items-center justify-center shrink-0 text-[10px] font-bold text-white" style={{ background: '#2563EB' }}>
               MC
@@ -239,14 +239,14 @@ const ACTION_STYLE: Record<string, { bg: string; color: string }> = {
   CREATE: { bg: 'rgba(16,185,129,0.1)',  color: '#047857' },
   UPDATE: { bg: 'rgba(245,158,11,0.12)', color: '#B45309' },
   FLAG:   { bg: 'rgba(239,68,68,0.1)',   color: '#991B1B' },
-  VIEW:   { bg: '#F1F5F9',               color: '#64748B' },
+  VIEW:   { bg: '#F1F5F9',               color: '#575D68' },
 };
 
 export function RiskPanel() {
   return (
     <ModuleFrame title="Governance" subtitle="Audit Trail & Risk Screening">
       {/* FOCI alert strip */}
-      <div className="flex items-center justify-between px-5 py-3" style={{ background: 'rgba(239,68,68,0.04)', borderBottom: '1px solid #E2E8F0' }}>
+      <div className="flex items-center justify-between px-5 py-3" style={{ background: 'rgba(239,68,68,0.04)', borderBottom: '1px solid #E0E2E5' }}>
         <div className="flex items-center gap-2.5">
           <span className="w-2 h-2 rounded-full" style={{ background: '#EF4444', boxShadow: '0 0 6px #EF4444' }} />
           <span className="text-[11.5px] font-semibold" style={{ color: '#991B1B', fontFamily: 'Inter, sans-serif' }}>
@@ -264,11 +264,11 @@ export function RiskPanel() {
         style={{
           gridTemplateColumns: '72px 1.5fr 0.8fr 1fr 58px',
           background: '#F1F5F9',
-          borderBottom: '1px solid #E2E8F0',
+          borderBottom: '1px solid #E0E2E5',
           fontFamily: 'Inter, sans-serif',
           fontSize: 9.5,
           fontWeight: 600,
-          color: '#64748B',
+          color: '#575D68',
           letterSpacing: '0.08em',
         }}
       >
@@ -292,7 +292,7 @@ export function RiskPanel() {
               {r.action}
             </span>
             <span className="text-[12px] font-medium truncate pr-2" style={{ color: '#0F172A', fontFamily: 'IBM Plex Sans, sans-serif' }}>{r.target}</span>
-            <span className="text-[10.5px]" style={{ color: '#64748B', fontFamily: 'IBM Plex Mono, monospace', opacity: 0.8 }}>{r.table}</span>
+            <span className="text-[10.5px]" style={{ color: '#575D68', fontFamily: 'IBM Plex Mono, monospace', opacity: 0.8 }}>{r.table}</span>
             <span className="text-[10.5px] truncate pr-2" style={{ color: '#475569', fontFamily: 'IBM Plex Mono, monospace' }}>{r.actor}</span>
             <span className="text-[10px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Mono, monospace' }}>{r.time}</span>
           </div>

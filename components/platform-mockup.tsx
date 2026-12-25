@@ -58,7 +58,7 @@ const ENTITIES: { name: string; type: EntityType; trl: number | null; cls: strin
 export function PlatformMockup() {
   return (
     <div
-      className="w-full rounded-xl overflow-hidden text-left"
+      className="w-full rounded-[20px] overflow-hidden text-left"
       style={{
         boxShadow: '0 32px 80px rgba(0,0,0,0.35), 0 8px 32px rgba(0,0,0,0.2)',
         border: '1px solid rgba(255,255,255,0.08)',
@@ -97,7 +97,7 @@ export function PlatformMockup() {
           style={{ width: 184, background: '#0B132B', borderRight: '1px solid rgba(75,172,255,0.15)' }}
         >
           <div className="px-4 py-3.5" style={{ borderBottom: '1px solid rgba(75,172,255,0.15)' }}>
-            <div className="text-[13px] font-bold tracking-widest" style={{ color: '#60a5fa', fontFamily: 'IBM Plex Mono, monospace' }}>
+            <div className="text-[13px] font-bold tracking-widest" style={{ color: '#78ACFF', fontFamily: 'IBM Plex Mono, monospace' }}>
               CASIMIR
             </div>
             <div className="text-[11px] mt-0.5 tracking-widest text-white" style={{ fontFamily: 'IBM Plex Mono, monospace' }}>
@@ -119,7 +119,7 @@ export function PlatformMockup() {
                   fontFamily: 'IBM Plex Sans, sans-serif',
                 }}
               >
-                <item.icon size={14} style={{ color: item.active ? '#60a5fa' : 'rgba(255,255,255,0.4)' }} />
+                <item.icon size={14} style={{ color: item.active ? '#78ACFF' : 'rgba(255,255,255,0.4)' }} />
                 {item.label}
               </div>
             ))}
@@ -166,11 +166,11 @@ export function PlatformMockup() {
               <span className="text-[11.5px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Sans, sans-serif' }}>Search entities…</span>
             </div>
             {['All Types', 'All Classifications'].map((t) => (
-              <div key={t} className="hidden md:block text-[11px] rounded border px-2.5 py-1.5" style={{ borderColor: '#E2E8F0', color: '#64748B', fontFamily: 'IBM Plex Sans, sans-serif', background: '#fff' }}>
+              <div key={t} className="hidden md:block text-[11px] rounded border px-2.5 py-1.5" style={{ borderColor: '#E2E8F0', color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif', background: '#fff' }}>
                 {t}
               </div>
             ))}
-            <div className="ml-auto text-[11px]" style={{ color: '#64748B', fontFamily: 'IBM Plex Mono, monospace' }}>
+            <div className="ml-auto text-[11px]" style={{ color: '#575D68', fontFamily: 'IBM Plex Mono, monospace' }}>
               1,247 entities
             </div>
           </div>
@@ -188,7 +188,7 @@ export function PlatformMockup() {
                   fontFamily: 'Inter, sans-serif',
                   fontSize: 9.5,
                   fontWeight: 600,
-                  color: '#64748B',
+                  color: '#575D68',
                   letterSpacing: '0.08em',
                 }}
               >

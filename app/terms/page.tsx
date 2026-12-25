@@ -48,26 +48,26 @@ const SECTIONS = [
 export default function TermsPage() {
   return (
     <div style={{ background: '#F8FAFC', minHeight: '100vh' }}>
-      <section className="pt-36 pb-20 px-6 lg:px-10" style={{ background: '#0B132B' }}>
+      <section data-surface="dark" className="pt-36 pb-20 px-6 lg:px-10" style={{ background: '#0B132B' }}>
         <div className="max-w-3xl mx-auto">
-          <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Legal</div>
+          <div className="text-[11px] font-semibold tracking-widest uppercase text-[#78ACFF] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Legal</div>
           <h1 className="text-white font-bold mb-4" style={{ fontSize: 'clamp(28px,3vw,42px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.025em' }}>
             Terms of Service
           </h1>
-          <p style={{ color: 'rgba(255,255,255,0.45)', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15 }}>
+          <p style={{ color: '#AFB3BB', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15 }}>
             Last updated: May 2026
           </p>
         </div>
       </section>
 
-      <section className="py-24 px-6 lg:px-10">
+      <section data-surface="light" className="py-24 px-6 lg:px-10">
         <div className="max-w-3xl mx-auto space-y-10">
           {SECTIONS.map((s) => (
             <div key={s.title}>
               <h2 className="font-semibold text-[#0B132B] mb-3" style={{ fontSize: 18, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.01em' }}>
                 {s.title}
               </h2>
-              <p className="text-[#64748B] leading-relaxed" style={{ fontSize: 15, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
+              <p className="text-[#575D68] leading-relaxed" style={{ fontSize: 15, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
                 {s.body}
               </p>
             </div>

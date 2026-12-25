@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter, IBM_Plex_Sans } from 'next/font/google';
+import { Inter, IBM_Plex_Sans, IBM_Plex_Mono } from 'next/font/google';
 import './globals.css';
 import { Nav } from '@/components/nav';
 import { Footer } from '@/components/footer';
@@ -16,6 +16,13 @@ const ibmPlexSans = IBM_Plex_Sans({
   variable: '--font-ibm-plex',
   display: 'swap',
   weight: ['300', '400', '500', '600'],
+});
+
+const ibmPlexMono = IBM_Plex_Mono({
+  subsets: ['latin'],
+  variable: '--font-ibm-plex-mono',
+  display: 'swap',
+  weight: ['400', '500', '600'],
 });
 
 export const metadata: Metadata = {
@@ -108,10 +115,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${ibmPlexSans.variable}`}
+      className={`${inter.variable} ${ibmPlexSans.variable} ${ibmPlexMono.variable}`}
       style={{ fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif' }}
     >
-      <body className="antialiased min-h-screen bg-[#0B132B] text-white">
+      <body className="antialiased min-h-screen bg-[#0B132B] text-[#F8FAFC]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
