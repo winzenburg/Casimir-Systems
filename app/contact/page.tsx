@@ -59,7 +59,7 @@ export default function ContactPage() {
             >
               Access Casimir Intelligence.
             </h1>
-            <p className="text-lg" style={{ color: '#D3D7DF', fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-lg" style={{ color: '#D1D8DE', fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               Complete this form and the Casimir Systems team will reach out within one business day to schedule a platform demonstration.
             </p>
           </ScrollReveal>
@@ -67,7 +67,7 @@ export default function ContactPage() {
       </section>
 
       {/* Form */}
-      <section data-surface="light" className="py-24 lg:py-28 px-6 lg:px-10" style={{ background: '#F3F5F8' }}>
+      <section data-surface="light" className="py-24 lg:py-28 px-6 lg:px-10" style={{ background: '#F2F5F8' }}>
         <div className="max-w-4xl mx-auto grid lg:grid-cols-[1fr_2fr] gap-12 lg:gap-16 items-start">
           {/* Left sidebar */}
           <div>
@@ -77,26 +77,26 @@ export default function ContactPage() {
             {STEPS.map((s) => (
               <div key={s.step} className="flex gap-4 mb-7">
                 <div
-                  className="w-9 h-9 rounded-full flex items-center justify-center shrink-0 text-[12px] font-semibold text-[#FAFCFF] mono-metric"
+                  className="w-9 h-9 rounded-full flex items-center justify-center shrink-0 text-[12px] font-semibold text-[#F9FCFF] mono-metric"
                   style={{ background: '#0B132B' }}
                 >
                   {s.step}
                 </div>
                 <div>
-                  <div className="text-[14px] font-semibold text-[#171B23] mb-1" style={{ fontFamily: 'var(--font-inter), Inter, sans-serif' }}>
+                  <div className="text-[14px] font-semibold text-[#141C22] mb-1" style={{ fontFamily: 'var(--font-inter), Inter, sans-serif' }}>
                     {s.title}
                   </div>
-                  <div className="text-[13.5px] text-[#575D68]" style={{ fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>
+                  <div className="text-[13.5px] text-[#545F67]" style={{ fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>
                     {s.desc}
                   </div>
                 </div>
               </div>
             ))}
             <div
-              className="rounded-2xl p-5 text-[12.5px] text-[#171B23]"
+              className="rounded-2xl p-5 text-[12.5px] text-[#141C22]"
               style={{
                 background: 'var(--cs-elev-2)',
-                border: '1px solid rgba(37, 99, 235, 0.2)',
+                border: '1px solid rgba(0, 118, 180, 0.2)',
                 fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif',
                 lineHeight: 1.65,
               }}
@@ -111,8 +111,8 @@ export default function ContactPage() {
               <div
                 className="rounded-3xl p-8 sm:p-10"
                 style={{
-                  background: '#FAFCFF',
-                  border: '1px solid #E0E2E5',
+                  background: '#F9FCFF',
+                  border: '1px solid #DFE2E5',
                   boxShadow: 'var(--shadow-md)',
                 }}
               >
@@ -125,10 +125,10 @@ export default function ContactPage() {
                   <div key={field.id} className="mb-5">
                     <label
                       htmlFor={`contact-${field.id}`}
-                      className="block text-[13px] font-semibold text-[#171B23] mb-2"
+                      className="block text-[13px] font-semibold text-[#141C22] mb-2"
                       style={{ fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif' }}
                     >
-                      {field.label} {field.required && <span style={{ color: '#B9273F' }}>*</span>}
+                      {field.label} {field.required && <span style={{ color: '#B53042' }}>*</span>}
                     </label>
                     <input
                       id={`contact-${field.id}`}
@@ -146,10 +146,10 @@ export default function ContactPage() {
                 <div className="mb-5">
                   <label
                     htmlFor="contact-role"
-                    className="block text-[13px] font-semibold text-[#171B23] mb-2"
+                    className="block text-[13px] font-semibold text-[#141C22] mb-2"
                     style={{ fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif' }}
                   >
-                    Role <span style={{ color: '#B9273F' }}>*</span>
+                    Role <span style={{ color: '#B53042' }}>*</span>
                   </label>
                   <select
                     id="contact-role"
@@ -171,10 +171,10 @@ export default function ContactPage() {
                 <div className="mb-7">
                   <label
                     htmlFor="contact-message"
-                    className="block text-[13px] font-semibold text-[#171B23] mb-2"
+                    className="block text-[13px] font-semibold text-[#141C22] mb-2"
                     style={{ fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif' }}
                   >
-                    How can we help? <span className="font-normal text-[#575D68]">(optional)</span>
+                    How can we help? <span className="font-normal text-[#545F67]">(optional)</span>
                   </label>
                   <textarea
                     id="contact-message"
@@ -190,7 +190,7 @@ export default function ContactPage() {
                   <div
                     role="alert"
                     className="mb-5 rounded-2xl px-4 py-3 text-[13px] font-medium"
-                    style={{ background: '#F3E7EC', border: '1px solid rgba(185, 39, 63, 0.28)', color: '#822335' }}
+                    style={{ background: '#F2E8EC', border: '1px solid rgba(181, 48, 66, 0.28)', color: '#7e2937' }}
                   >
                     {submitError}
                   </div>
@@ -212,20 +212,20 @@ export default function ContactPage() {
           ) : (
             <div
               className="rounded-3xl p-12 text-center"
-              style={{ background: '#FAFCFF', border: '1px solid #E0E2E5', boxShadow: 'var(--shadow-md)' }}
+              style={{ background: '#F9FCFF', border: '1px solid #DFE2E5', boxShadow: 'var(--shadow-md)' }}
             >
               <div
                 className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6"
-                style={{ background: '#E1EFEF', border: '2px solid rgba(0, 124, 90, 0.35)' }}
+                style={{ background: '#E0EFEF', border: '2px solid rgba(4, 124, 90, 0.35)' }}
               >
                 <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-                  <path d="M5 14l6 6 12-12" stroke="#007C5A" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d="M5 14l6 6 12-12" stroke="#047C5A" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
               <h3 className="text-[22px] font-bold text-[#0B132B] mb-3" style={{ fontFamily: 'var(--font-inter), Inter, sans-serif' }}>
                 Request Received.
               </h3>
-              <p className="text-[15px] text-[#575D68]" style={{ fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+              <p className="text-[15px] text-[#545F67]" style={{ fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
                 The Casimir Systems team will review your intake and reach out within one business day to schedule a scoped demonstration.
               </p>
             </div>

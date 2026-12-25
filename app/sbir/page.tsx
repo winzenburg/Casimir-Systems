@@ -47,8 +47,8 @@ const COMPLIANCE_ITEMS: { standard: string; status: 'aligned' | 'pending' | 'na'
 ];
 
 const TIMELINE = [
-  { phase: 'Phase I-Equiv.', desc: 'Working demonstration offered with the proposal; award decision pending', trl: 4, color: '#2563EB' },
-  { phase: 'D2P2 Decision', desc: 'Proposal submitted, award decision pending (target Q3 2026)', trl: 5, color: '#2563EB' },
+  { phase: 'Phase I-Equiv.', desc: 'Working demonstration offered with the proposal; award decision pending', trl: 4, color: '#0076B4' },
+  { phase: 'D2P2 Decision', desc: 'Proposal submitted, award decision pending (target Q3 2026)', trl: 5, color: '#0076B4' },
   { phase: 'Phase II', desc: 'Full platform development with SpaceWERX / TF-F integration', trl: 7, color: '#8B5CF6' },
   { phase: 'Transition', desc: 'Phase III transition and operational deployment', trl: 9, color: '#F59E0B' },
 ];
@@ -93,17 +93,17 @@ export default function SbirPage() {
       {/* Hero */}
       <section data-surface="dark" className="relative pt-36 pb-24 px-6 lg:px-10" style={{ background: '#0B132B' }}>
         <div className="grid-bg absolute inset-0 opacity-40 pointer-events-none" />
-        <div className="absolute pointer-events-none" style={{ top: '30%', right: '10%', width: 400, height: 400, borderRadius: '50%', background: 'radial-gradient(ellipse, rgba(37,99,235,0.1) 0%, transparent 70%)' }} />
+        <div className="absolute pointer-events-none" style={{ top: '30%', right: '10%', width: 400, height: 400, borderRadius: '50%', background: 'radial-gradient(ellipse, rgba(0,118,180,0.1) 0%, transparent 70%)' }} />
         <div className="relative max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-md px-3 py-1.5 mb-6" style={{ background: 'rgba(37,99,235,0.1)', border: '1px solid rgba(37,99,235,0.3)' }}>
-              <Shield className="w-3.5 h-3.5 text-[#78ACFF]" />
-              <span className="text-[11px] font-bold tracking-widest uppercase text-[#78ACFF]" style={{ fontFamily: 'Inter, sans-serif' }}>D2P2 Submitted · Space Force</span>
+            <div className="inline-flex items-center gap-2 rounded-md px-3 py-1.5 mb-6" style={{ background: 'rgba(0,118,180,0.1)', border: '1px solid rgba(0,118,180,0.3)' }}>
+              <Shield className="w-3.5 h-3.5 text-[#5BB4F3]" />
+              <span className="text-[11px] font-bold tracking-widest uppercase text-[#5BB4F3]" style={{ fontFamily: 'Inter, sans-serif' }}>D2P2 Submitted · Space Force</span>
             </div>
             <h1 className="font-extrabold text-white mb-5" style={{ fontSize: 'clamp(36px,4.5vw,60px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.03em', lineHeight: 1.1 }}>
-              Purpose-built for<br /><span style={{ color: '#78ACFF' }}>Task Force Futures.</span>
+              Purpose-built for<br /><span style={{ color: '#5BB4F3' }}>Task Force Futures.</span>
             </h1>
-            <p className="text-lg mb-8 max-w-lg" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+            <p className="text-lg mb-8 max-w-lg" style={{ color: '#D1D8DE', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
               The proposal is submitted and the award decision is pending. What we are showing is a working demonstration, not a concept sketch.
             </p>
             <div className="flex gap-3 flex-wrap mb-10">
@@ -118,9 +118,9 @@ export default function SbirPage() {
               {TAGS.map((tag, i) => (
                 <span key={tag} className="text-[11px] font-medium rounded-full px-2.5 py-1" style={{
                   fontFamily: 'IBM Plex Sans, sans-serif',
-                  background: i % 3 === 0 ? 'rgba(37,99,235,0.07)' : i % 3 === 1 ? 'rgba(16,185,129,0.07)' : 'rgba(245,158,11,0.07)',
-                  color: i % 3 === 0 ? '#93C5FD' : i % 3 === 1 ? '#6EE7B7' : '#FCD34D',
-                  border: `1px solid ${i % 3 === 0 ? 'rgba(37,99,235,0.2)' : i % 3 === 1 ? 'rgba(16,185,129,0.2)' : 'rgba(245,158,11,0.2)'}`,
+                  background: i % 3 === 0 ? 'rgba(0,118,180,0.07)' : i % 3 === 1 ? 'rgba(16,185,129,0.07)' : 'rgba(245,158,11,0.07)',
+                  color: i % 3 === 0 ? '#94C2E6' : i % 3 === 1 ? '#6EE7B7' : '#FCD34D',
+                  border: `1px solid ${i % 3 === 0 ? 'rgba(0,118,180,0.2)' : i % 3 === 1 ? 'rgba(16,185,129,0.2)' : 'rgba(245,158,11,0.2)'}`,
                 }}>
                   {tag}
                 </span>
@@ -129,8 +129,8 @@ export default function SbirPage() {
           </div>
 
           {/* Context card */}
-          <div className="rounded-2xl p-8" style={{ background: '#111827', border: '1px solid rgba(155, 172, 200, 0.18)' }}>
-            <div className="text-[11px] font-semibold tracking-widest uppercase mb-5" style={{ color: '#AFB3BB', fontFamily: 'Inter, sans-serif' }}>Solicitation Context</div>
+          <div className="rounded-2xl p-8" style={{ background: '#111827', border: '1px solid rgba(156, 173, 201, 0.18)' }}>
+            <div className="text-[11px] font-semibold tracking-widest uppercase mb-5" style={{ color: '#ADB4BA', fontFamily: 'Inter, sans-serif' }}>Solicitation Context</div>
             {[
               { label: 'Program Office', value: 'U.S. Space Force · Task Force Futures (TF-F)' },
               { label: 'Mechanism', value: 'Direct-to-Phase II SBIR' },
@@ -140,8 +140,8 @@ export default function SbirPage() {
               { label: 'Set-Aside Profile', value: 'Small business · HUBZone-eligible principal office' },
               { label: 'Status', value: 'Proposal submitted · award decision pending' },
             ].map((row, i, arr) => (
-              <div key={row.label} className="flex justify-between gap-4 py-3" style={{ borderBottom: i < arr.length - 1 ? '1px solid rgba(155, 172, 200, 0.16)' : 'none' }}>
-                <span className="text-[12px] shrink-0" style={{ color: '#AFB3BB', fontFamily: 'IBM Plex Sans, sans-serif' }}>{row.label}</span>
+              <div key={row.label} className="flex justify-between gap-4 py-3" style={{ borderBottom: i < arr.length - 1 ? '1px solid rgba(156, 173, 201, 0.16)' : 'none' }}>
+                <span className="text-[12px] shrink-0" style={{ color: '#ADB4BA', fontFamily: 'IBM Plex Sans, sans-serif' }}>{row.label}</span>
                 <span className="text-[13px] font-medium text-white text-right" style={{ fontFamily: 'Inter, sans-serif' }}>{row.value}</span>
               </div>
             ))}
@@ -150,28 +150,28 @@ export default function SbirPage() {
       </section>
 
       {/* D2P2 explainer */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F2F5F8' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
             <div className="grid lg:grid-cols-2 gap-16 items-center">
               <div>
-                <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>What is D2P2?</div>
+                <div className="text-[11px] font-semibold tracking-widest uppercase text-[#0076B4] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>What is D2P2?</div>
                 <h2 className="font-bold text-[#0B132B] mb-5" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em', lineHeight: 1.25 }}>
                   The DoD&apos;s fast-track innovation pathway.
                 </h2>
-                <p className="text-[16px] text-[#575D68] mb-5" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+                <p className="text-[16px] text-[#545F67] mb-5" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
                   The Direct-to-Phase II mechanism bypasses the traditional SBIR Phase I entirely, allowing companies with demonstrated Phase I-equivalent feasibility to compete directly for Phase II contracts. This is the DoD&apos;s signal that it needs this capability <em>now</em>, not in three years.
                 </p>
-                <p className="text-[16px] text-[#575D68]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+                <p className="text-[16px] text-[#545F67]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
                   Casimir Intelligence is offered as a working demonstration of the proposed capability, not a concept for a future build.
                 </p>
               </div>
               <StaggerReveal className="grid grid-cols-2 gap-4" staggerMs={80}>
                 {TIMELINE.map((t) => (
-                  <div key={t.phase} className="rounded-[20px] p-6" style={{ background: '#FAFCFF', border: '1px solid #E0E2E5' }}>
+                  <div key={t.phase} className="rounded-[20px] p-6" style={{ background: '#F9FCFF', border: '1px solid #DFE2E5' }}>
                     <div className="text-[11px] font-semibold tracking-widest uppercase mb-3" style={{ color: t.color, fontFamily: 'Inter, sans-serif' }}>{t.phase}</div>
                     <TrlBadge trl={t.trl} label={`TRL ${t.trl}`} />
-                    <p className="text-[13px] text-[#575D68] mt-3 leading-relaxed" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>{t.desc}</p>
+                    <p className="text-[13px] text-[#545F67] mt-3 leading-relaxed" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>{t.desc}</p>
                   </div>
                 ))}
               </StaggerReveal>
@@ -181,23 +181,23 @@ export default function SbirPage() {
       </section>
 
       {/* Solicitation compliance matrix */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#FAFCFF', borderTop: '1px solid #E0E2E5' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F9FCFF', borderTop: '1px solid #DFE2E5' }}>
         <div className="max-w-4xl mx-auto">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Compliance Matrix</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#0076B4] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Compliance Matrix</div>
             <h2 className="font-bold text-[#0B132B] mb-3" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>Every technical requirement addressed.</h2>
-            <p className="text-[17px] text-[#575D68] mb-10" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-[17px] text-[#545F67] mb-10" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               The Space Force requirement defines specific technical capabilities. Here is how Casimir Intelligence maps to each one.
             </p>
           </ScrollReveal>
           <ScrollReveal delay={100}>
-            <div className="rounded-[20px] overflow-hidden" style={{ border: '1px solid #E0E2E5' }}>
+            <div className="rounded-[20px] overflow-hidden" style={{ border: '1px solid #DFE2E5' }}>
               {SOLICITATION_REQS.map((item, i) => (
-                <div key={item.req} className="p-6 flex gap-4 items-start" style={{ borderBottom: i < SOLICITATION_REQS.length - 1 ? '1px solid #E0E2E5' : 'none', background: i % 2 === 0 ? '#fff' : '#F8FAFC' }}>
-                  <CheckCircle className="w-5 h-5 text-[#007C5A] shrink-0 mt-0.5" />
+                <div key={item.req} className="p-6 flex gap-4 items-start" style={{ borderBottom: i < SOLICITATION_REQS.length - 1 ? '1px solid #DFE2E5' : 'none', background: i % 2 === 0 ? '#fff' : '#F8FAFC' }}>
+                  <CheckCircle className="w-5 h-5 text-[#047C5A] shrink-0 mt-0.5" />
                   <div>
                     <div className="text-[14px] font-semibold text-[#0B132B] mb-1" style={{ fontFamily: 'Inter, sans-serif' }}>{item.req}</div>
-                    <div className="text-[13px] text-[#575D68]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>{item.detail}</div>
+                    <div className="text-[13px] text-[#545F67]" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.65 }}>{item.detail}</div>
                   </div>
                 </div>
               ))}
@@ -207,15 +207,15 @@ export default function SbirPage() {
       </section>
 
       {/* Security posture */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8', borderTop: '1px solid #E0E2E5' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F2F5F8', borderTop: '1px solid #DFE2E5' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Security Posture</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#0076B4] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Security Posture</div>
             <h2 className="font-bold text-[#0B132B] mb-10" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>Compliance-first from day one.</h2>
           </ScrollReveal>
           <StaggerReveal className="grid md:grid-cols-3 gap-4" staggerMs={80}>
             {COMPLIANCE_ITEMS.map((c) => (
-              <div key={c.standard} className="rounded-[20px] p-5 flex items-center justify-between" style={{ background: '#FAFCFF', border: '1px solid #E0E2E5' }}>
+              <div key={c.standard} className="rounded-[20px] p-5 flex items-center justify-between" style={{ background: '#F9FCFF', border: '1px solid #DFE2E5' }}>
                 <div className="text-[14px] font-semibold text-[#0B132B]" style={{ fontFamily: 'Inter, sans-serif' }}>{c.standard}</div>
                 <ComplianceBadge standard={c.standard} status={c.status} />
               </div>
@@ -225,18 +225,18 @@ export default function SbirPage() {
       </section>
 
       {/* Innovation pathways */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#FAFCFF', borderTop: '1px solid #E0E2E5' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F9FCFF', borderTop: '1px solid #DFE2E5' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Innovation Pathways</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#0076B4] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>Innovation Pathways</div>
             <h2 className="font-bold text-[#0B132B] mb-3" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>The shortest path from operator need to fielded capability.</h2>
-            <p className="text-[17px] text-[#575D68] max-w-2xl mb-10" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-[17px] text-[#545F67] max-w-2xl mb-10" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               Requirements too often lose their meaning between the operator who has the problem and the RFP that describes it. We engage the DoD innovation ecosystem where the chain of translation is shortest, and we show up repeatedly, so program offices know exactly who we are and what we build.
             </p>
           </ScrollReveal>
           <StaggerReveal className="grid md:grid-cols-2 gap-4" staggerMs={80}>
             {PATHWAYS.map((p) => (
-              <div key={p.org} className="rounded-[20px] p-7" style={{ background: p.status === 'submitted' ? '#0B132B' : '#F8FAFC', border: p.status === 'submitted' ? '1px solid rgba(255,169,101,0.35)' : p.status === 'targeted' ? '1px solid rgba(37,99,235,0.4)' : '1px solid #E0E2E5' }}>
+              <div key={p.org} className="rounded-[20px] p-7" style={{ background: p.status === 'submitted' ? '#0B132B' : '#F8FAFC', border: p.status === 'submitted' ? '1px solid rgba(243,178,78,0.35)' : p.status === 'targeted' ? '1px solid rgba(0,118,180,0.4)' : '1px solid #DFE2E5' }}>
                 <div className="flex items-center justify-between gap-4 mb-3 flex-wrap">
                   <div className="text-[15px] font-bold" style={{ fontFamily: 'Inter, sans-serif', color: p.status === 'submitted' ? '#fff' : '#0B132B' }}>{p.org}</div>
                   <StatusBadge status={p.status} label={p.statusLabel} />
@@ -252,11 +252,11 @@ export default function SbirPage() {
       <section data-surface="dark" className="py-28 lg:py-32 px-6 lg:px-10 text-center" style={{ background: '#0B132B' }}>
         <div className="max-w-2xl mx-auto">
           <ScrollReveal>
-            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#78ACFF] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>For Contracting Officers &amp; S&T Leaders</div>
+            <div className="text-[11px] font-semibold tracking-widest uppercase text-[#5BB4F3] mb-3" style={{ fontFamily: 'Inter, sans-serif' }}>For Contracting Officers &amp; S&T Leaders</div>
             <h2 className="font-bold text-white mb-5" style={{ fontSize: 'clamp(28px,2.8vw,40px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>
               Ready to evaluate Casimir Intelligence?
             </h2>
-            <p className="text-[17px] mb-10" style={{ color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
+            <p className="text-[17px] mb-10" style={{ color: '#D1D8DE', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
               Schedule a scoped demonstration or request security documentation. We respond within one business day.
             </p>
             <div className="flex gap-4 justify-center flex-wrap">

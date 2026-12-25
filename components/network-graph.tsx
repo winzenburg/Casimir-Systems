@@ -65,7 +65,7 @@ export function NetworkGraph({ className }: NetworkGraphProps) {
     >
       <defs>
         <pattern id="ng-dotgrid" width="7" height="7" patternUnits="userSpaceOnUse">
-          <circle cx="3.5" cy="3.5" r="0.35" fill="rgba(96,165,250,0.12)" />
+          <circle cx="3.5" cy="3.5" r="0.35" fill="rgba(91,163,215,0.12)" />
         </pattern>
         <filter id="ng-glow">
           <feGaussianBlur stdDeviation="1.2" result="blur" />
@@ -88,7 +88,7 @@ export function NetworkGraph({ className }: NetworkGraphProps) {
             key={i}
             x1={na.x} y1={na.y}
             x2={nb.x} y2={nb.y}
-            stroke="rgba(96,165,250,0.18)"
+            stroke="rgba(91,163,215,0.18)"
             strokeWidth={0.35}
             style={{ animation: `edgeFade ${2.5 + (i % 5) * 0.4}s ease-in-out ${(i * 0.12) % 2}s infinite` }}
           />
@@ -98,7 +98,7 @@ export function NetworkGraph({ className }: NetworkGraphProps) {
       {/* Nodes */}
       {NODES.map((n) => {
         const fill = NODE_FILL[n.type];
-        const stroke = n.foci ? '#f87171' : n.selected ? '#60a5fa' : 'rgba(255,255,255,0.18)';
+        const stroke = n.foci ? '#f87171' : n.selected ? '#5ba3d7' : 'rgba(255,255,255,0.18)';
         return (
           <g key={n.id} style={{ animation: `nodeFloat ${3 + (n.id % 4) * 0.5}s ease-in-out ${(n.id * 0.2) % 2}s infinite` }}>
             {(n.selected || n.foci) && (

@@ -43,11 +43,11 @@ export default function PrivacyPage() {
       {/* Header */}
       <section data-surface="dark" className="pt-36 pb-20 px-6 lg:px-10" style={{ background: '#0B132B' }}>
         <div className="max-w-3xl mx-auto">
-          <div className="text-[11px] font-semibold tracking-widest uppercase text-[#78ACFF] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Legal</div>
+          <div className="text-[11px] font-semibold tracking-widest uppercase text-[#5BB4F3] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Legal</div>
           <h1 className="text-white font-bold mb-4" style={{ fontSize: 'clamp(28px,3vw,42px)', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.025em' }}>
             Privacy Policy
           </h1>
-          <p style={{ color: '#AFB3BB', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15 }}>
+          <p style={{ color: '#ADB4BA', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 15 }}>
             Last updated: May 2026
           </p>
         </div>
@@ -61,7 +61,7 @@ export default function PrivacyPage() {
               <h2 className="font-semibold text-[#0B132B] mb-3" style={{ fontSize: 18, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.01em' }}>
                 {s.title}
               </h2>
-              <p className="text-[#575D68] leading-relaxed" style={{ fontSize: 15, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
+              <p className="text-[#545F67] leading-relaxed" style={{ fontSize: 15, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>
                 {s.body}
               </p>
             </div>

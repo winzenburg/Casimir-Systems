@@ -33,7 +33,7 @@ const NAV_ITEMS = [
 type EntityType = 'company' | 'institution' | 'technology' | 'program';
 
 const TYPE_META: Record<EntityType, { icon: typeof Building2; color: string }> = {
-  company:     { icon: Building2,     color: '#2563EB' },
+  company:     { icon: Building2,     color: '#0076B4' },
   institution: { icon: GraduationCap, color: '#7C3AED' },
   technology:  { icon: Cpu,           color: '#0891B2' },
   program:     { icon: Flag,          color: '#D97706' },
@@ -97,7 +97,7 @@ export function PlatformMockup() {
           style={{ width: 184, background: '#0B132B', borderRight: '1px solid rgba(75,172,255,0.15)' }}
         >
           <div className="px-4 py-3.5" style={{ borderBottom: '1px solid rgba(75,172,255,0.15)' }}>
-            <div className="text-[13px] font-bold tracking-widest" style={{ color: '#78ACFF', fontFamily: 'IBM Plex Mono, monospace' }}>
+            <div className="text-[13px] font-bold tracking-widest" style={{ color: '#5BB4F3', fontFamily: 'IBM Plex Mono, monospace' }}>
               CASIMIR
             </div>
             <div className="text-[11px] mt-0.5 tracking-widest text-white" style={{ fontFamily: 'IBM Plex Mono, monospace' }}>
@@ -119,7 +119,7 @@ export function PlatformMockup() {
                   fontFamily: 'IBM Plex Sans, sans-serif',
                 }}
               >
-                <item.icon size={14} style={{ color: item.active ? '#78ACFF' : 'rgba(255,255,255,0.4)' }} />
+                <item.icon size={14} style={{ color: item.active ? '#5BB4F3' : 'rgba(255,255,255,0.4)' }} />
                 {item.label}
               </div>
             ))}
@@ -153,7 +153,7 @@ export function PlatformMockup() {
                 Jul 02, 2026, 01:42 PM MDT
               </span>
               <RefreshCw size={13} style={{ color: 'rgba(255,255,255,0.5)' }} />
-              <div className="w-7 h-7 rounded-full flex items-center justify-center text-[10px] font-bold text-white" style={{ background: '#2563EB' }}>
+              <div className="w-7 h-7 rounded-full flex items-center justify-center text-[10px] font-bold text-white" style={{ background: '#0076B4' }}>
                 AN
               </div>
             </div>
@@ -166,11 +166,11 @@ export function PlatformMockup() {
               <span className="text-[11.5px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Sans, sans-serif' }}>Search entities…</span>
             </div>
             {['All Types', 'All Access Tiers'].map((t) => (
-              <div key={t} className="hidden md:block text-[11px] rounded border px-2.5 py-1.5" style={{ borderColor: '#E2E8F0', color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif', background: '#fff' }}>
+              <div key={t} className="hidden md:block text-[11px] rounded border px-2.5 py-1.5" style={{ borderColor: '#E2E8F0', color: '#545F67', fontFamily: 'IBM Plex Sans, sans-serif', background: '#fff' }}>
                 {t}
               </div>
             ))}
-            <div className="ml-auto text-[11px]" style={{ color: '#575D68', fontFamily: 'IBM Plex Mono, monospace' }}>
+            <div className="ml-auto text-[11px]" style={{ color: '#545F67', fontFamily: 'IBM Plex Mono, monospace' }}>
               1,247 entities
             </div>
           </div>
@@ -188,7 +188,7 @@ export function PlatformMockup() {
                   fontFamily: 'Inter, sans-serif',
                   fontSize: 9.5,
                   fontWeight: 600,
-                  color: '#575D68',
+                  color: '#545F67',
                   letterSpacing: '0.08em',
                 }}
               >
@@ -209,7 +209,7 @@ export function PlatformMockup() {
                         gridTemplateColumns: '1.6fr 40px 76px 42px',
                         borderBottom: '1px solid #F1F5F9',
                         background: e.selected ? '#DBEAFE' : 'transparent',
-                        boxShadow: e.selected ? 'inset 3px 0 0 #2563EB' : undefined,
+                        boxShadow: e.selected ? 'inset 3px 0 0 #0076B4' : undefined,
                       }}
                     >
                       <div className="flex items-center gap-2 min-w-0">
@@ -240,7 +240,7 @@ export function PlatformMockup() {
               </div>
               <div className="flex items-center justify-between px-3.5 py-2.5" style={{ borderTop: '1px solid #E2E8F0' }}>
                 <span className="text-[10px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Mono, monospace' }}>1–7 of 1,247</span>
-                <span className="text-[10px] font-semibold" style={{ color: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif' }}>Next →</span>
+                <span className="text-[10px] font-semibold" style={{ color: '#0076B4', fontFamily: 'IBM Plex Sans, sans-serif' }}>Next →</span>
               </div>
             </div>
 

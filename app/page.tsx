@@ -61,25 +61,25 @@ const APPROACH = [
     Icon: Eye,
     title: 'Mission-Scoped Applications',
     desc: 'We don\'t build generic platforms. Every application we ship is architected against a specific, well-defined DoD mission requirement, ensuring immediate operational relevance from day one.',
-    accent: '#78ACFF',
+    accent: '#5BB4F3',
   },
   {
     Icon: Cpu,
     title: 'Human-in-the-Loop AI',
     desc: 'AI accelerates the analysis; a human validates the call. Every synthesis our platforms produce carries a traceable evidence chain, so operators and analysts confirm the reasoning, not just the recommendation, before acting.',
-    accent: '#58D6A8',
+    accent: '#63D5AA',
   },
   {
     Icon: Shield,
     title: 'Compliance-First Architecture',
     desc: 'NIST 800-171, CMMC Level 2, and CUI/FOUO handling are not afterthoughts. Every application is designed to those requirements from the first sprint.',
-    accent: '#FFA965',
+    accent: '#F3B24E',
   },
   {
     Icon: Zap,
     title: 'Zero-Code Interfaces',
     desc: 'We build for operators, not engineers. Every application delivers its full capability through a zero-code interface, so analysts and decision-makers can work without depending on technical staff.',
-    accent: '#81D4FE',
+    accent: '#AFC7FF',
   },
 ];
 
@@ -88,7 +88,7 @@ const FOCUS_AREAS = [
     Icon: Brain,
     title: 'Intelligence Synthesis',
     desc: 'Collapse target analysis cycles that consume dozens of analysts for weeks into near-real-time, AI-synthesized briefs, with human-in-the-loop validation on every output.',
-    accent: '#2563EB',
+    accent: '#0076B4',
   },
   {
     Icon: BarChart3,
@@ -151,15 +151,15 @@ export default function HomePage() {
 
             <div
               className="inline-flex items-center gap-2.5 mb-8 rounded-full px-3.5 py-1.5"
-              style={{ background: 'rgba(88, 214, 168, 0.12)', border: '1px solid rgba(88, 214, 168, 0.32)' }}
+              style={{ background: 'rgba(99, 213, 170, 0.12)', border: '1px solid rgba(99, 213, 170, 0.32)' }}
             >
               <span
-                className="w-2 h-2 rounded-full bg-[#58D6A8]"
-                style={{ boxShadow: '0 0 8px #58D6A8' }}
+                className="w-2 h-2 rounded-full bg-[#63D5AA]"
+                style={{ boxShadow: '0 0 8px #63D5AA' }}
               />
               <span
                 className="text-[11px] font-medium uppercase tracking-widest mono-metric"
-                style={{ color: '#71D6B3' }}
+                style={{ color: '#79D6B4' }}
               >
                 Multi-Domain Decision Support · In Development
               </span>
@@ -174,14 +174,14 @@ export default function HomePage() {
               }}
             >
               Building the Software<br />
-              <span style={{ color: '#78ACFF' }}>that Secures the Future.</span>
+              <span style={{ color: '#5BB4F3' }}>that Secures the Future.</span>
             </h1>
 
             <p
               className="mb-10"
               style={{
                 fontSize: 17,
-                color: '#D3D7DF',
+                color: '#D1D8DE',
                 fontFamily: 'var(--font-ibm-plex), IBM Plex Sans, sans-serif',
                 lineHeight: 1.75,
                 maxWidth: 460,
@@ -202,7 +202,7 @@ export default function HomePage() {
 
             <div
               className="grid grid-cols-2 gap-x-8 gap-y-5 max-w-sm pt-8"
-              style={{ borderTop: '1px solid rgba(155, 172, 200, 0.18)' }}
+              style={{ borderTop: '1px solid rgba(156, 173, 201, 0.18)' }}
             >
               {STATS.map((s) => (
                 <div key={s.label}>
@@ -214,7 +214,7 @@ export default function HomePage() {
                   </div>
                   <div
                     className="text-[10px] uppercase tracking-wider mono-metric"
-                    style={{ color: '#9BACC8' }}
+                    style={{ color: '#9CADC9' }}
                   >
                     {s.label}
                   </div>
@@ -231,7 +231,7 @@ export default function HomePage() {
       </section>
 
       {/* ── Problem ──────────────────────────────────────────────── */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F2F5F8' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
             <div className="max-w-2xl mb-16">
@@ -242,7 +242,7 @@ export default function HomePage() {
               >
                 DoD needs faster, better decision support.
               </h2>
-              <p style={{ fontSize: 17, color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+              <p style={{ fontSize: 17, color: '#545F67', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
                 Defense acquisition stakeholders face a common problem: the data exists, but it is fragmented, unaudited, and impossible to synthesize fast enough to matter.
               </p>
             </div>
@@ -251,10 +251,10 @@ export default function HomePage() {
             {PROBLEMS.map((p) => (
               <div key={p.label} className="card-light card-light-hover p-8 flex flex-col h-full">
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="text-2xl leading-none shrink-0" style={{ color: '#2563EB' }}>{p.icon}</span>
+                  <span className="text-2xl leading-none shrink-0" style={{ color: '#0076B4' }}>{p.icon}</span>
                   <h3 className="font-semibold text-[#0B132B]" style={{ fontSize: 17, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.01em' }}>{p.label}</h3>
                 </div>
-                <p className="text-[#575D68] leading-relaxed" style={{ fontSize: 14, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>{p.desc}</p>
+                <p className="text-[#545F67] leading-relaxed" style={{ fontSize: 14, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>{p.desc}</p>
               </div>
             ))}
           </StaggerReveal>
@@ -274,7 +274,7 @@ export default function HomePage() {
               >
                 A different kind of defense technology firm.
               </h2>
-              <p className="mt-4" style={{ fontSize: 17, color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+              <p className="mt-4" style={{ fontSize: 17, color: '#D1D8DE', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
                 We are builders, not consultants. Our methodology is repeatable across any DoD mission domain.
               </p>
             </div>
@@ -284,7 +284,7 @@ export default function HomePage() {
               <div
                 key={title}
                 className="group p-8 rounded-xl transition-all duration-200 hover:-translate-y-px"
-                style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(155, 172, 200, 0.18)' }}
+                style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(156, 173, 201, 0.18)' }}
               >
                 <div className="flex items-center gap-3 mb-4">
                   <div
@@ -295,7 +295,7 @@ export default function HomePage() {
                   </div>
                   <h3 className="font-semibold text-white" style={{ fontSize: 16, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.01em' }}>{title}</h3>
                 </div>
-                <p className="leading-relaxed" style={{ fontSize: 14, color: '#AFB3BB', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>{desc}</p>
+                <p className="leading-relaxed" style={{ fontSize: 14, color: '#ADB4BA', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>{desc}</p>
               </div>
             ))}
           </StaggerReveal>
@@ -303,7 +303,7 @@ export default function HomePage() {
       </section>
 
       {/* ── Mission Focus Areas ──────────────────────────────────── */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F2F5F8' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
             <div className="max-w-2xl mb-16">
@@ -314,7 +314,7 @@ export default function HomePage() {
               >
                 One competency. Four mission domains.
               </h2>
-              <p style={{ fontSize: 17, color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+              <p style={{ fontSize: 17, color: '#545F67', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
                 Casimir Systems builds the decision layer, not the platform and not the sensor. Wherever DoD operators are drowning in data and starving for distilled, defensible answers, our methodology applies.
               </p>
             </div>
@@ -331,13 +331,13 @@ export default function HomePage() {
                   </div>
                   <h3 className="font-semibold text-[#0B132B]" style={{ fontSize: 17, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.01em' }}>{title}</h3>
                 </div>
-                <p className="text-[#575D68] leading-relaxed" style={{ fontSize: 14, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>{desc}</p>
+                <p className="text-[#545F67] leading-relaxed" style={{ fontSize: 14, fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>{desc}</p>
               </div>
             ))}
           </StaggerReveal>
           <ScrollReveal delay={150}>
             <div className="mt-8 flex justify-center">
-              <Link href="/sbir" className="inline-flex items-center gap-2 text-[14px] font-medium text-[#2563EB] hover:gap-3 transition-all duration-200" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>
+              <Link href="/sbir" className="inline-flex items-center gap-2 text-[14px] font-medium text-[#0076B4] hover:gap-3 transition-all duration-200" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>
                 See where we&apos;re deploying this: our innovation pathways <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
@@ -346,7 +346,7 @@ export default function HomePage() {
       </section>
 
       {/* ── Product Portfolio ─────────────────────────────────────── */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#FAFCFF', borderTop: '1px solid #E0E2E5' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F9FCFF', borderTop: '1px solid #DFE2E5' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
             <div className="max-w-2xl mb-12">
@@ -357,17 +357,17 @@ export default function HomePage() {
               >
                 Built against real mission requirements.
               </h2>
-              <p style={{ fontSize: 17, color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+              <p style={{ fontSize: 17, color: '#545F67', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
                 Every Casimir Systems product begins with a specific, validated DoD requirement, not a market hypothesis.
               </p>
             </div>
           </ScrollReveal>
           <ScrollReveal delay={120}>
-            <div className="rounded-2xl p-10 flex flex-col md:flex-row md:items-center gap-8" style={{ background: '#0B132B', border: '1px solid rgba(37,99,235,0.35)' }}>
+            <div className="rounded-2xl p-10 flex flex-col md:flex-row md:items-center gap-8" style={{ background: '#0B132B', border: '1px solid rgba(0,118,180,0.35)' }}>
               <div className="flex-1">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="text-[10px] font-bold tracking-widest uppercase text-[#2563EB]" style={{ fontFamily: 'Inter, sans-serif' }}>Flagship Product · Proposal Submitted</div>
-                  <div className="rounded-full px-2.5 py-1 text-[10px] font-bold" style={{ background: 'rgba(37,99,235,0.15)', border: '1px solid rgba(37,99,235,0.3)', color: '#93C5FD', fontFamily: 'Inter, sans-serif' }}>D2P2 Submitted</div>
+                  <div className="text-[10px] font-bold tracking-widest uppercase text-[#0076B4]" style={{ fontFamily: 'Inter, sans-serif' }}>Flagship Product · Proposal Submitted</div>
+                  <div className="rounded-full px-2.5 py-1 text-[10px] font-bold" style={{ background: 'rgba(0,118,180,0.15)', border: '1px solid rgba(0,118,180,0.3)', color: '#94C2E6', fontFamily: 'Inter, sans-serif' }}>D2P2 Submitted</div>
                 </div>
                 <div className="text-[26px] font-bold text-white mb-4" style={{ fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>Casimir Intelligence</div>
                 <p className="text-[14px] mb-6" style={{ color: 'rgba(255,255,255,0.55)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75, maxWidth: 560 }}>
@@ -375,12 +375,12 @@ export default function HomePage() {
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {['S&T Ecosystem Mapping', 'AI Knowledge Synthesis', 'Co-Investment Analysis', 'FOCI Screening', 'Working Demonstration · Award Pending'].map((tag) => (
-                    <span key={tag} className="text-[10px] font-medium rounded-full px-2.5 py-1" style={{ background: 'rgba(37,99,235,0.12)', color: '#93C5FD', border: '1px solid rgba(37,99,235,0.2)', fontFamily: 'IBM Plex Sans, sans-serif' }}>{tag}</span>
+                    <span key={tag} className="text-[10px] font-medium rounded-full px-2.5 py-1" style={{ background: 'rgba(0,118,180,0.12)', color: '#94C2E6', border: '1px solid rgba(0,118,180,0.2)', fontFamily: 'IBM Plex Sans, sans-serif' }}>{tag}</span>
                   ))}
                 </div>
               </div>
               <div className="shrink-0">
-                <Link href="/platform" className="inline-flex items-center gap-2 px-6 py-3 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px" style={{ background: '#2563EB', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 14 }}>
+                <Link href="/platform" className="inline-flex items-center gap-2 px-6 py-3 rounded-md font-medium text-white transition-all duration-200 hover:-translate-y-px" style={{ background: '#0076B4', fontFamily: 'IBM Plex Sans, sans-serif', fontSize: 14 }}>
                   Explore the Platform <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
@@ -390,7 +390,7 @@ export default function HomePage() {
       </section>
 
       {/* ── Competitive Landscape ─────────────────────────────────── */}
-      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F3F5F8', borderTop: '1px solid #E0E2E5' }}>
+      <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F2F5F8', borderTop: '1px solid #DFE2E5' }}>
         <div className="max-w-7xl mx-auto">
           <ScrollReveal>
             <div className="max-w-2xl mb-12">
@@ -401,9 +401,9 @@ export default function HomePage() {
               >
                 Precision where others offer platforms.
               </h2>
-              <p style={{ fontSize: 17, color: '#575D68', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+              <p style={{ fontSize: 17, color: '#545F67', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
                 Existing tools are either too broad to be actionable or too narrow to drive co-investment decisions.{' '}
-                <span className="font-semibold text-[#085B47]">Casimir Intelligence is the only platform purpose-built for this.</span>
+                <span className="font-semibold text-[#095B47]">Casimir Intelligence is the only platform purpose-built for this.</span>
               </p>
             </div>
           </ScrollReveal>
@@ -422,13 +422,13 @@ export default function HomePage() {
                     <tr key={c.name} style={{ background: i % 2 === 0 ? '#ffffff' : '#F8FAFC', borderBottom: '1px solid #E8EDF2' }}>
                       <td className="px-6 py-4 font-semibold text-[#0B132B]" style={{ fontSize: 13, fontFamily: 'Inter, sans-serif' }}>{c.name}</td>
                       <td className="px-6 py-4"><span className="text-[11px] font-medium rounded-md px-2 py-0.5" style={{ background: '#F1F5F9', color: '#475569', fontFamily: 'IBM Plex Sans, sans-serif' }}>{c.type}</span></td>
-                      <td className="px-6 py-4 text-[#575D68]" style={{ fontSize: 13, fontFamily: 'IBM Plex Sans, sans-serif' }}>{c.note}</td>
+                      <td className="px-6 py-4 text-[#545F67]" style={{ fontSize: 13, fontFamily: 'IBM Plex Sans, sans-serif' }}>{c.note}</td>
                     </tr>
                   ))}
-                  <tr style={{ background: 'rgba(37,99,235,0.04)', borderTop: '2px solid #2563EB' }}>
-                    <td className="px-6 py-5 font-bold text-[#2563EB]" style={{ fontSize: 13, fontFamily: 'Inter, sans-serif' }}>Casimir Intelligence</td>
+                  <tr style={{ background: 'rgba(0,118,180,0.04)', borderTop: '2px solid #0076B4' }}>
+                    <td className="px-6 py-5 font-bold text-[#0076B4]" style={{ fontSize: 13, fontFamily: 'Inter, sans-serif' }}>Casimir Intelligence</td>
                     <td className="px-6 py-5"><RiskBadge level="low" label="Co-Investment AI" /></td>
-                    <td className="px-6 py-5 font-semibold text-[#085B47]" style={{ fontSize: 13, fontFamily: 'IBM Plex Sans, sans-serif' }}>Zero-code, auditable, AI-synthesized intelligence, purpose-built for S&T co-investment. The only platform that does all of this.</td>
+                    <td className="px-6 py-5 font-semibold text-[#095B47]" style={{ fontSize: 13, fontFamily: 'IBM Plex Sans, sans-serif' }}>Zero-code, auditable, AI-synthesized intelligence, purpose-built for S&T co-investment. The only platform that does all of this.</td>
                   </tr>
                 </tbody>
               </table>
@@ -441,7 +441,7 @@ export default function HomePage() {
       <section
         data-surface="dark"
         className="py-28 lg:py-32 px-6 lg:px-10 text-center"
-        style={{ background: '#0B132B', borderTop: '1px solid rgba(155, 172, 200, 0.16)' }}
+        style={{ background: '#0B132B', borderTop: '1px solid rgba(156, 173, 201, 0.16)' }}
       >
         <div className="max-w-lg mx-auto">
           <ScrollReveal>
@@ -452,7 +452,7 @@ export default function HomePage() {
             >
               A requirement. A problem. A gap in your stack.
             </h2>
-            <p className="mb-10" style={{ fontSize: 17, color: '#D3D7DF', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
+            <p className="mb-10" style={{ fontSize: 17, color: '#D1D8DE', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.75 }}>
               If you have a specific DoD decision support challenge, we want to hear about it. Reach out to schedule a scoped conversation with the Casimir Systems team.
             </p>
             <div className="flex flex-wrap gap-3 justify-center">

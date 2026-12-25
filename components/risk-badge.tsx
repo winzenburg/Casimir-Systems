@@ -6,14 +6,14 @@ interface RiskBadgeProps {
 
 const RISK_CONFIG = {
   light: {
-    high:   { bg: '#F3E7EC', text: '#822335', dot: '#B9273F', defaultLabel: 'High Risk' },
-    medium: { bg: '#F1EBE5', text: '#72420C', dot: '#A15600', defaultLabel: 'Review' },
-    low:    { bg: '#E1EFEF', text: '#085B47', dot: '#007C5A', defaultLabel: 'Verified' },
+    high:   { bg: '#F2E8EC', text: '#7e2937', dot: '#B53042', defaultLabel: 'High Risk' },
+    medium: { bg: '#EFECE5', text: '#664A0C', dot: '#916100', defaultLabel: 'Review' },
+    low:    { bg: '#E0EFEF', text: '#095B47', dot: '#047C5A', defaultLabel: 'Verified' },
   },
   dark: {
-    high:   { bg: '#48353A', text: '#F69199', dot: '#FF7F87', defaultLabel: 'High Risk' },
-    medium: { bg: '#483C34', text: '#F6B27D', dot: '#FFA965', defaultLabel: 'Review' },
-    low:    { bg: '#2D433F', text: '#71D6B3', dot: '#58D6A8', defaultLabel: 'Verified' },
+    high:   { bg: '#47363A', text: '#F3939A', dot: '#FC8289', defaultLabel: 'High Risk' },
+    medium: { bg: '#453E31', text: '#ECBA6B', dot: '#F3B24E', defaultLabel: 'Review' },
+    low:    { bg: '#2E443F', text: '#79D6B4', dot: '#63D5AA', defaultLabel: 'Verified' },
   },
 };
 
@@ -49,15 +49,15 @@ export function TrlBadge({ trl, label, surface = 'light' }: TrlBadgeProps) {
   const palette =
     surface === 'dark'
       ? trl >= 7
-        ? { dot: '#58D6A8', bg: '#2D433F', text: '#71D6B3' }
+        ? { dot: '#63D5AA', bg: '#2E443F', text: '#79D6B4' }
         : trl >= 4
-          ? { dot: '#FFA965', bg: '#483C34', text: '#F6B27D' }
-          : { dot: '#FF7F87', bg: '#48353A', text: '#F69199' }
+          ? { dot: '#F3B24E', bg: '#453E31', text: '#ECBA6B' }
+          : { dot: '#FC8289', bg: '#47363A', text: '#F3939A' }
       : trl >= 7
-        ? { dot: '#007C5A', bg: '#E1EFEF', text: '#085B47' }
+        ? { dot: '#047C5A', bg: '#E0EFEF', text: '#095B47' }
         : trl >= 4
-          ? { dot: '#A15600', bg: '#F1EBE5', text: '#72420C' }
-          : { dot: '#B9273F', bg: '#F3E7EC', text: '#822335' };
+          ? { dot: '#916100', bg: '#EFECE5', text: '#664A0C' }
+          : { dot: '#B53042', bg: '#F2E8EC', text: '#7e2937' };
 
   return (
     <span
@@ -83,18 +83,18 @@ const STATUS_CONFIG: Record<
   Record<EngagementStatus, { color: string; bg: string; border: string; defaultLabel: string }>
 > = {
   light: {
-    active:     { color: '#085B47', bg: '#E1EFEF', border: 'rgba(0, 124, 90, 0.28)',   defaultLabel: 'Active' },
-    submitted:  { color: '#72420C', bg: '#F1EBE5', border: 'rgba(161, 86, 0, 0.28)',   defaultLabel: 'Submitted' },
-    targeted:   { color: '#1F4597', bg: '#DEE6F7', border: 'rgba(37, 99, 235, 0.28)',  defaultLabel: 'Targeted' },
-    monitoring: { color: '#3C414B', bg: '#E3E6EA', border: 'rgba(87, 93, 104, 0.24)',  defaultLabel: 'Monitoring' },
-    future:     { color: '#575D68', bg: '#ECEEF1', border: 'rgba(129, 135, 147, 0.28)', defaultLabel: 'Future' },
+    active:     { color: '#095B47', bg: '#E0EFEF', border: 'rgba(4, 124, 90, 0.28)',   defaultLabel: 'Active' },
+    submitted:  { color: '#664A0C', bg: '#EFECE5', border: 'rgba(145, 97, 0, 0.28)',   defaultLabel: 'Submitted' },
+    targeted:   { color: '#1F4597', bg: '#DEE6F7', border: 'rgba(0, 118, 180, 0.28)',  defaultLabel: 'Targeted' },
+    monitoring: { color: '#3C414B', bg: '#E3E6EA', border: 'rgba(84, 95, 103, 0.24)',  defaultLabel: 'Monitoring' },
+    future:     { color: '#545F67', bg: '#EBEEF1', border: 'rgba(126, 137, 146, 0.28)', defaultLabel: 'Future' },
   },
   dark: {
-    active:     { color: '#71D6B3', bg: '#2D433F', border: 'rgba(88, 214, 168, 0.34)', defaultLabel: 'Active' },
-    submitted:  { color: '#F6B27D', bg: '#483C34', border: 'rgba(255, 169, 101, 0.36)', defaultLabel: 'Submitted' },
-    targeted:   { color: '#9CC3FF', bg: 'rgba(120, 172, 255, 0.14)', border: 'rgba(120, 172, 255, 0.36)', defaultLabel: 'Targeted' },
-    monitoring: { color: '#D3D7DF', bg: 'rgba(155, 172, 200, 0.14)', border: 'rgba(155, 172, 200, 0.28)', defaultLabel: 'Monitoring' },
-    future:     { color: '#AFB3BB', bg: 'rgba(155, 172, 200, 0.10)', border: 'rgba(155, 172, 200, 0.22)', defaultLabel: 'Future' },
+    active:     { color: '#79D6B4', bg: '#2E443F', border: 'rgba(99, 213, 170, 0.34)', defaultLabel: 'Active' },
+    submitted:  { color: '#ECBA6B', bg: '#453E31', border: 'rgba(243, 178, 78, 0.36)', defaultLabel: 'Submitted' },
+    targeted:   { color: '#94C2E6', bg: 'rgba(91, 180, 243, 0.14)', border: 'rgba(91, 180, 243, 0.36)', defaultLabel: 'Targeted' },
+    monitoring: { color: '#D1D8DE', bg: 'rgba(156, 173, 201, 0.14)', border: 'rgba(156, 173, 201, 0.28)', defaultLabel: 'Monitoring' },
+    future:     { color: '#ADB4BA', bg: 'rgba(156, 173, 201, 0.10)', border: 'rgba(156, 173, 201, 0.22)', defaultLabel: 'Future' },
   },
 };
 
@@ -131,16 +131,16 @@ export function ComplianceBadge({ standard, status = 'aligned', surface = 'light
   const map =
     surface === 'dark'
       ? {
-          aligned:   { bg: '#34434D', text: '#91D5F8', dot: '#81D4FE', icon: '◎', caption: null as string | null },
-          pending:   { bg: '#483C34', text: '#F6B27D', dot: '#FFA965', icon: '◌', caption: null },
-          na:        { bg: 'rgba(155, 172, 200, 0.12)', text: '#AFB3BB', dot: '#9BACC8', icon: '–', caption: null },
-          targeting: { bg: 'rgba(155, 172, 200, 0.12)', text: '#D3D7DF', dot: '#9BACC8', icon: '○', caption: 'Design target' },
+          aligned:   { bg: '#3A414D', text: '#B6CAF8', dot: '#AFC7FF', icon: '◎', caption: null as string | null },
+          pending:   { bg: '#453E31', text: '#ECBA6B', dot: '#F3B24E', icon: '◌', caption: null },
+          na:        { bg: 'rgba(156, 173, 201, 0.12)', text: '#ADB4BA', dot: '#9CADC9', icon: '–', caption: null },
+          targeting: { bg: 'rgba(156, 173, 201, 0.12)', text: '#D1D8DE', dot: '#9CADC9', icon: '○', caption: 'Design target' },
         }
       : {
-          aligned:   { bg: '#E6ECF6', text: '#264779', dot: '#2E5DA5', icon: '◎', caption: null as string | null },
-          pending:   { bg: '#F1EBE5', text: '#72420C', dot: '#A15600', icon: '◌', caption: null },
-          na:        { bg: '#ECEEF1', text: '#575D68', dot: '#696F7A', icon: '–', caption: null },
-          targeting: { bg: '#ECEEF1', text: '#3C414B', dot: '#575D68', icon: '○', caption: 'Design target' },
+          aligned:   { bg: '#E0EBF1', text: '#074259', dot: '#005575', icon: '◎', caption: null as string | null },
+          pending:   { bg: '#EFECE5', text: '#664A0C', dot: '#916100', icon: '◌', caption: null },
+          na:        { bg: '#EBEEF1', text: '#545F67', dot: '#667179', icon: '–', caption: null },
+          targeting: { bg: '#EBEEF1', text: '#3C414B', dot: '#545F67', icon: '○', caption: 'Design target' },
         };
 
   const c = map[status];
