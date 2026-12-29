@@ -155,8 +155,8 @@ export default function PlatformPage() {
               const Panel = [EcosystemPanel, InvestmentPanel, SynthesisPanel, RiskPanel][i];
               return (
                 <ScrollReveal key={i} delay={100}>
-                  <div className={`grid lg:grid-cols-12 gap-12 lg:gap-16 items-center ${i % 2 === 1 ? 'lg:[direction:rtl]' : ''}`}>
-                    <div className="[direction:ltr] lg:col-span-5">
+                  <div className={`grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center ${i % 2 === 1 ? 'lg:[direction:rtl]' : ''}`}>
+                    <div className="[direction:ltr] lg:col-span-5 min-w-0">
                       <div className="text-[11px] font-semibold tracking-widest uppercase text-[#0076B4] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>{f.eyebrow}</div>
                       <p className="text-[17px] italic mb-4" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>{f.question}</p>
                       <h3 className="font-bold text-[#0B132B] mb-5" style={{ fontSize: 30, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em', lineHeight: 1.25 }}>{f.title}</h3>
@@ -172,7 +172,7 @@ export default function PlatformPage() {
                         ))}
                       </div>
                     </div>
-                    <div className="[direction:ltr] lg:col-span-7" style={{ boxShadow: '0 32px 80px rgba(11,19,43,0.16), 0 8px 24px rgba(11,19,43,0.08)', borderRadius: 16 }}>
+                    <div className="[direction:ltr] lg:col-span-7 min-w-0" style={{ boxShadow: '0 32px 80px rgba(11,19,43,0.16), 0 8px 24px rgba(11,19,43,0.08)', borderRadius: 16 }}>
                       <Panel />
                     </div>
                   </div>

@@ -86,7 +86,7 @@ export default function SolutionsPage() {
       <section data-surface="light" className="py-28 lg:py-32 px-6 lg:px-10" style={{ background: '#F2F5F8' }}>
         <div className="max-w-7xl mx-auto">
           {/* Tab switcher */}
-          <div className="flex gap-1 rounded-[20px] p-1 mb-14 w-fit" style={{ background: '#DFE2E5' }}>
+          <div className="flex flex-wrap gap-1 rounded-[20px] p-1 mb-14 w-fit max-w-full" style={{ background: '#DFE2E5' }}>
             {PERSONAS.map((p, i) => (
               <button
                 key={i}
@@ -95,7 +95,7 @@ export default function SolutionsPage() {
                 style={{
                   fontFamily: 'IBM Plex Sans, sans-serif',
                   background: active === i ? '#fff' : 'transparent',
-                  color: active === i ? '#0B132B' : '#64748B',
+                  color: active === i ? '#0B132B' : 'var(--cs-ink-secondary)',
                   boxShadow: active === i ? '0 1px 3px rgba(0,0,0,0.1)' : 'none',
                   border: 'none',
                   cursor: 'pointer',
