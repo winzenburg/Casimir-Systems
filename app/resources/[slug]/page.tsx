@@ -49,7 +49,7 @@ export default async function ArticlePage({ params }: Props) {
           </Link>
           <div
             className="inline-block rounded px-2.5 py-0.5 text-[11px] font-medium mb-5"
-            style={{ background: `${article.color}22`, color: article.color, fontFamily: 'IBM Plex Sans, sans-serif' }}
+            style={{ background: `${article.color}22`, color: `color-mix(in srgb, ${article.color}, #F8FAFC 45%)`, fontFamily: 'IBM Plex Sans, sans-serif' }}
           >
             {article.tag}
           </div>

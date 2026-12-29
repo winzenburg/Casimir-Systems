@@ -78,7 +78,7 @@ export function EcosystemPanel() {
           <div className="flex-1 px-4 py-2">
             {DETAIL_FIELDS.map((f) => (
               <div key={f.label} className="py-2" style={{ borderBottom: '1px solid #F1F5F9' }}>
-                <div className="text-[9px] font-semibold mb-1" style={{ color: '#94A3B8', letterSpacing: '0.08em', fontFamily: 'Inter, sans-serif' }}>{f.label}</div>
+                <div className="text-[9px] font-semibold mb-1" style={{ color: 'var(--cs-ink-subtle)', letterSpacing: '0.08em', fontFamily: 'Inter, sans-serif' }}>{f.label}</div>
                 <div className="text-[11px]" style={{ color: '#0F172A', fontFamily: 'IBM Plex Mono, monospace', lineHeight: 1.45 }}>{f.value}</div>
               </div>
             ))}
@@ -122,7 +122,7 @@ export function InvestmentPanel() {
           <div key={m.label} className="px-5 py-4" style={{ borderRight: i < 2 ? '1px solid #DFE2E5' : 'none' }}>
             <div className="text-[9px] font-semibold mb-1.5" style={{ color: '#545F67', letterSpacing: '0.08em', fontFamily: 'Inter, sans-serif' }}>{m.label}</div>
             <div className="text-[21px] font-bold leading-none" style={{ color: '#0F172A', fontFamily: 'IBM Plex Mono, monospace' }}>{m.value}</div>
-            <div className="text-[10px] mt-1.5" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Sans, sans-serif' }}>{m.sub}</div>
+            <div className="text-[10px] mt-1.5" style={{ color: 'var(--cs-ink-subtle)', fontFamily: 'IBM Plex Sans, sans-serif' }}>{m.sub}</div>
           </div>
         ))}
       </div>
@@ -132,7 +132,7 @@ export function InvestmentPanel() {
         <div className="text-[10px] font-semibold mb-1" style={{ color: '#475569', letterSpacing: '0.06em', fontFamily: 'Inter, sans-serif' }}>
           FUNDING BY ENTITY
         </div>
-        <div className="text-[10px] mb-4" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Mono, monospace' }}>
+        <div className="text-[10px] mb-4" style={{ color: 'var(--cs-ink-subtle)', fontFamily: 'IBM Plex Mono, monospace' }}>
           Top 5 recipients · total obligated value
         </div>
         {FUNDING_ROWS.map((r, i) => (
@@ -167,7 +167,7 @@ export function SynthesisPanel() {
             <span className="text-[10px] font-semibold rounded-full px-2.5 py-0.5" style={{ background: 'rgba(0,118,180,0.09)', color: '#005482', border: '1px solid rgba(0,118,180,0.2)', fontFamily: 'Inter, sans-serif' }}>
               Autonomous Systems
             </span>
-            <span className="ml-auto text-[10px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Mono, monospace' }}>v3 · 2026-07-01</span>
+            <span className="ml-auto text-[10px]" style={{ color: 'var(--cs-ink-subtle)', fontFamily: 'IBM Plex Mono, monospace' }}>v3 · 2026-07-01</span>
           </div>
 
           <div className="text-[15px] font-bold mb-2" style={{ color: '#0F172A', fontFamily: 'Inter, sans-serif', letterSpacing: '-0.01em' }}>
@@ -189,10 +189,10 @@ export function SynthesisPanel() {
 
         {/* Evidence chain */}
         <div className="flex items-center gap-4 mt-4 px-1 flex-wrap">
-          <span className="text-[9px] font-semibold" style={{ color: '#94A3B8', letterSpacing: '0.08em', fontFamily: 'Inter, sans-serif' }}>EVIDENCE CHAIN</span>
+          <span className="text-[9px] font-semibold" style={{ color: 'var(--cs-ink-subtle)', letterSpacing: '0.08em', fontFamily: 'Inter, sans-serif' }}>EVIDENCE CHAIN</span>
           {[['SAM.gov', 14], ['SEC EDGAR', 6], ['USPTO', 9], ['arXiv', 4]].map(([src, n]) => (
             <span key={src as string} className="text-[10.5px]" style={{ color: '#475569', fontFamily: 'IBM Plex Mono, monospace' }}>
-              {src} <span style={{ color: '#94A3B8' }}>({n})</span>
+              {src} <span style={{ color: 'var(--cs-ink-subtle)' }}>({n})</span>
             </span>
           ))}
         </div>
@@ -292,14 +292,14 @@ export function RiskPanel() {
             <span className="text-[12px] font-medium truncate pr-2" style={{ color: '#0F172A', fontFamily: 'IBM Plex Sans, sans-serif' }}>{r.target}</span>
             <span className="text-[10.5px]" style={{ color: '#545F67', fontFamily: 'IBM Plex Mono, monospace', opacity: 0.8 }}>{r.table}</span>
             <span className="text-[10.5px] truncate pr-2" style={{ color: '#475569', fontFamily: 'IBM Plex Mono, monospace' }}>{r.actor}</span>
-            <span className="text-[10px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Mono, monospace' }}>{r.time}</span>
+            <span className="text-[10px]" style={{ color: 'var(--cs-ink-subtle)', fontFamily: 'IBM Plex Mono, monospace' }}>{r.time}</span>
           </div>
         );
       })}
 
       {/* Footer */}
       <div className="flex items-center justify-between px-5 py-3">
-        <span className="text-[10px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Mono, monospace' }}>
+        <span className="text-[10px]" style={{ color: 'var(--cs-ink-subtle)', fontFamily: 'IBM Plex Mono, monospace' }}>
           Every write is logged: immutable audit trail
         </span>
         <span className="text-[10.5px] font-semibold" style={{ color: '#0076B4', fontFamily: 'IBM Plex Sans, sans-serif' }}>

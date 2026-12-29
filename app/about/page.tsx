@@ -148,7 +148,7 @@ export default function AboutPage() {
                 <div className="text-[12px] text-[#545F67] mb-5" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>191 S Mission Ridge Dr, Rossville, GA</div>
                 <div className="mt-3 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1" style={{ background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.25)' }}>
                   <span className="w-1.5 h-1.5 rounded-full bg-[#047C5A]" />
-                  <span className="text-[10px] font-semibold" style={{ color: '#059669', fontFamily: 'Inter, sans-serif' }}>HUBZone-Eligible Principal Office</span>
+                  <span className="text-[10px] font-semibold" style={{ color: 'var(--cs-success-text)', fontFamily: 'Inter, sans-serif' }}>HUBZone-Eligible Principal Office</span>
                 </div>
                 <div className="w-full h-px bg-[#DFE2E5] my-5" />
                 <div className="w-full text-left">
@@ -193,7 +193,7 @@ export default function AboutPage() {
                     </div>
                     <div>
                       <div className="text-[14px] font-bold text-white" style={{ fontFamily: 'Inter, sans-serif' }}>Winzinvest</div>
-                      <div className="text-[11px]" style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'IBM Plex Sans, sans-serif' }}>Automated Trading Platform</div>
+                      <div className="text-[11px]" style={{ color: '#A5ACB2', fontFamily: 'IBM Plex Sans, sans-serif' }}>Automated Trading Platform</div>
                     </div>
                   </div>
                   <p className="text-[13px] m-0" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
@@ -207,7 +207,7 @@ export default function AboutPage() {
                     </div>
                     <div>
                       <div className="text-[14px] font-bold text-white" style={{ fontFamily: 'Inter, sans-serif' }}>Kinlet</div>
-                      <div className="text-[11px]" style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'IBM Plex Sans, sans-serif' }}>Caregiver SaaS Platform</div>
+                      <div className="text-[11px]" style={{ color: '#A5ACB2', fontFamily: 'IBM Plex Sans, sans-serif' }}>Caregiver SaaS Platform</div>
                     </div>
                   </div>
                   <p className="text-[13px] m-0" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>

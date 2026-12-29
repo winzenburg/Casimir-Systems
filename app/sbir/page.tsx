@@ -169,7 +169,7 @@ export default function SbirPage() {
               <StaggerReveal className="grid grid-cols-2 gap-4" staggerMs={80}>
                 {TIMELINE.map((t) => (
                   <div key={t.phase} className="rounded-[20px] p-6" style={{ background: '#F9FCFF', border: '1px solid #DFE2E5' }}>
-                    <div className="text-[11px] font-semibold tracking-widest uppercase mb-3" style={{ color: t.color, fontFamily: 'Inter, sans-serif' }}>{t.phase}</div>
+                    <div className="text-[11px] font-semibold tracking-widest uppercase mb-3" style={{ color: `color-mix(in srgb, ${t.color}, #0B132B 40%)`, fontFamily: 'Inter, sans-serif' }}>{t.phase}</div>
                     <TrlBadge trl={t.trl} label={`TRL ${t.trl}`} />
                     <p className="text-[13px] text-[#545F67] mt-3 leading-relaxed" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>{t.desc}</p>
                   </div>
