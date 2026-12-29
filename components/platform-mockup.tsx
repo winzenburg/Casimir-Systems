@@ -232,7 +232,7 @@ export function PlatformMockup() {
                           FLAG
                         </span>
                       ) : (
-                        <span className="text-[11px]" style={{ color: '#667179' }}>N/A</span>
+                        <span className="text-[11px]" style={{ color: '#545F67' }}>N/A</span>
                       )}
                     </div>
                   );

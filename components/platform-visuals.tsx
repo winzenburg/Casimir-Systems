@@ -290,7 +290,7 @@ export function RiskPanel() {
               {r.action}
             </span>
             <span className="text-[12px] font-medium truncate pr-2" style={{ color: '#0F172A', fontFamily: 'IBM Plex Sans, sans-serif' }}>{r.target}</span>
-            <span className="text-[10.5px]" style={{ color: '#545F67', fontFamily: 'IBM Plex Mono, monospace', opacity: 0.8 }}>{r.table}</span>
+            <span className="text-[10.5px]" style={{ color: 'var(--cs-ink-subtle)', fontFamily: 'IBM Plex Mono, monospace' }}>{r.table}</span>
             <span className="text-[10.5px] truncate pr-2" style={{ color: '#475569', fontFamily: 'IBM Plex Mono, monospace' }}>{r.actor}</span>
             <span className="text-[10px]" style={{ color: 'var(--cs-ink-subtle)', fontFamily: 'IBM Plex Mono, monospace' }}>{r.time}</span>
           </div>
