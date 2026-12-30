@@ -40,7 +40,7 @@ const TYPE_META: Record<EntityType, { icon: typeof Building2; color: string }> =
 };
 
 const CLASS_STYLE: Record<string, { bg: string; color: string }> = {
-  OPEN:     { bg: 'rgba(16,185,129,0.1)',  color: '#047857' },
+  OPEN:     { bg: 'rgba(16,185,129,0.1)',  color: '#095B47' },
   LIMITED:  { bg: 'rgba(245,158,11,0.12)', color: '#B45309' },
   INTERNAL: { bg: 'rgba(251,191,36,0.12)', color: '#92400E' },
 };
@@ -79,7 +79,7 @@ export function PlatformMockup() {
           className="flex-1 rounded text-center text-[11px] mx-2"
           style={{
             background: 'rgba(255,255,255,0.05)',
-            color: 'rgba(255,255,255,0.4)',
+            color: 'rgba(255,255,255,0.6)',
             padding: '3px 12px',
             fontFamily: 'IBM Plex Mono, monospace',
           }}
@@ -105,7 +105,7 @@ export function PlatformMockup() {
             </div>
           </div>
           <div className="flex-1 py-3 px-2">
-            <div className="text-[9.5px] font-semibold px-2 mb-2" style={{ color: 'rgba(255,255,255,0.45)', letterSpacing: '0.12em', fontFamily: 'Inter, sans-serif' }}>
+            <div className="text-[9.5px] font-semibold px-2 mb-2" style={{ color: 'rgba(255,255,255,0.6)', letterSpacing: '0.12em', fontFamily: 'Inter, sans-serif' }}>
               MODULES
             </div>
             {NAV_ITEMS.map((item, i) => (
@@ -163,7 +163,7 @@ export function PlatformMockup() {
           <div className="flex items-center gap-2.5 px-4 py-2.5" style={{ background: '#fff', borderBottom: '1px solid #E2E8F0' }}>
             <div className="flex items-center gap-2 rounded border px-3 py-1.5 flex-1 max-w-[240px]" style={{ borderColor: '#E2E8F0' }}>
               <Search size={12} style={{ color: '#94A3B8' }} />
-              <span className="text-[11.5px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Sans, sans-serif' }}>Search entities…</span>
+              <span className="text-[11.5px]" style={{ color: '#667179', fontFamily: 'IBM Plex Sans, sans-serif' }}>Search entities…</span>
             </div>
             {['All Types', 'All Access Tiers'].map((t) => (
               <div key={t} className="hidden md:block text-[11px] rounded border px-2.5 py-1.5" style={{ borderColor: '#E2E8F0', color: '#545F67', fontFamily: 'IBM Plex Sans, sans-serif', background: '#fff' }}>
@@ -232,14 +232,14 @@ export function PlatformMockup() {
                           FLAG
                         </span>
                       ) : (
-                        <span className="text-[11px]" style={{ color: '#CBD5E1' }}>N/A</span>
+                        <span className="text-[11px]" style={{ color: '#545F67' }}>N/A</span>
                       )}
                     </div>
                   );
                 })}
               </div>
               <div className="flex items-center justify-between px-3.5 py-2.5" style={{ borderTop: '1px solid #E2E8F0' }}>
-                <span className="text-[10px]" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Mono, monospace' }}>1–7 of 1,247</span>
+                <span className="text-[10px]" style={{ color: '#667179', fontFamily: 'IBM Plex Mono, monospace' }}>1–7 of 1,247</span>
                 <span className="text-[10px] font-semibold" style={{ color: '#0076B4', fontFamily: 'IBM Plex Sans, sans-serif' }}>Next →</span>
               </div>
             </div>

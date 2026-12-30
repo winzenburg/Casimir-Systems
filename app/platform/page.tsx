@@ -155,10 +155,10 @@ export default function PlatformPage() {
               const Panel = [EcosystemPanel, InvestmentPanel, SynthesisPanel, RiskPanel][i];
               return (
                 <ScrollReveal key={i} delay={100}>
-                  <div className={`grid lg:grid-cols-12 gap-12 lg:gap-16 items-center ${i % 2 === 1 ? 'lg:[direction:rtl]' : ''}`}>
-                    <div className="[direction:ltr] lg:col-span-5">
+                  <div className={`grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center ${i % 2 === 1 ? 'lg:[direction:rtl]' : ''}`}>
+                    <div className="[direction:ltr] lg:col-span-5 min-w-0">
                       <div className="text-[11px] font-semibold tracking-widest uppercase text-[#0076B4] mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>{f.eyebrow}</div>
-                      <p className="text-[17px] italic mb-4" style={{ color: '#94A3B8', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>{f.question}</p>
+                      <p className="text-[17px] italic mb-4" style={{ color: 'var(--cs-ink-subtle)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.6 }}>{f.question}</p>
                       <h3 className="font-bold text-[#0B132B] mb-5" style={{ fontSize: 30, fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em', lineHeight: 1.25 }}>{f.title}</h3>
                       <p className="text-[16px] text-[#545F67] mb-8" style={{ fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.8 }}>{f.desc}</p>
                       <div className="flex flex-col gap-3.5">
@@ -172,7 +172,7 @@ export default function PlatformPage() {
                         ))}
                       </div>
                     </div>
-                    <div className="[direction:ltr] lg:col-span-7" style={{ boxShadow: '0 32px 80px rgba(11,19,43,0.16), 0 8px 24px rgba(11,19,43,0.08)', borderRadius: 16 }}>
+                    <div className="[direction:ltr] lg:col-span-7 min-w-0" style={{ boxShadow: '0 32px 80px rgba(11,19,43,0.16), 0 8px 24px rgba(11,19,43,0.08)', borderRadius: 16 }}>
                       <Panel />
                     </div>
                   </div>
@@ -207,7 +207,7 @@ export default function PlatformPage() {
             <div className="grid lg:grid-cols-2 gap-20 items-start">
               <div>
                 <div className="inline-flex items-center gap-2 rounded-full px-3 py-1 mb-5" style={{ background: 'rgba(0,118,180,0.06)', border: '1px solid rgba(0,118,180,0.2)' }}>
-                  <span className="text-[10px] font-bold tracking-widest uppercase text-[#0076B4]" style={{ fontFamily: 'Inter, sans-serif' }}>Direct-to-Phase II Submission</span>
+                  <span className="text-[10px] font-bold tracking-widest uppercase text-[#005482]" style={{ fontFamily: 'Inter, sans-serif' }}>Direct-to-Phase II Submission</span>
                   <span className="w-px h-2.5 bg-[rgba(0,118,180,0.2)]" />
                   <span className="text-[11px] text-[#545F67]" style={{ fontFamily: 'IBM Plex Sans, sans-serif' }}>U.S. Space Force · SpaceWERX</span>
                 </div>
@@ -244,7 +244,7 @@ export default function PlatformPage() {
                   </div>
                 ))}
                 <div className="mt-6 rounded-[20px] p-5" style={{ background: '#0B132B' }}>
-                  <div className="text-[11px] font-semibold tracking-widest uppercase mb-2" style={{ color: 'rgba(255,255,255,0.4)', fontFamily: 'Inter, sans-serif' }}>Phase II Feasibility Standard</div>
+                  <div className="text-[11px] font-semibold tracking-widest uppercase mb-2" style={{ color: '#A5ACB2', fontFamily: 'Inter, sans-serif' }}>Phase II Feasibility Standard</div>
                   <p className="text-[13px] m-0" style={{ color: 'rgba(255,255,255,0.65)', fontFamily: 'IBM Plex Sans, sans-serif', lineHeight: 1.7 }}>
                     Direct-to-Phase II requires a functioning capability, not a concept, at the time of proposal. Casimir Intelligence is offered as that working demonstration.
                   </p>

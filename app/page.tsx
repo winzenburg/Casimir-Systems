@@ -366,7 +366,7 @@ export default function HomePage() {
             <div className="rounded-2xl p-10 flex flex-col md:flex-row md:items-center gap-8" style={{ background: '#0B132B', border: '1px solid rgba(0,118,180,0.35)' }}>
               <div className="flex-1">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="text-[10px] font-bold tracking-widest uppercase text-[#0076B4]" style={{ fontFamily: 'Inter, sans-serif' }}>Flagship Product · Proposal Submitted</div>
+                  <div className="text-[10px] font-bold tracking-widest uppercase text-[#5BB4F3]" style={{ fontFamily: 'Inter, sans-serif' }}>Flagship Product · Proposal Submitted</div>
                   <div className="rounded-full px-2.5 py-1 text-[10px] font-bold" style={{ background: 'rgba(0,118,180,0.15)', border: '1px solid rgba(0,118,180,0.3)', color: '#94C2E6', fontFamily: 'Inter, sans-serif' }}>D2P2 Submitted</div>
                 </div>
                 <div className="text-[26px] font-bold text-white mb-4" style={{ fontFamily: 'Inter, sans-serif', letterSpacing: '-0.02em' }}>Casimir Intelligence</div>
@@ -413,7 +413,7 @@ export default function HomePage() {
                 <thead>
                   <tr style={{ background: '#0B132B' }}>
                     {['Competitor', 'Category', 'Limitation'].map((h) => (
-                      <th key={h} className="text-left px-6 py-4" style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.4)', fontFamily: 'Inter, sans-serif' }}>{h}</th>
+                      <th key={h} className="text-left px-6 py-4" style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#A5ACB2', fontFamily: 'Inter, sans-serif' }}>{h}</th>
                     ))}
                   </tr>
                 </thead>
@@ -426,7 +426,7 @@ export default function HomePage() {
                     </tr>
                   ))}
                   <tr style={{ background: 'rgba(0,118,180,0.04)', borderTop: '2px solid #0076B4' }}>
-                    <td className="px-6 py-5 font-bold text-[#0076B4]" style={{ fontSize: 13, fontFamily: 'Inter, sans-serif' }}>Casimir Intelligence</td>
+                    <td className="px-6 py-5 font-bold text-[#005482]" style={{ fontSize: 13, fontFamily: 'Inter, sans-serif' }}>Casimir Intelligence</td>
                     <td className="px-6 py-5"><RiskBadge level="low" label="Co-Investment AI" /></td>
                     <td className="px-6 py-5 font-semibold text-[#095B47]" style={{ fontSize: 13, fontFamily: 'IBM Plex Sans, sans-serif' }}>Zero-code, auditable, AI-synthesized intelligence, purpose-built for S&T co-investment. The only platform that does all of this.</td>
                   </tr>

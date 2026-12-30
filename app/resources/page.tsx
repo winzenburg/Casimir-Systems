@@ -57,7 +57,7 @@ export default function ResourcesPage() {
               >
                 <div className="h-1" style={{ background: a.color }} />
                 <div className="p-7">
-                  <div className="inline-block rounded px-2.5 py-0.5 text-[11px] font-medium mb-4" style={{ background: `${a.color}14`, color: a.color, fontFamily: 'IBM Plex Sans, sans-serif' }}>
+                  <div className="inline-block rounded px-2.5 py-0.5 text-[11px] font-medium mb-4" style={{ background: `${a.color}14`, color: `color-mix(in srgb, ${a.color}, #0B132B 50%)`, fontFamily: 'IBM Plex Sans, sans-serif' }}>
                     {a.tag}
                   </div>
                   <h3 className="font-semibold text-[#0B132B] mb-5 text-[16px] leading-snug" style={{ fontFamily: 'Inter, sans-serif' }}>{a.title}</h3>
